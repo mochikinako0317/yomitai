@@ -1,13 +1,8 @@
-import { useState } from "react";
-import { Heart } from "lucide-react";
-import { KIND_LABEL } from "../lib/entries";
-import {
-  activeCount,
-  clearFilters,
-  genreCounts,
-  type Filters,
-} from "../lib/filter";
-import type { Entry, Kind, Status } from "../types";
+import { useMemo, useState } from 'react';
+import { Heart } from 'lucide-react';
+import { KIND_LABEL, statusLabel } from '../lib/entries';
+import { activeCount, clearFilters, facetCounts, type Filters } from '../lib/filter';
+import type { Entry, Kind, Status } from '../types';
 
 type Props = {
   entries: Entry[];
@@ -17,61 +12,36 @@ type Props = {
   onClose: () => void;
 };
 
-const STATUSES: [Status, string][] = [
-  ["unread", "未読"],
-  ["reading", "途中"],
-  ["done", "済み"],
-];
+const STATUSES: Status[] = ['unread', 'reading', 'done'];
 const LEVELS = [1, 2, 3, 4, 5];
-const PAGE_MIN: [number, string][] = [
-  [0, "下限なし"],
-  [100, "100"],
-  [200, "200"],
-  [300, "300"],
-  [400, "400"],
-  [600, "600"],
-];
-const PAGE_MAX: [number, string][] = [
-  [200, "200"],
-  [300, "300"],
-  [400, "400"],
-  [600, "600"],
-  [1000, "1000"],
-  [0, "上限なし"],
-];
-const RATINGS: [number, string][] = [
-  [0, "すべて"],
-  [3, "★3以上"],
-  [4, "★4以上"],
-  [4.5, "★4.5以上"],
-];
-
+const PAGE_MIN: [number, string][] = [[0, '下限なし'], [100, '100'], [200, '200'], [300, '300'], [400, '400'], [600, '600']];
+const PAGE_MAX: [number, string][] = [[200, '200'], [300, '300'], [400, '400'], [600, '600'], [1000, '1000'], [0, '上限なし']];
+const RATINGS: [number, string][] = [[0, 'すべて'], [3, '★3以上'], [4, '★4以上'], [4.5, '★4.5以上']];
 const GENRE_TOP = 24; // これより多いジャンルは「ほか」で畳む
 
-const toggleIn = <T,>(list: T[], v: T) =>
-  list.includes(v) ? list.filter((x) => x !== v) : [...list, v];
+const toggleIn = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
 
-export function FilterPanel({
-  entries,
-  filters: f,
-  shownCount,
-  onChange,
-  onClose,
-}: Props) {
+export function FilterPanel({ entries, filters: f, shownCount, onChange, onClose }: Props) {
   const set = (patch: Partial<Filters>) => onChange({ ...f, ...patch });
-  const kinds = (Object.keys(KIND_LABEL) as Kind[])
-    .map((k) => [k, entries.filter((e) => e.kind === k).length] as const)
-    .filter(([, n]) => n > 0);
   const n = activeCount(f);
   const [allGenres, setAllGenres] = useState(false);
-  const genres = genreCounts(entries);
-  // 映像・ゲームには難易度もページ数もないので、その欄は出さない（条件が付いているときは外せるよう残す）
-  const showLv =
-    entries.some((e) => e.difficulty) || f.lvMin > 1 || f.lvMax < 5;
-  const showPg = entries.some((e) => e.pages) || f.pgMin > 0 || f.pgMax > 0;
-  const shownGenres = allGenres
-    ? genres
-    : genres.filter(([g], i) => i < GENRE_TOP || f.genres.includes(g));
+  // 選択肢ごとの件数は、他の条件を掛けたうえで数え直す。0件の選択肢は出さない（選択中のものは外せるよう残す）。
+  const c = useMemo(() => facetCounts(entries, f, RATINGS.map(([v]) => v)), [entries, f]);
+
+  const kinds = (Object.keys(KIND_LABEL) as Kind[]).filter((k) => c.kinds.get(k) || f.kinds.includes(k));
+  const statuses = STATUSES.filter((s) => c.statuses.get(s) || f.statuses.includes(s));
+  const genres = c.genres.filter(([g]) => !f.genres.includes(g));
+  const selectedGenres = f.genres.map((g) => [g, c.genres.find(([x]) => x === g)?.[1] ?? 0] as [string, number]);
+  const openGenres = [
+    ...selectedGenres,
+    ...(allGenres ? genres : genres.slice(0, Math.max(0, GENRE_TOP - selectedGenres.length))),
+  ];
+  const hiddenGenres = selectedGenres.length + genres.length - openGenres.length;
+  const ratings = RATINGS.filter(([v]) => v === 0 || c.ratings.get(v) || f.rMin === v);
+  const showLv = c.hasLv || f.lvMin > 1 || f.lvMax < 5;
+  const showPg = c.hasPg || f.pgMin > 0 || f.pgMax > 0;
+  // 状態の呼び名は種類で変わる（未読／未視聴など）。タブの最初の種類に合わせる。
+  const statusKind = entries[0]?.kind ?? 'book';
 
   return (
     <div className="panel">
@@ -83,63 +53,48 @@ export function FilterPanel({
         </button>
       </div>
 
-      <Group title="種類">
-        {kinds.map(([k, count]) => (
-          <Chip
-            key={k}
-            on={f.kinds.includes(k)}
-            onClick={() => set({ kinds: toggleIn(f.kinds, k) })}
-          >
-            {KIND_LABEL[k]}
-            <span className="n">{count}</span>
-          </Chip>
-        ))}
-      </Group>
+      {kinds.length > 1 && (
+        <Group title="種類">
+          {kinds.map((k) => (
+            <Chip key={k} on={f.kinds.includes(k)} onClick={() => set({ kinds: toggleIn(f.kinds, k) })}>
+              {KIND_LABEL[k]}
+              <span className="n">{c.kinds.get(k) ?? 0}</span>
+            </Chip>
+          ))}
+        </Group>
+      )}
 
       <Group title="状態">
-        {STATUSES.map(([s, label]) => (
-          <Chip
-            key={s}
-            on={f.statuses.includes(s)}
-            onClick={() => set({ statuses: toggleIn(f.statuses, s) })}
-          >
-            {label}
+        {statuses.map((s) => (
+          <Chip key={s} on={f.statuses.includes(s)} onClick={() => set({ statuses: toggleIn(f.statuses, s) })}>
+            {statusLabel(statusKind, s)}
+            <span className="n">{c.statuses.get(s) ?? 0}</span>
           </Chip>
         ))}
-        <Chip
-          on={f.keep}
-          className="keep"
-          onClick={() => set({ keep: !f.keep })}
-        >
-          <Heart size={14} aria-hidden /> 手元に置きたい
-        </Chip>
-        <Chip
-          on={f.free}
-          className="free"
-          onClick={() => set({ free: !f.free })}
-        >
-          無料で読める
-        </Chip>
+        {(c.keep > 0 || f.keep) && (
+          <Chip on={f.keep} className="keep" onClick={() => set({ keep: !f.keep })}>
+            <Heart size={14} aria-hidden /> 手元に置きたい
+            <span className="n">{c.keep}</span>
+          </Chip>
+        )}
+        {(c.free > 0 || f.free) && (
+          <Chip on={f.free} className="free" onClick={() => set({ free: !f.free })}>
+            {statusKind === 'book' || statusKind === 'manga' || statusKind === 'other' ? '無料で読める' : '無料で観られる'}
+            <span className="n">{c.free}</span>
+          </Chip>
+        )}
       </Group>
 
       {showLv && (
         <Group title="難易度">
           <span className="range">
-            <select
-              value={f.lvMin}
-              aria-label="難易度の下限"
-              onChange={(e) => set({ lvMin: Number(e.target.value) })}
-            >
+            <select value={f.lvMin} aria-label="難易度の下限" onChange={(e) => set({ lvMin: Number(e.target.value) })}>
               {LEVELS.filter((l) => l <= f.lvMax).map((l) => (
                 <option key={l}>{l}</option>
               ))}
             </select>
             〜
-            <select
-              value={f.lvMax}
-              aria-label="難易度の上限"
-              onChange={(e) => set({ lvMax: Number(e.target.value) })}
-            >
+            <select value={f.lvMax} aria-label="難易度の上限" onChange={(e) => set({ lvMax: Number(e.target.value) })}>
               {LEVELS.filter((l) => l >= f.lvMin).map((l) => (
                 <option key={l}>{l}</option>
               ))}
@@ -151,11 +106,7 @@ export function FilterPanel({
       {showPg && (
         <Group title="ページ数">
           <span className="range">
-            <select
-              value={f.pgMin}
-              aria-label="ページ数の下限"
-              onChange={(e) => set({ pgMin: Number(e.target.value) })}
-            >
+            <select value={f.pgMin} aria-label="ページ数の下限" onChange={(e) => set({ pgMin: Number(e.target.value) })}>
               {PAGE_MIN.map(([v, l]) => (
                 <option key={v} value={v}>
                   {l}
@@ -163,11 +114,7 @@ export function FilterPanel({
               ))}
             </select>
             〜
-            <select
-              value={f.pgMax}
-              aria-label="ページ数の上限"
-              onChange={(e) => set({ pgMax: Number(e.target.value) })}
-            >
+            <select value={f.pgMax} aria-label="ページ数の上限" onChange={(e) => set({ pgMax: Number(e.target.value) })}>
               {PAGE_MAX.map(([v, l]) => (
                 <option key={v} value={v}>
                   {l}
@@ -178,36 +125,35 @@ export function FilterPanel({
         </Group>
       )}
 
-      <Group title="評価">
-        {RATINGS.map(([v, label]) => (
-          <Chip key={v} on={f.rMin === v} onClick={() => set({ rMin: v })}>
-            {label}
-          </Chip>
-        ))}
-      </Group>
+      {ratings.length > 1 && (
+        <Group title="評価">
+          {ratings.map(([v, label]) => (
+            <Chip key={v} on={f.rMin === v} onClick={() => set({ rMin: v })}>
+              {label}
+              {v > 0 && <span className="n">{c.ratings.get(v) ?? 0}</span>}
+            </Chip>
+          ))}
+        </Group>
+      )}
 
-      <Group title="ジャンル">
-        {shownGenres.map(([g, count]) => (
-          <Chip
-            key={g}
-            on={f.genres.includes(g)}
-            onClick={() => set({ genres: toggleIn(f.genres, g) })}
-          >
-            {g}
-            <span className="n">{count}</span>
-          </Chip>
-        ))}
-        {genres.length > shownGenres.length && (
-          <button className="link" onClick={() => setAllGenres(true)}>
-            ほか {genres.length - shownGenres.length}
-          </button>
-        )}
-      </Group>
+      {openGenres.length > 0 && (
+        <Group title="ジャンル">
+          {openGenres.map(([g, count]) => (
+            <Chip key={g} on={f.genres.includes(g)} onClick={() => set({ genres: toggleIn(f.genres, g) })}>
+              {g}
+              <span className="n">{count}</span>
+            </Chip>
+          ))}
+          {hiddenGenres > 0 && (
+            <button className="link" onClick={() => setAllGenres(true)}>
+              ほか {hiddenGenres}
+            </button>
+          )}
+        </Group>
+      )}
 
       <div className="panel-foot">
-        {n > 0 && (
-          <button onClick={() => onChange(clearFilters(f))}>条件を外す</button>
-        )}
+        {n > 0 && <button onClick={() => onChange(clearFilters(f))}>条件を外す</button>}
         <button className="primary sp-only" onClick={onClose}>
           {shownCount}件を表示
         </button>
@@ -216,13 +162,7 @@ export function FilterPanel({
   );
 }
 
-function Group({
-  title,
-  children,
-}: {
-  title: string;
-  children: React.ReactNode;
-}) {
+function Group({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="panel-group">
       <h3>{title}</h3>
@@ -231,15 +171,10 @@ function Group({
   );
 }
 
-function Chip(props: {
-  on: boolean;
-  className?: string;
-  onClick: () => void;
-  children: React.ReactNode;
-}) {
+function Chip(props: { on: boolean; className?: string; onClick: () => void; children: React.ReactNode }) {
   return (
     <button
-      className={`chip ${props.className ?? ""} ${props.on ? "on" : ""}`}
+      className={`chip ${props.className ?? ''} ${props.on ? 'on' : ''}`}
       aria-pressed={props.on}
       onClick={props.onClick}
     >

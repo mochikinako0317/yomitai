@@ -20,6 +20,8 @@ export type Access = {
   free: boolean;
   note?: string | null;
   checkedAt?: string;
+  /** 情報の出典（配信情報なら JustWatch） */
+  source?: Source;
 };
 
 export type Item = {
@@ -36,6 +38,8 @@ export type Item = {
   difficulty?: { level: Level; basis: string; source?: Source };
   pages?: { count: number; edition?: string; source?: Source };
   access: Access[];
+  /** TMDB（配信情報は JustWatch）を確かめた日 */
+  tmdbCheckedAt?: string;
 };
 
 /** Firestore / localStorage に保存する個人の記録。null は「未設定に戻す」。 */

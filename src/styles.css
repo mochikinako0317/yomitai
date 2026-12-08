@@ -177,6 +177,9 @@ button.danger {
   .detail .back {
     display: none;
   }
+  .detail .detail-head .pane-close {
+    display: inline-flex;
+  }
   .form .back {
     display: inline-block;
   }
@@ -564,6 +567,9 @@ button.danger {
 .detail-head .creator {
   margin: 0.2rem 0 0;
 }
+.detail-head .pane-close {
+  display: none;
+}
 .back {
   flex: none;
   border: none;
@@ -913,4 +919,59 @@ textarea,
   min-width: 7rem;
   max-width: 11rem;
   white-space: normal;
+}
+
+/* TMDB の利用条件で求められる表示。アプリ名より目立たないよう小さく置く。 */
+.tmdb-credit {
+  margin: 0;
+  padding: 0 1rem calc(1rem + env(safe-area-inset-bottom));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem 0.6rem;
+  color: var(--muted);
+  font-size: 0.7rem;
+  text-align: center;
+}
+.tmdb-credit img {
+  display: block;
+  height: 10px;
+  width: auto;
+}
+.tmdb-credit a {
+  color: inherit;
+}
+.settings .tmdb-credit {
+  justify-content: flex-start;
+  text-align: left;
+  padding: 0;
+}
+.credit-ja {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.watch {
+  margin: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+.watch > div {
+  display: flex;
+  gap: 0.6rem;
+}
+.watch dt {
+  flex: none;
+  width: 5.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.watch dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.watch a {
+  color: inherit;
 }

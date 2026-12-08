@@ -3,6 +3,7 @@
 usage: python3 -I scripts/build_catalog.py
 """
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -46,11 +47,39 @@ def ndl_access(res: dict, unknown: set) -> list[dict]:
     return out
 
 
+TMDB_CACHE = ROOT / ".cache" / "tmdb.json"
+TMDB_MAX_AGE_DAYS = 180  # TMDB の条件：6か月を超えて保持しない
+WATCH = {"flatrate": ("見放題", False), "free": ("無料", True), "ads": ("広告つき無料", True), "rent": ("レンタル", False), "buy": ("購入", False)}
+JUSTWATCH = {"label": "JustWatch", "url": "https://www.justwatch.com/jp"}
+
+
+def tmdb_extra(c: dict) -> tuple[dict | None, list[dict]]:
+    """TMDB のキャッシュ1件から、あらすじと「いま観られる場所」を作る。古すぎるものは使わない。"""
+    import datetime as dt
+    fetched = dt.datetime.fromisoformat(c["fetchedAt"])
+    if dt.datetime.now(dt.timezone.utc) - fetched > dt.timedelta(days=TMDB_MAX_AGE_DAYS):
+        return None, []
+    page = f'https://www.themoviedb.org/{c["type"]}/{c["id"]}'
+    synopsis = None
+    if c.get("overview"):
+        synopsis = {"text": c["overview"], "source": {"label": "TMDB" + ("（英語）" if c.get("overviewLang") == "en" else ""), "url": page}}
+    access = []
+    for cat, names in c.get("providers", {}).items():
+        note, free = WATCH[cat]
+        # 「Netflix Standard with Ads」のような広告つきプランは、元のサービスがあれば重ねて出さない
+        names = [n for n in names if re.sub(r"\s+(Standard\s+)?with Ads$", "", n) == n or re.sub(r"\s+(Standard\s+)?with Ads$", "", n) not in names]
+        for name in names:
+            access.append({"type": "streaming", "label": name, "url": c.get("watchLink") or page, "free": free,
+                           "note": note, "checkedAt": c["fetchedAt"][:10], "source": JUSTWATCH})
+    return synopsis, access
+
+
 def main() -> None:
     items = load(DATA / "items.json", [])
     aozora = load(DATA / "research" / "aozora.json", {})
     ndl = load(DATA / "research" / "ndl.json", {})
     enrich = load(DATA / "enrich.json", {})
+    tmdb = load(TMDB_CACHE, {})
     unknown: set = set()
     catalog = []
     for item in items:
@@ -64,6 +93,14 @@ def main() -> None:
             access += aozora_access(aozora[it["id"]])
         if it["id"] in ndl:
             access += ndl_access(ndl[it["id"]], unknown)
+        if it["id"] in tmdb:
+            synopsis, watch = tmdb_extra(tmdb[it["id"]])
+            if synopsis and "synopsis" not in it:
+                it["synopsis"] = synopsis
+            if synopsis is not None or watch or tmdb[it["id"]].get("fetchedAt"):
+                # TMDB（JustWatch）で確かめた日があれば、手で調べた古い配信情報より新しいものを使う
+                access = [a for a in access if a.get("type") != "streaming"] + watch
+            it["tmdbCheckedAt"] = tmdb[it["id"]]["fetchedAt"][:10]
         it["access"] = access
         catalog.append(it)
     OUT.parent.mkdir(parents=True, exist_ok=True)

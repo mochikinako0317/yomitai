@@ -7,7 +7,7 @@ import { ItemList } from './components/ItemList';
 import { ItemTable } from './components/ItemTable';
 import { ListToolbar, type View } from './components/ListToolbar';
 import { Modal } from './components/Modal';
-import { Settings, type OpenMode } from './components/Settings';
+import { Settings, TmdbCredit, type OpenMode } from './components/Settings';
 import { mergeEntries } from './lib/entries';
 import { decodeImport } from './lib/importLink';
 import { applyFilters, filtersToParams, genresOf, paramsToFilters, type Filters } from './lib/filter';
@@ -82,6 +82,8 @@ export function App() {
     setParams(p);
   };
   // アプリ内で開いた画面なら「戻る」と同じ動き、URL 直開きなら一覧に置き換える。
+  // 開いている作品をもう一度押したら閉じる。
+  const toggleOpen = (id: string) => (id === openId && !params.get('edit') ? close() : open(id));
   const close = () => (history.state?.yomitai ? history.back() : open(null, undefined, false));
 
   const canEdit = !!user;
@@ -190,13 +192,16 @@ export function App() {
           ) : !catalog ? (
             <p className="empty">読み込み中…</p>
           ) : view === 'table' ? (
-            <ItemTable entries={shown} filters={filters} selectedId={openId} onOpen={(id) => open(id)} onSort={setFilters} />
+            <ItemTable entries={shown} filters={filters} selectedId={openId} onOpen={toggleOpen} onSort={setFilters} />
           ) : (
-            <ItemList entries={shown} selectedId={openId} onOpen={(id) => open(id)} />
+            <ItemList entries={shown} selectedId={openId} onOpen={toggleOpen} />
           )}
           <p className="quotes">
-            読書は人間を深くするが広げない。人生の成功においては深度よりも幅が重要だ。しかし自分を知るためには深く掘っていくしかない。
+            {tab === 'video'
+              ? '映画は広く浅くより、ひとつのジャンル、1人の監督を深掘りした方が、深い喜びを味わえる'
+              : '読書は人間を深くするが広げない。人生の成功においては深度よりも幅が重要だ。しかし自分を知るためには深く掘っていくしかない。'}
           </p>
+          {tab === 'video' && <TmdbCredit />}
           {canEdit && (
             <button className="fab" onClick={() => open(null, 'new')} aria-label="作品を追加">
               <Plus size={26} />

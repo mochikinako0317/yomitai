@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Item, Kind } from '../types';
 import { mergeEntries } from './entries';
-import { DEFAULT_FILTERS, applyFilters, filtersToParams, paramsToFilters } from './filter';
+import { DEFAULT_FILTERS, applyFilters, facetCounts, filtersToParams, paramsToFilters } from './filter';
 
 const catalog: Item[] = [
   { id: 'b001', kind: 'book', title: '罪と罰', creator: 'ドストエフスキー', genres: ['ロシア文学'],
@@ -87,5 +87,21 @@ describe('取り込みリンク', () => {
     const bad = encodeImport({ b1: { status: 'done', deleted: true } as never });
     expect(decodeImport(bad)).toEqual({ b1: { status: 'done' } });
     expect(decodeImport('壊れた')).toBeNull();
+  });
+});
+
+describe('選択肢ごとの件数', () => {
+  const entries = mergeEntries(catalog, { b002: { status: 'reading' } });
+  it('他のグループの条件を掛けて数え、同じグループの選択は数に影響しない', () => {
+    const f = { ...DEFAULT_FILTERS, kinds: ['book' as Kind], genres: ['哲学'] };
+    const c = facetCounts(entries, f, [0, 3]);
+    // ジャンルの件数は「種類=本」の条件だけを掛けて数える（ジャンル同士は OR なので、選んだジャンルで減らさない）
+    expect(Object.fromEntries(c.genres)).toEqual({ ロシア文学: 1, 哲学: 1 });
+    // 種類の件数は「ジャンル=哲学」を掛けて数える。アニメは 0 件
+    expect(c.kinds.get('book')).toBe(1);
+    expect(c.kinds.get('anime') ?? 0).toBe(0);
+    expect(c.statuses.get('reading')).toBe(1);
+    expect(c.statuses.get('unread') ?? 0).toBe(0);
+    expect(c.hasLv).toBe(true);
   });
 });

@@ -18,7 +18,7 @@ Firebase の設定が無いときは、この端末（ブラウザ）だけに�
 ```sh
 python3 -I scripts/check_aozora.py   # 青空文庫と照合 → data/research/aozora.json
 python3 -I scripts/check_ndl.py      # NDL の公開範囲（ゆっくり実行、途中再開可）→ data/research/ndl.json
-npm run catalog                      # public/catalog.json を作り直す
+npm run catalog                      # public/catalog.json を作り直す（リポジトリには入れない。TMDB のキーがあれば先に scripts/fetch_tmdb.py）
 ```
 
 作品の追加・修正は `data/items.json`、あらすじ・難易度・ページ数・配信先は `data/enrich.json` に書く。

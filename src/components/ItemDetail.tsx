@@ -1,4 +1,4 @@
-import { ArrowLeft, BookOpen, Heart, MessageSquareText, NotebookPen, Pencil, Trash2, X } from 'lucide-react';
+import { ArrowLeft, BookOpen, Heart, MessageSquareText, NotebookPen, Pencil, Trash2, Tv, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { KIND_LABEL, statusLabel } from '../lib/entries';
 import type { Access, Entry, Status, UserRecord } from '../types';
@@ -28,8 +28,12 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal
       onClose();
     }
   };
-  const free = e.access.filter((a) => a.free);
-  const paid = e.access.filter((a) => !a.free);
+  const video = e.kind === 'film' || e.kind === 'drama' || e.kind === 'anime';
+  // 映像は「いま観られる場所」（JustWatch の配信情報）をひとまとめに出す。元リストの配信メモは注記に残る。
+  const watch = video ? e.access.filter((a) => a.type === 'streaming') : [];
+  const rest = e.access.filter((a) => !watch.includes(a));
+  const free = rest.filter((a) => a.free);
+  const paid = rest.filter((a) => !a.free);
 
   return (
     <article className="detail">
@@ -53,11 +57,10 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal
         >
           <Heart size={22} fill={e.keep ? 'currentColor' : 'none'} />
         </button>
-        {inModal && (
-          <button className="icon-btn" onClick={onClose} aria-label="閉じる">
-            <X size={22} />
-          </button>
-        )}
+        {/* 右パネルでは×で閉じる（スマホは全画面なので←で戻る） */}
+        <button className={`icon-btn ${inModal ? '' : 'pane-close'}`} onClick={onClose} aria-label="閉じる" title="閉じる">
+          <X size={22} />
+        </button>
       </div>
 
       <p className="genres">
@@ -91,6 +94,38 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal
       )}
       {!canEdit && <p className="hint">ログインすると記録できます。</p>}
 
+      {video && e.tmdbCheckedAt && (
+        <section>
+          <h3>
+            <Tv size={16} aria-hidden /> いま観られる場所
+          </h3>
+          {watch.length > 0 ? (
+            <dl className="watch">
+              {WATCH_ORDER.map((kind) => {
+                const names = [...new Set(watch.filter((a) => a.note === kind).map((a) => a.label))];
+                return names.length > 0 ? (
+                  <div key={kind}>
+                    <dt>{kind}</dt>
+                    <dd>
+                      <a href={watch[0].url} target="_blank" rel="noopener noreferrer">
+                        {names.join('、')}
+                      </a>
+                    </dd>
+                  </div>
+                ) : null;
+              })}
+            </dl>
+          ) : (
+            <p className="hint">国内の配信は見つかりませんでした。</p>
+          )}
+          <p className="source">
+            {e.tmdbCheckedAt} 時点・配信情報：
+            <a href="https://www.justwatch.com/jp" target="_blank" rel="noopener noreferrer">
+              JustWatch
+            </a>
+          </p>
+        </section>
+      )}
       {free.length > 0 && <AccessList title="無料で読める" items={free} />}
       {paid.length > 0 && <AccessList title={e.kind === 'game' ? '遊べる場所' : '配信・購入'} items={paid} />}
 
@@ -170,6 +205,8 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal
     </article>
   );
 }
+
+const WATCH_ORDER = ['見放題', '広告つき無料', '無料', 'レンタル', '購入'];
 
 function AccessList({ title, items }: { title: string; items: Access[] }) {
   return (

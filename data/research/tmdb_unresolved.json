@@ -1,0 +1,352 @@
+{
+ "a010": {
+  "title": "スカイ・クロラ The Sky Crawlers",
+  "year": null,
+  "creator": "監督：押井守",
+  "cands": [
+   "movie:15877 スカイ・クロラ (2008) pop=3"
+  ]
+ },
+ "d001": {
+  "title": "VIVANT",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "tv:218038 VIVANT (2023) pop=20",
+   "movie:1653140 VIVANT (2026) pop=3",
+   "movie:1130079 Vivant (2023) pop=1",
+   "movie:654323 愛する人に伝える言葉 (2021) pop=1",
+   "movie:372346 Vivant! (2015) pop=0",
+   "movie:1696776 Vivant (2025) pop=0"
+  ]
+ },
+ "a011": {
+  "title": "リトルウィッチアカデミア",
+  "year": null,
+  "creator": "TRIGGER（監督：吉成曜）",
+  "cands": [
+   "tv:69293 リトルウィッチアカデミア (2017) pop=17",
+   "movie:182131 リトルウィッチアカデミア (2013) pop=2",
+   "movie:347413 リトルウィッチアカデミア 魔法仕掛けのパレード (2015) pop=2"
+  ]
+ },
+ "f018": {
+  "title": "ヒトラーの忘れ物",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f038": {
+  "title": "新感線",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:1652548 劇団☆新感線 ゲキ×シネ 『バサラオ』 (2024) pop=1",
+   "movie:1116918 劇団☆新感線『狐晴明九尾狩』 (2021) pop=1",
+   "movie:1200532 劇団☆新感線『神州無頼街』 (2022) pop=1",
+   "movie:406096 劇団☆新感線 「ZIPANG PUNK〜五右衛門ロック III」 (2014) pop=1",
+   "movie:1646793 劇団☆新感線 薔薇とサムライ２－海賊女王の帰還－ (2024) pop=0"
+  ]
+ },
+ "f063": {
+  "title": "アポカリプス",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:1507696 アポカリプスZ：新しい世界 (2026) pop=27",
+   "movie:246655 X-MEN：アポカリプス (2016) pop=15",
+   "movie:1577 バイオハザードII アポカリプス (2004) pop=6",
+   "movie:1118031 アポカリプスZ ～終末の始まり～ (2024) pop=8",
+   "movie:1765279 ドクター アポカリプス (None) pop=0",
+   "movie:350362 ゾンビ・アポカリプス　アンデッド・ワールド (2015) pop=1"
+  ]
+ },
+ "f064": {
+  "title": "ゴンドラ",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:422498 ゴンドラ (1987) pop=1",
+   "movie:459919 ゴンドラ (1997) pop=0",
+   "movie:1186679 Gondola (2024) pop=1"
+  ]
+ },
+ "f083": {
+  "title": "ゴーストランドの悲劇",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f141": {
+  "title": "グラスロード",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "d016": {
+  "title": "パワーレンジャー",
+  "year": null,
+  "creator": "ハイム・サバン、シュキ・レヴィ",
+  "cands": [
+   "tv:2328 パワーレンジャー (1993) pop=49",
+   "movie:305470 パワーレンジャー (2017) pop=8",
+   "movie:9070 パワーレンジャー (1995) pop=4",
+   "movie:6499 パワーレンジャー・ターボ・映画版・誕生!ターボパワー (1997) pop=3",
+   "movie:1068141 Mighty Morphin Power Rangers: Once & Always (2023) pop=3"
+  ]
+ },
+ "f177": {
+  "title": "ミスターゴー",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f190": {
+  "title": "WALKING MAN",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:619589 WALKING MAN (2019) pop=1",
+   "movie:687 デッドマン・ウォーキング (1995) pop=5",
+   "movie:194103 Dead Man Walking (1988) pop=1",
+   "movie:1011519 Walking Man (2022) pop=0",
+   "movie:1360823 Seth Meyers: Dad Man Walking (2024) pop=1",
+   "movie:382132 Walking Man (2002) pop=0"
+  ]
+ },
+ "f217": {
+  "title": "東京難民",
+  "year": 2011,
+  "creator": "佐々部清",
+  "cands": [
+   "movie:294422 東京難民 (2014) pop=1"
+  ]
+ },
+ "f254": {
+  "title": "エンド・オブ・ワールド",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:285 パイレーツ・オブ・カリビアン／ワールド・エンド (2007) pop=16",
+   "movie:88005 エンド・オブ・ザ・ワールド (2012) pop=6",
+   "movie:340382 進撃の巨人 ATTACK ON TITAN エンド オブ ザ ワールド (2015) pop=4",
+   "movie:30944 エンド・オブ・ザ・ワールド (2000) pop=2",
+   "movie:172721 エンド・オブ・ザ・ワールド (2013) pop=1",
+   "movie:27837 機動戦士ガンダム00 スペシャルエディションII エンド・オブ・ワールド (2009) pop=2"
+  ]
+ },
+ "f273": {
+  "title": "IT",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "tv:2710 フィラデルフィアは今日も晴れ (2005) pop=585",
+   "tv:19614 IT／イット (1990) pop=16",
+   "tv:2490 ハイっ、こちらIT課! (2006) pop=32",
+   "tv:200875 IT／イット ウェルカム・トゥ・デリー \"それ\"が見えたら、終わり。 (2025) pop=35",
+   "movie:346364 IT／イット “それ”が見えたら、終わり。 (2017) pop=13",
+   "tv:32716 とび蹴りアチョ〜ズ (2011) pop=23"
+  ]
+ },
+ "a029": {
+  "title": "ベティ・ブープ（短編アニメ）",
+  "year": 1930,
+  "creator": "マックス・フライシャー",
+  "cands": [
+   "movie:222577 ベティ・ブープのハリウッド・ミステリー (1989) pop=1"
+  ]
+ },
+ "f283": {
+  "title": "つなぐ",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "tv:95559 なつなぐ！ (2020) pop=4",
+   "movie:4347 つぐない (2007) pop=11",
+   "movie:50014 ヘルプ 〜心がつなぐストーリー〜 (2011) pop=12",
+   "tv:217325 夕暮れに、手をつなぐ (2023) pop=6",
+   "tv:250670 マクストン・ホール ～私たちをつなぐ世界～ (2024) pop=18",
+   "tv:212204 輝くウォーターメロン～僕らをつなぐ恋うた～ (2023) pop=15"
+  ]
+ },
+ "f331": {
+  "title": "スピリッツ・オブ・ジ・エア",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f342": {
+  "title": "赫い女",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:88931 赫い髪の女 (1979) pop=1"
+  ]
+ },
+ "f358": {
+  "title": "アスファルト",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:16958 アスファルト・ジャングル (1950) pop=3",
+   "movie:505746 アスファルト・バーニング (2020) pop=3",
+   "movie:628922 アスファルト・シティ (2024) pop=3",
+   "movie:1445562 アスファルト・ガール (1964) pop=0",
+   "movie:912555 アスファルトにねむる (1977) pop=0"
+  ]
+ },
+ "f363": {
+  "title": "ファウスト",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:77560 ファウスト (2011) pop=2",
+   "movie:861048 ネオ・ファウスト (1999) pop=1",
+   "movie:18919 ファウスト (1994) pop=1",
+   "movie:10728 Faust - Eine deutsche Volkssage (1926) pop=3"
+  ]
+ },
+ "f366": {
+  "title": "エベレスト",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:253412 エベレスト (2015) pop=7",
+   "movie:21736 エベレスト (1998) pop=1",
+   "movie:1156649 ラクパ・シェルパ: エベレストの女王 (2024) pop=1",
+   "movie:630094 オーバー・エベレスト 陰謀の氷壁 (2019) pop=1",
+   "movie:770172 ポーター: エベレストでの秘話 (2020) pop=0",
+   "movie:1044050 エベレストに消えたマイケルを捜して (2023) pop=1"
+  ]
+ },
+ "f370": {
+  "title": "パンデミックフライト",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f417": {
+  "title": "VOICE112の奇跡",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "tv:69087 ボイス～112の奇跡～ (2017) pop=17"
+  ]
+ },
+ "f425": {
+  "title": "マイハッピーファミリー",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f448": {
+  "title": "宇宙人ワンさんとの遭遇",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f453": {
+  "title": "麻花売りの女",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f456": {
+  "title": "バードシット",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f459": {
+  "title": "アメリカンハート",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f465": {
+  "title": "ブコバルに手紙は届かない",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:341257 Vukovar, jedna priča (1994) pop=1"
+  ]
+ },
+ "f472": {
+  "title": "ギニーピッグ",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:18334 ギニーピッグ 悪魔の実験 (1985) pop=5",
+   "movie:36073 ギニーピッグ2 血肉の華 (1985) pop=4",
+   "movie:32292 ザ・ギニーピッグ マンホールの中の人魚 (1988) pop=4",
+   "movie:69859 メーキング・オブ・ギニーピッグ (1986) pop=1",
+   "movie:36232 ザ・ギニーピッグ2 ノートルダムのアンドロイド (1989) pop=1",
+   "movie:568688 ギニーピッグ　惨殺スペシャル (1988) pop=0"
+  ]
+ },
+ "f474": {
+  "title": "カオスシチリア物語",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f477": {
+  "title": "エコエコアザラク",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "tv:37457 エコエコアザラク (1997) pop=7",
+   "tv:205268 エコエコアザラク〜眼〜 (2004) pop=2",
+   "movie:790252 エコエコアザラク (2007) pop=0",
+   "movie:113632 EKOEKO AZARAK エコエコアザラク (2001) pop=1",
+   "movie:71057 エコエコアザラク -WIZARD OF DARKNESS- (1995) pop=2",
+   "movie:423344 エコエコアザラク R-page (2006) pop=1"
+  ]
+ },
+ "f479": {
+  "title": "ラストファンタジー",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f480": {
+  "title": "この愛を忘れない",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "f487": {
+  "title": "遭難者",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "movie:64564 Les Naufragés de l'ile de la Tortue (1976) pop=1",
+   "movie:215040 조난자들 (2013) pop=1"
+  ]
+ },
+ "f496": {
+  "title": "ザ・ライフ大麻汚染",
+  "year": null,
+  "creator": "",
+  "cands": []
+ },
+ "a036": {
+  "title": "マクロス（シリーズ）",
+  "year": null,
+  "creator": "",
+  "cands": [
+   "tv:5857 マクロスF (2008) pop=40",
+   "tv:66111 マクロスΔ (2016) pop=20",
+   "tv:21735 マクロス7 (1994) pop=20",
+   "tv:60682 マクロス ゼロ (2002) pop=5",
+   "tv:21734 超時空要塞マクロス (1982) pop=17",
+   "movie:258156 マクロスFB7 銀河流魂 オレノウタヲキケ！ (2012) pop=2"
+  ]
+ },
+ "f511": {
+  "title": "少年少女の友情は生き残れるか",
+  "year": null,
+  "creator": "",
+  "cands": []
+ }
+}

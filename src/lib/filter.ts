@@ -52,25 +52,63 @@ const sortKey: Record<Exclude<Sort, 'added'>, (e: Entry) => string | number | un
   status: (e) => STATUS_ORDER.indexOf(e.status),
 };
 
+/** 絞り込みのグループ。グループ同士は AND、グループ内の選択肢は OR。 */
+export type Facet = 'q' | 'kinds' | 'statuses' | 'genres' | 'free' | 'keep' | 'lv' | 'pg' | 'rating';
+
+/** e が f の条件に合うか。skip に挙げたグループは見ない（選択肢ごとの件数を数えるため）。 */
+export function matches(e: Entry, f: Filters, skip?: Facet): boolean {
+  const q = skip === 'q' ? '' : fold(f.q);
+  const lvOn = skip !== 'lv' && (f.lvMin > 1 || f.lvMax < 5);
+  const lv = e.difficulty?.level;
+  const pg = e.pages?.count;
+  return (
+    (!q || fold(e.title).includes(q) || fold(e.creator).includes(q)) &&
+    (skip === 'kinds' || !f.kinds.length || f.kinds.includes(e.kind)) &&
+    (skip === 'statuses' || !f.statuses.length || f.statuses.includes(e.status)) &&
+    (skip === 'genres' || !f.genres.length || e.genres.some((g) => f.genres.includes(g))) &&
+    (skip === 'free' || !f.free || hasFreeAccess(e)) &&
+    (skip === 'keep' || !f.keep || e.keep) &&
+    (!lvOn || (lv != null && lv >= f.lvMin && lv <= f.lvMax)) &&
+    (skip === 'pg' || !f.pgMin || (pg != null && pg >= f.pgMin)) &&
+    (skip === 'pg' || !f.pgMax || (pg != null && pg <= f.pgMax)) &&
+    (skip === 'rating' || !f.rMin || (e.rating ?? 0) >= f.rMin)
+  );
+}
+
+export type FacetCounts = {
+  kinds: Map<string, number>;
+  statuses: Map<string, number>;
+  genres: [string, number][];
+  free: number;
+  keep: number;
+  ratings: Map<number, number>;
+  hasLv: boolean;
+  hasPg: boolean;
+};
+
+/** 選択肢ごとに「それを選んだら何件になるか」を数える（他のグループの条件はそのまま）。 */
+export function facetCounts(entries: Entry[], f: Filters, ratingSteps: number[]): FacetCounts {
+  const base = (skip: Facet) => entries.filter((e) => matches(e, f, skip));
+  const tally = (list: Entry[], keys: (e: Entry) => string[]) => {
+    const m = new Map<string, number>();
+    for (const e of list) for (const k of keys(e)) m.set(k, (m.get(k) ?? 0) + 1);
+    return m;
+  };
+  const byRating = base('rating');
+  return {
+    kinds: tally(base('kinds'), (e) => [e.kind]),
+    statuses: tally(base('statuses'), (e) => [e.status]),
+    genres: genreCounts(base('genres')),
+    free: base('free').filter(hasFreeAccess).length,
+    keep: base('keep').filter((e) => e.keep).length,
+    ratings: new Map(ratingSteps.map((v) => [v, byRating.filter((e) => !v || (e.rating ?? 0) >= v).length])),
+    hasLv: base('lv').some((e) => e.difficulty),
+    hasPg: base('pg').some((e) => e.pages),
+  };
+}
+
 export function applyFilters(entries: Entry[], f: Filters): Entry[] {
-  const q = fold(f.q);
-  const lvOn = f.lvMin > 1 || f.lvMax < 5;
-  const list = entries.filter((e) => {
-    const lv = e.difficulty?.level;
-    const pg = e.pages?.count;
-    return (
-      (!q || fold(e.title).includes(q) || fold(e.creator).includes(q)) &&
-      (!f.kinds.length || f.kinds.includes(e.kind)) &&
-      (!f.statuses.length || f.statuses.includes(e.status)) &&
-      (!f.genres.length || e.genres.some((g) => f.genres.includes(g))) &&
-      (!f.free || hasFreeAccess(e)) &&
-      (!f.keep || e.keep) &&
-      (!lvOn || (lv != null && lv >= f.lvMin && lv <= f.lvMax)) &&
-      (!f.pgMin || (pg != null && pg >= f.pgMin)) &&
-      (!f.pgMax || (pg != null && pg <= f.pgMax)) &&
-      (!f.rMin || (e.rating ?? 0) >= f.rMin)
-    );
-  });
+  const list = entries.filter((e) => matches(e, f));
   if (f.sort === 'added') return f.desc ? list.reverse() : list;
   const key = sortKey[f.sort];
   const dir = f.desc ? -1 : 1;

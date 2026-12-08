@@ -2105,5 +2105,711 @@
     "url": "https://dl.ndl.go.jp/pid/12578407"
    }
   ]
+ },
+ "b059": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "幻滅",
+   "cnt": "500",
+   "creator": "バルザック"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b060": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "感情教育",
+   "cnt": "500",
+   "creator": "フローベール"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b061": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "パルムの僧院",
+   "cnt": "500",
+   "creator": "スタンダール"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b062": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "運命論者ジャックとその主人",
+   "cnt": "500",
+   "creator": "ディドロ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b063": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "レ・ミゼラブル",
+   "cnt": "500",
+   "creator": "ユゴー"
+  },
+  "digitalCount": 5,
+  "editions": [
+   {
+    "pid": "12578018",
+    "title": "レ・ミゼラブル",
+    "volume": "1",
+    "issued": "1970.",
+    "publisher": "潮出版社",
+    "creators": [
+     "Hugo, Victor, 1802-1885",
+     "斎藤, 正直, 1911-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12578018"
+   },
+   {
+    "pid": "12578019",
+    "title": "レ・ミゼラブル",
+    "volume": "2",
+    "issued": "1970.",
+    "publisher": "潮出版社",
+    "creators": [
+     "Hugo, Victor, 1802-1885",
+     "斎藤, 正直, 1911-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12578019"
+   },
+   {
+    "pid": "12578020",
+    "title": "レ・ミゼラブル",
+    "volume": "3",
+    "issued": "1970.",
+    "publisher": "潮出版社",
+    "creators": [
+     "Hugo, Victor, 1802-1885",
+     "斎藤, 正直, 1911-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12578020"
+   },
+   {
+    "pid": "12578021",
+    "title": "レ・ミゼラブル",
+    "volume": "4",
+    "issued": "1970.",
+    "publisher": "潮出版社",
+    "creators": [
+     "Hugo, Victor, 1802-1885",
+     "斎藤, 正直, 1911-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12578021"
+   },
+   {
+    "pid": "12578022",
+    "title": "レ・ミゼラブル",
+    "volume": "5",
+    "issued": "1970.",
+    "publisher": "潮出版社",
+    "creators": [
+     "Hugo, Victor, 1802-1885",
+     "斎藤, 正直, 1911-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12578022"
+   }
+  ]
+ },
+ "b064": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "モンテ・クリスト伯",
+   "cnt": "500",
+   "creator": "デュマ"
+  },
+  "digitalCount": 9,
+  "editions": [
+   {
+    "pid": "1180761",
+    "title": "モンテ・クリスト伯",
+    "volume": "第2巻",
+    "issued": "昭和8",
+    "publisher": "新潮社",
+    "creators": [
+     "Dumas, Alexandre, 1802-1870",
+     "山内, 義雄, 1894-1973"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1180761"
+   },
+   {
+    "pid": "1180771",
+    "title": "モンテ・クリスト伯",
+    "volume": "第3巻",
+    "issued": "昭和8",
+    "publisher": "新潮社",
+    "creators": [
+     "Dumas, Alexandre, 1802-1870",
+     "山内, 義雄, 1894-1973"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1180771"
+   },
+   {
+    "pid": "14788715",
+    "title": "モンテ・クリスト伯",
+    "volume": "1",
+    "issued": "1976.",
+    "publisher": "潮出版社",
+    "creators": [
+     "Dumas, Alexandre, 1802-1870"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14788715"
+   },
+   {
+    "pid": "1699049",
+    "title": "モンテ・クリスト伯",
+    "volume": "上巻",
+    "issued": "昭和24",
+    "publisher": "大泉書店",
+    "creators": [
+     "Dumas, Alexandre, 1802-1870",
+     "山内, 義雄, 1894-1973",
+     "大宅, 壮一, 1900-1970"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1699049"
+   },
+   {
+    "pid": "14788716",
+    "title": "モンテ・クリスト伯",
+    "volume": "2",
+    "issued": "1976.",
+    "publisher": "潮出版社",
+    "creators": [
+     "Dumas, Alexandre, 1802-1870"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14788716"
+   },
+   {
+    "pid": "1699047",
+    "title": "モンテ・クリスト伯",
+    "volume": "中巻",
+    "issued": "昭和25",
+    "publisher": "大泉書店",
+    "creators": [
+     "Dumas, Alexandre, 1802-1870",
+     "山内, 義雄, 1894-1973",
+     "大宅, 壮一, 1900-1970"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1699047"
+   },
+   {
+    "pid": "14788717",
+    "title": "モンテ・クリスト伯",
+    "volume": "3",
+    "issued": "1976.",
+    "publisher": "潮出版社",
+    "creators": [
+     "Dumas, Alexandre, 1802-1870"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14788717"
+   },
+   {
+    "pid": "1699048",
+    "title": "モンテ・クリスト伯",
+    "volume": "下巻",
+    "issued": "昭和25",
+    "publisher": "大泉書店",
+    "creators": [
+     "Dumas, Alexandre, 1802-1870",
+     "山内, 義雄, 1894-1973",
+     "大宅, 壮一, 1900-1970"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1699048"
+   },
+   {
+    "pid": "14788718",
+    "title": "モンテ・クリスト伯",
+    "volume": "4",
+    "issued": "1976.",
+    "publisher": "潮出版社",
+    "creators": [
+     "Dumas, Alexandre, 1802-1870"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14788718"
+   }
+  ]
+ },
+ "b065": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ガルガンチュワ物語",
+   "cnt": "500",
+   "creator": "ラブレー"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "9961257",
+    "title": "ガルガンチュワ物語",
+    "volume": "第1之書",
+    "issued": "1973",
+    "publisher": "岩波書店",
+    "creators": [
+     "Rabelais, Francois, 1490-  渡辺, 一夫, 1901-1975"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/9961257"
+   }
+  ]
+ },
+ "b066": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "パンタグリュエル物語",
+   "cnt": "500",
+   "creator": "ラブレー"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "10194274",
+    "title": "パンタグリュエル物語",
+    "volume": "ラブレー第2之書",
+    "issued": "1991.11",
+    "publisher": "岩波書店",
+    "creators": [
+     "Rabelais, François, 1490-1553?",
+     "渡辺, 一夫, 1901-1975"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/10194274"
+   }
+  ]
+ },
+ "b067": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "神々は渇く",
+   "cnt": "500",
+   "creator": "フランス"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b068": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "自由への道",
+   "cnt": "500",
+   "creator": "サルトル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b069": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "夜間飛行",
+   "cnt": "500",
+   "creator": "テグジュペリ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b070": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "地下鉄のザジ",
+   "cnt": "500",
+   "creator": "クノー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b071": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "夜の果てへの旅",
+   "cnt": "500",
+   "creator": "セリーヌ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b072": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "居酒屋",
+   "cnt": "500",
+   "creator": "ゾラ"
+  },
+  "digitalCount": 4,
+  "editions": [
+   {
+    "pid": "1237491",
+    "title": "居酒屋",
+    "volume": "前篇",
+    "issued": "昭和7",
+    "publisher": "春陽堂",
+    "creators": [
+     "Zola, Emile Edouard Charles Antoine, 1840-1902",
+     "斎藤, 一寛, 1900-1978"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1237491"
+   },
+   {
+    "pid": "1237501",
+    "title": "居酒屋",
+    "volume": "後篇",
+    "issued": "昭和8",
+    "publisher": "春陽堂",
+    "creators": [
+     "Zola, Emile Edouard Charles Antoine, 1840-1902",
+     "斎藤, 一寛, 1900-1978"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1237501"
+   },
+   {
+    "pid": "1693644",
+    "title": "居酒屋",
+    "volume": "上巻",
+    "issued": "昭和31",
+    "publisher": "角川書店",
+    "creators": [
+     "Zola, Emile Edouard Charles Antoine, 1840-1902",
+     "斎藤, 一寛, 1900-1978"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1693644"
+   },
+   {
+    "pid": "1693645",
+    "title": "居酒屋",
+    "volume": "下巻",
+    "issued": "昭和31",
+    "publisher": "角川書店",
+    "creators": [
+     "Zola, Emile Edouard Charles Antoine, 1840-1902",
+     "斎藤, 一寛, 1900-1978"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1693645"
+   }
+  ]
+ },
+ "b073": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ユリシーズ",
+   "cnt": "500",
+   "creator": "ジョイス"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "1217763",
+    "title": "ユリシーズ",
+    "volume": "第2",
+    "issued": "昭和7",
+    "publisher": "岩波書店",
+    "creators": [
+     "Joyce, James, 1882-1941",
+     "森田, 草平, 1881-1949"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1217763"
+   },
+   {
+    "pid": "1217770",
+    "title": "ユリシーズ",
+    "volume": "第3",
+    "issued": "昭和7",
+    "publisher": "岩波書店",
+    "creators": [
+     "Joyce, James, 1882-1941",
+     "森田, 草平, 1881-1949"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1217770"
+   }
+  ]
+ },
+ "b074": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "鳩の翼",
+   "cnt": "500",
+   "creator": "ジェイムズ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b075": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "荒涼館",
+   "cnt": "500",
+   "creator": "ディケンズ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b076": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "トリストラム・シャンディ",
+   "cnt": "500",
+   "creator": "スターン"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "9396335",
+    "title": "トリストラム・シャンディ氏の生活と意見",
+    "volume": null,
+    "issued": "1987.10",
+    "publisher": "八潮出版社",
+    "creators": [
+     "Sterne, Laurence, 1713-1768",
+     "綱島, 窈, 1914-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/9396335"
+   }
+  ]
+ },
+ "b077": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "虚栄の市",
+   "cnt": "500",
+   "creator": "サッカレー"
+  },
+  "digitalCount": 4,
+  "editions": [
+   {
+    "pid": "1136346",
+    "title": "虚栄の市",
+    "volume": "第1",
+    "issued": "昭和23",
+    "publisher": "岩波書店",
+    "creators": [
+     "Thackeray, William Makepeace, 1811-1863",
+     "三宅, 幾三郎, 1897-1941"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1136346"
+   },
+   {
+    "pid": "1136352",
+    "title": "虚栄の市",
+    "volume": "第2",
+    "issued": "昭和23",
+    "publisher": "岩波書店",
+    "creators": [
+     "Thackeray, William Makepeace, 1811-1863",
+     "三宅, 幾三郎, 1897-1941"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1136352"
+   },
+   {
+    "pid": "1136356",
+    "title": "虚栄の市",
+    "volume": "第3",
+    "issued": "昭和23",
+    "publisher": "岩波書店",
+    "creators": [
+     "Thackeray, William Makepeace, 1811-1863",
+     "三宅, 幾三郎, 1897-1941"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1136356"
+   },
+   {
+    "pid": "1136363",
+    "title": "虚栄の市",
+    "volume": "第4",
+    "issued": "昭和23",
+    "publisher": "岩波書店",
+    "creators": [
+     "Thackeray, William Makepeace, 1811-1863",
+     "三宅, 幾三郎, 1897-1941"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1136363"
+   }
+  ]
+ },
+ "b078": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "トム・ジョウンズ",
+   "cnt": "500",
+   "creator": "フィールディング"
+  },
+  "digitalCount": 4,
+  "editions": [
+   {
+    "pid": "14938443",
+    "title": "トム・ジョウンズ",
+    "volume": "1",
+    "issued": "1975",
+    "publisher": "岩波書店",
+    "creators": [
+     "Fielding, Henry, 1707-1754",
+     "朱牟田, 夏雄, 1906-1987"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14938443"
+   },
+   {
+    "pid": "14938444",
+    "title": "トム・ジョウンズ",
+    "volume": "2",
+    "issued": "1975",
+    "publisher": "岩波書店",
+    "creators": [
+     "Fielding, Henry, 1707-1754",
+     "朱牟田, 夏雄, 1906-1987"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14938444"
+   },
+   {
+    "pid": "14938445",
+    "title": "トム・ジョウンズ",
+    "volume": "3",
+    "issued": "1975",
+    "publisher": "岩波書店",
+    "creators": [
+     "Fielding, Henry, 1707-1754",
+     "朱牟田, 夏雄, 1906-1987"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14938445"
+   },
+   {
+    "pid": "14938446",
+    "title": "トム・ジョウンズ",
+    "volume": "4",
+    "issued": "1975",
+    "publisher": "岩波書店",
+    "creators": [
+     "Fielding, Henry, 1707-1754",
+     "朱牟田, 夏雄, 1906-1987"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14938446"
+   }
+  ]
+ },
+ "b079": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ハックルベリー・フィンの冒険",
+   "cnt": "500",
+   "creator": "トウェイン"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "12918906",
+    "title": "ハックルベリー=フィンの冒険",
+    "volume": "下",
+    "issued": "1976.11.",
+    "publisher": "偕成社",
+    "creators": [
+     "Twain, Mark, 1835-1910",
+     "吉田, 甲子太郎, 1894-1957",
+     "桜井, 誠, 1912-1983"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12918906"
+   },
+   {
+    "pid": "12929117",
+    "title": "ハックルベリー=フィンの冒険",
+    "volume": "上",
+    "issued": "1976.11.",
+    "publisher": "偕成社",
+    "creators": [
+     "Twain, Mark, 1835-1910",
+     "吉田, 甲子太郎, 1894-1957",
+     "桜井, 誠, 1912-1983"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12929117"
+   }
+  ]
+ },
+ "b080": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "白鯨",
+   "cnt": "500",
+   "creator": "メルヴィル"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "1691309",
+    "title": "白鯨",
+    "volume": "上巻",
+    "issued": "昭和27",
+    "publisher": "新潮社",
+    "creators": [
+     "Melville, Herman, 1819-1891",
+     "田中, 西二郎, 1907-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1691309"
+   },
+   {
+    "pid": "1691310",
+    "title": "白鯨",
+    "volume": "下巻",
+    "issued": "昭和27",
+    "publisher": "新潮社",
+    "creators": [
+     "Melville, Herman, 1819-1891",
+     "田中, 西二郎, 1907-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1691310"
+   }
+  ]
+ },
+ "b081": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "オーギー・マーチの冒険",
+   "cnt": "500",
+   "creator": "ベロー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b082": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ビラヴド",
+   "cnt": "500",
+   "creator": "モリスン"
+  },
+  "digitalCount": 0,
+  "editions": []
  }
 }

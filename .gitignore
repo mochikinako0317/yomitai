@@ -5,3 +5,5 @@ dist/
 *.log
 *.tsbuildinfo
 __pycache__/
+.cache/
+public/catalog.json

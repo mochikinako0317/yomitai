@@ -2951,10 +2951,19 @@
  {
   "id": "f018",
   "kind": "film",
-  "title": "ヒトラーの忘れ物",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：UNEXT"
+  "title": "ヒトラーの忘れもの",
+  "creator": "マーチン・サントフリート",
+  "genres": [
+   "戦争",
+   "ドラマ",
+   "歴史"
+  ],
+  "note": "2015年。リスト作成時の配信メモ：UNEXT",
+  "wikidata": "Q19702971",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ヒトラーの忘れもの"
+  }
  },
  {
   "id": "f019",
@@ -4091,10 +4100,13 @@
  {
   "id": "f083",
   "kind": "film",
-  "title": "ゴーストランドの悲劇",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Amazon"
+  "title": "ゴーストランドの惨劇",
+  "creator": "パスカル・ロジェ",
+  "genres": [
+   "ホラー"
+  ],
+  "note": "2018年。リスト作成時の配信メモ：Amazon",
+  "wikidata": "Q47461221"
  },
  {
   "id": "f084",
@@ -5826,10 +5838,14 @@
  {
   "id": "f177",
   "kind": "film",
-  "title": "ミスターゴー",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "ミスター・GO!",
+  "creator": "キム・ヨンファ",
+  "genres": [
+   "ドラマ",
+   "コメディ"
+  ],
+  "note": "2013年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q13765567"
  },
  {
   "id": "f178",
@@ -7159,9 +7175,12 @@
   "id": "f263",
   "kind": "film",
   "title": "魔性の香り",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "池田敏春",
+  "genres": [
+   "ドラマ",
+   "謎"
+  ],
+  "note": "1985年。リスト作成時の配信メモ：Disney+"
  },
  {
   "id": "f264",
@@ -7522,9 +7541,13 @@
   "id": "f285",
   "kind": "film",
   "title": "子宮に沈める",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "緒方貴臣",
+  "genres": [
+   "サスペンス",
+   "犯罪",
+   "ドラマ"
+  ],
+  "note": "2013年。リスト作成時の配信メモ：Disney+"
  },
  {
   "id": "f286",
@@ -8045,19 +8068,19 @@
  {
   "id": "f317",
   "kind": "film",
-  "title": "ウエスト・サイド物語",
-  "creator": "ロバート・ワイズ、ジェローム・ロビンズ",
+  "title": "ウエスト・サイド・ストーリー",
+  "creator": "スティーヴン・スピルバーグ",
   "genres": [
-   "ミュージカル",
+   "ドラマ",
    "恋愛",
-   "ドラマ"
+   "犯罪"
   ],
-  "wikidata": "Q273704",
+  "note": "2021年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q63643994",
   "source": {
    "label": "Wikipedia",
-   "url": "https://ja.wikipedia.org/wiki/ウエスト・サイド物語_(映画)"
-  },
-  "note": "1961年。リスト作成時の配信メモ：Disney+"
+   "url": "https://ja.wikipedia.org/wiki/ウエスト・サイド・ストーリー_(映画)"
+  }
  },
  {
   "id": "f318",
@@ -8270,9 +8293,13 @@
   "id": "f331",
   "kind": "film",
   "title": "スピリッツ・オブ・ジ・エア",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "アレックス・プロヤス",
+  "genres": [
+   "冒険",
+   "SF"
+  ],
+  "note": "1988年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q7578083"
  },
  {
   "id": "f332",
@@ -8639,10 +8666,13 @@
  {
   "id": "f356",
   "kind": "film",
-  "title": "陽光桜 - YOKO THE CHERRY BLOSSOM -",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "陽光桜－YOKO THE CHERRY BLOSSOM－",
+  "creator": "高橋玄",
+  "genres": [
+   "ドラマ",
+   "コメディ"
+  ],
+  "note": "2015年。リスト作成時の配信メモ：Disney+"
  },
  {
   "id": "f357",
@@ -9029,9 +9059,13 @@
   "id": "f382",
   "kind": "film",
   "title": "ガバリン2 タイムトラぶラー",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "イーサン・ワイリー",
+  "genres": [
+   "コメディ",
+   "ホラー"
+  ],
+  "note": "1987年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q2517390"
  },
  {
   "id": "d018",
@@ -9455,16 +9489,16 @@
   "id": "f407",
   "kind": "film",
   "title": "みんな元気",
-  "creator": "ジュゼッペ・トルナトーレ",
+  "creator": "カーク・ジョーンズ",
   "genres": [
    "ドラマ"
   ],
-  "wikidata": "Q339648",
+  "note": "2009年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q546917",
   "source": {
    "label": "Wikipedia",
-   "url": "https://ja.wikipedia.org/wiki/みんな元気"
-  },
-  "note": "1990年。リスト作成時の配信メモ：Disney+"
+   "url": "https://ja.wikipedia.org/wiki/みんな元気_(2009年の映画)"
+  }
  },
  {
   "id": "f408",
@@ -9550,9 +9584,18 @@
   "id": "f413",
   "kind": "film",
   "title": "アンジェラ",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "リュック・ベッソン",
+  "genres": [
+   "恋愛",
+   "コメディ",
+   "ドラマ"
+  ],
+  "note": "2005年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q531362",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アンジェラ_(2005年の映画)"
+  }
  },
  {
   "id": "f414",
@@ -9601,11 +9644,19 @@
  },
  {
   "id": "f417",
-  "kind": "film",
-  "title": "VOICE112の奇跡",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "kind": "drama",
+  "title": "ボイス～112の奇跡～",
+  "creator": "Ma Jin-won",
+  "genres": [
+   "犯罪",
+   "ドラマ"
+  ],
+  "note": "2017年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q27949148",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ボイス_(テレビドラマ)"
+  }
  },
  {
   "id": "f418",
@@ -9742,9 +9793,12 @@
   "id": "f425",
   "kind": "film",
   "title": "マイハッピーファミリー",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "ナナ・エクチミシヴィリ、Simon Groß",
+  "genres": [
+   "ドラマ"
+  ],
+  "note": "2017年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q28532723"
  },
  {
   "id": "f426",
@@ -10094,10 +10148,19 @@
  {
   "id": "f448",
   "kind": "film",
-  "title": "宇宙人ワンさんとの遭遇",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "宇宙人王（ワン）さんとの遭遇",
+  "creator": "マルコ・マネッティ、アントニオ・マネッティ",
+  "genres": [
+   "SF",
+   "謎",
+   "サスペンス"
+  ],
+  "note": "2011年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q3818753",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/宇宙人王さんとの遭遇"
+  }
  },
  {
   "id": "f449",
@@ -10203,10 +10266,14 @@
  {
   "id": "f456",
   "kind": "film",
-  "title": "バードシット",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "BIRD★SHT",
+  "creator": "ロバート・アルトマン",
+  "genres": [
+   "コメディ",
+   "ファンタジー"
+  ],
+  "note": "1971年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q2924761"
  },
  {
   "id": "f457",
@@ -10239,9 +10306,14 @@
   "id": "f459",
   "kind": "film",
   "title": "アメリカンハート",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "Martin Bell",
+  "genres": [
+   "犯罪",
+   "ドラマ",
+   "恋愛"
+  ],
+  "note": "1992年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q464861"
  },
  {
   "id": "f460",
@@ -10314,9 +10386,12 @@
   "id": "f465",
   "kind": "film",
   "title": "ブコバルに手紙は届かない",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "Boro Drašković",
+  "genres": [
+   "戦争"
+  ],
+  "note": "1994年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q12750038"
  },
  {
   "id": "f466",
@@ -10449,10 +10524,15 @@
  {
   "id": "f474",
   "kind": "film",
-  "title": "カオスシチリア物語",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "カオス・シチリア物語",
+  "creator": "パオロ・タヴィアーニ、ヴィットリオ・タヴィアーニ",
+  "genres": [
+   "ファンタジー",
+   "恋愛",
+   "ドラマ"
+  ],
+  "note": "1984年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q1024937"
  },
  {
   "id": "f475",
@@ -10606,9 +10686,12 @@
   "id": "f487",
   "kind": "film",
   "title": "遭難者",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "ギヨーム・ブラック",
+  "genres": [
+   "コメディ",
+   "ドラマ"
+  ],
+  "note": "2009年。リスト作成時の配信メモ：Disney+"
  },
  {
   "id": "f488",
@@ -11128,5 +11211,1672 @@
   "creator": "",
   "genres": [],
   "note": "作品の特定は未確認"
+ },
+ {
+  "id": "f515",
+  "kind": "film",
+  "title": "はなしかわって",
+  "creator": "ハル・ハートリー",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q6804107",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/はなしかわって"
+  },
+  "note": "2011年。元リストの「話変わって」"
+ },
+ {
+  "id": "f516",
+  "kind": "film",
+  "title": "PEACOCK ピーコック",
+  "creator": "ベルンハルト・ウェンガー",
+  "genres": [
+   "コメディ"
+  ],
+  "wikidata": "Q127699585",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/PEACOCK/ピーコック"
+  },
+  "note": "2024年。元リストの「ピーコック 映画」"
+ },
+ {
+  "id": "f517",
+  "kind": "film",
+  "title": "クローズ・アップ",
+  "creator": "アッバス・キアロスタミ",
+  "genres": [
+   "犯罪",
+   "ドラマ"
+  ],
+  "wikidata": "Q498277",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/クローズ・アップ_(映画)"
+  },
+  "note": "1990年。アッバス・キアロスタミの代表作"
+ },
+ {
+  "id": "f518",
+  "kind": "film",
+  "title": "トスカーナの贋作",
+  "creator": "アッバス・キアロスタミ",
+  "genres": [
+   "ドラマ",
+   "恋愛"
+  ],
+  "wikidata": "Q1214594",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/トスカーナの贋作"
+  },
+  "note": "2010年。アッバス・キアロスタミの代表作"
+ },
+ {
+  "id": "f519",
+  "kind": "film",
+  "title": "友だちのうちはどこ?",
+  "creator": "アッバス・キアロスタミ",
+  "genres": [
+   "ドラマ",
+   "冒険"
+  ],
+  "wikidata": "Q2308266",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/友だちのうちはどこ?"
+  },
+  "note": "1987年。アッバス・キアロスタミの代表作"
+ },
+ {
+  "id": "f520",
+  "kind": "film",
+  "title": "ライク・サムワン・イン・ラブ",
+  "creator": "アッバス・キアロスタミ",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q1059733",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ライク・サムワン・イン・ラブ"
+  },
+  "note": "2012年。アッバス・キアロスタミの代表作"
+ },
+ {
+  "id": "f521",
+  "kind": "film",
+  "title": "わたしは、ダニエル・ブレイク",
+  "creator": "ケン・ローチ",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q23823458",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/わたしは、ダニエル・ブレイク"
+  },
+  "note": "2016年。ケン・ローチの代表作"
+ },
+ {
+  "id": "f522",
+  "kind": "film",
+  "title": "麦の穂をゆらす風",
+  "creator": "ケン・ローチ",
+  "genres": [
+   "ドラマ",
+   "戦争"
+  ],
+  "wikidata": "Q827106",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/麦の穂をゆらす風"
+  },
+  "note": "2006年。ケン・ローチの代表作"
+ },
+ {
+  "id": "f523",
+  "kind": "film",
+  "title": "家族を想うとき",
+  "creator": "ケン・ローチ",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q56604161",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/家族を想うとき"
+  },
+  "note": "2019年。ケン・ローチの代表作"
+ },
+ {
+  "id": "f524",
+  "kind": "film",
+  "title": "天使の分け前",
+  "creator": "ケン・ローチ",
+  "genres": [
+   "ドラマ",
+   "コメディ"
+  ],
+  "wikidata": "Q45318",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/天使の分け前_(映画)"
+  },
+  "note": "2012年。ケン・ローチの代表作"
+ },
+ {
+  "id": "f525",
+  "kind": "film",
+  "title": "ケス",
+  "creator": "ケン・ローチ",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q1500326",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ケス_(映画)"
+  },
+  "note": "1970年。ケン・ローチの代表作"
+ },
+ {
+  "id": "f526",
+  "kind": "film",
+  "title": "サンドラの週末",
+  "creator": "ジャン＝ピエール・ダルデンヌ、リュック・ダルデンヌ",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q15921236",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/サンドラの週末"
+  },
+  "note": "2014年。ダルデンヌ兄弟の代表作"
+ },
+ {
+  "id": "f527",
+  "kind": "film",
+  "title": "少年と自転車",
+  "creator": "リュック・ダルデンヌ、ジャン＝ピエール・ダルデンヌ",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q2072055",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/少年と自転車"
+  },
+  "note": "2011年。ダルデンヌ兄弟の代表作"
+ },
+ {
+  "id": "f528",
+  "kind": "film",
+  "title": "午後８時の訪問者",
+  "creator": "ジャン＝ピエール・ダルデンヌ、リュック・ダルデンヌ",
+  "genres": [
+   "サスペンス",
+   "ドラマ",
+   "犯罪"
+  ],
+  "wikidata": "Q19955845",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/午後8時の訪問者"
+  },
+  "note": "2016年。ダルデンヌ兄弟の代表作"
+ },
+ {
+  "id": "f529",
+  "kind": "film",
+  "title": "ロゼッタ",
+  "creator": "リュック・ダルデンヌ、ジャン＝ピエール・ダルデンヌ",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q1907380",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ロゼッタ_(映画)"
+  },
+  "note": "1999年。ダルデンヌ兄弟の代表作"
+ },
+ {
+  "id": "f530",
+  "kind": "film",
+  "title": "ある子供",
+  "creator": "リュック・ダルデンヌ、ジャン＝ピエール・ダルデンヌ",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q466024",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ある子供"
+  },
+  "note": "2005年。ダルデンヌ兄弟の代表作"
+ },
+ {
+  "id": "f531",
+  "kind": "film",
+  "title": "十二人の怒れる男",
+  "creator": "シドニー・ルメット",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q2345",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/十二人の怒れる男_(映画)"
+  },
+  "note": "1957年。シドニー・ルメットの代表作"
+ },
+ {
+  "id": "f532",
+  "kind": "film",
+  "title": "セルピコ",
+  "creator": "シドニー・ルメット",
+  "genres": [
+   "犯罪",
+   "ドラマ"
+  ],
+  "wikidata": "Q657079",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/セルピコ"
+  },
+  "note": "1973年。シドニー・ルメットの代表作"
+ },
+ {
+  "id": "f533",
+  "kind": "film",
+  "title": "ネットワーク",
+  "creator": "シドニー・ルメット",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q572165",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ネットワーク_(映画)"
+  },
+  "note": "1976年。シドニー・ルメットの代表作"
+ },
+ {
+  "id": "f534",
+  "kind": "film",
+  "title": "その土曜日、7時58分",
+  "creator": "シドニー・ルメット",
+  "genres": [
+   "犯罪",
+   "ドラマ",
+   "サスペンス"
+  ],
+  "wikidata": "Q1321503",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/その土曜日、7時58分"
+  },
+  "note": "2007年。シドニー・ルメットの代表作"
+ },
+ {
+  "id": "f535",
+  "kind": "film",
+  "title": "チャンス",
+  "creator": "ハル・アシュビー",
+  "genres": [
+   "コメディ",
+   "ドラマ"
+  ],
+  "wikidata": "Q945074",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/チャンス_(1979年の映画)"
+  },
+  "note": "1979年。ハル・アシュビーの代表作"
+ },
+ {
+  "id": "f536",
+  "kind": "film",
+  "title": "さらば冬のかもめ",
+  "creator": "ハル・アシュビー",
+  "genres": [
+   "ドラマ",
+   "コメディ"
+  ],
+  "wikidata": "Q1171440",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/さらば冬のかもめ"
+  },
+  "note": "1973年。ハル・アシュビーの代表作"
+ },
+ {
+  "id": "f537",
+  "kind": "film",
+  "title": "シャンプー",
+  "creator": "ハル・アシュビー",
+  "genres": [
+   "コメディ",
+   "ドラマ"
+  ],
+  "wikidata": "Q1534188",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/シャンプー_(映画)"
+  },
+  "note": "1975年。ハル・アシュビーの代表作"
+ },
+ {
+  "id": "f538",
+  "kind": "film",
+  "title": "帰郷",
+  "creator": "ハル・アシュビー",
+  "genres": [
+   "ドラマ",
+   "恋愛",
+   "戦争"
+  ],
+  "wikidata": "Q1114683",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/帰郷_(1978年の映画)"
+  },
+  "note": "1978年。ハル・アシュビーの代表作"
+ },
+ {
+  "id": "f539",
+  "kind": "film",
+  "title": "やさしい人",
+  "creator": "ギヨーム・ブラック",
+  "genres": [
+   "ドラマ",
+   "恋愛"
+  ],
+  "wikidata": "Q14863090",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/やさしい人"
+  },
+  "note": "2014年。ギヨーム・ブラックの代表作"
+ },
+ {
+  "id": "f540",
+  "kind": "film",
+  "title": "7月の物語",
+  "creator": "ギヨーム・ブラック",
+  "genres": [
+   "ドラマ",
+   "コメディ"
+  ],
+  "wikidata": "Q55596473",
+  "note": "2018年。ギヨーム・ブラックの代表作"
+ },
+ {
+  "id": "f541",
+  "kind": "film",
+  "title": "ローグ・ワン／スター・ウォーズ・ストーリー",
+  "creator": "ギャレス・エドワーズ",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q19590955",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ローグ・ワン/スター・ウォーズ・ストーリー"
+  },
+  "note": "2016年。ディエゴ・ルナの代表作"
+ },
+ {
+  "id": "f542",
+  "kind": "film",
+  "title": "ミルク",
+  "creator": "ガス・ヴァン・サント",
+  "genres": [
+   "歴史",
+   "ドラマ"
+  ],
+  "wikidata": "Q201687",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ミルク_(映画)"
+  },
+  "note": "2008年。ディエゴ・ルナの代表作"
+ },
+ {
+  "id": "f543",
+  "kind": "film",
+  "title": "フリーダ",
+  "creator": "ジュリー・テイモア",
+  "genres": [
+   "ドラマ",
+   "恋愛"
+  ],
+  "wikidata": "Q35738",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/フリーダ_(映画)"
+  },
+  "note": "2002年。ディエゴ・ルナの代表作"
+ },
+ {
+  "id": "f544",
+  "kind": "film",
+  "title": "ルドandクルシ",
+  "creator": "カルロス・クアロン",
+  "genres": [
+   "コメディ",
+   "ドラマ"
+  ],
+  "wikidata": "Q2382723",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ルドandクルシ"
+  },
+  "note": "2008年。ディエゴ・ルナの代表作"
+ },
+ {
+  "id": "f545",
+  "kind": "film",
+  "title": "モーターサイクル・ダイアリーズ",
+  "creator": "ウォルター・サレス",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q309246",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/モーターサイクル・ダイアリーズ"
+  },
+  "note": "2004年。ガエル・ガルシア・ベルナルの代表作"
+ },
+ {
+  "id": "f546",
+  "kind": "film",
+  "title": "バベル",
+  "creator": "アレハンドロ・ゴンサレス・イニャリトゥ",
+  "genres": [
+   "ドラマ"
+  ],
+  "wikidata": "Q191074",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/バベル_(映画)"
+  },
+  "note": "2006年。ガエル・ガルシア・ベルナルの代表作"
+ },
+ {
+  "id": "f547",
+  "kind": "film",
+  "title": "バッド・エデュケーション",
+  "creator": "ペドロ・アルモドバル",
+  "genres": [
+   "ドラマ",
+   "犯罪"
+  ],
+  "wikidata": "Q844819",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/バッド・エデュケーション"
+  },
+  "note": "2004年。ガエル・ガルシア・ベルナルの代表作"
+ },
+ {
+  "id": "f548",
+  "kind": "film",
+  "title": "ビバリーヒルズ・コップ",
+  "creator": "マーティン・ブレスト",
+  "genres": [
+   "コメディ",
+   "犯罪",
+   "アクション"
+  ],
+  "wikidata": "Q722267",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ビバリーヒルズ・コップ"
+  },
+  "note": "1984年。エディ・マーフィの代表作"
+ },
+ {
+  "id": "f549",
+  "kind": "film",
+  "title": "星の王子 ニューヨークへ行く",
+  "creator": "ジョン・ランディス",
+  "genres": [
+   "コメディ",
+   "恋愛"
+  ],
+  "wikidata": "Q493755",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/星の王子_ニューヨークへ行く"
+  },
+  "note": "1988年。エディ・マーフィの代表作"
+ },
+ {
+  "id": "f550",
+  "kind": "film",
+  "title": "48時間",
+  "creator": "ウォルター・ヒル",
+  "genres": [
+   "犯罪",
+   "アクション",
+   "コメディ"
+  ],
+  "wikidata": "Q844887",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/48時間_(映画)"
+  },
+  "note": "1982年。エディ・マーフィの代表作"
+ },
+ {
+  "id": "f551",
+  "kind": "film",
+  "title": "ドリームガールズ",
+  "creator": "ビル・コンドン",
+  "genres": [
+   "ドラマ",
+   "音楽"
+  ],
+  "wikidata": "Q329056",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ドリームガールズ_(映画)"
+  },
+  "note": "2006年。エディ・マーフィの代表作"
+ },
+ {
+  "id": "f552",
+  "kind": "film",
+  "title": "アイアンマン",
+  "creator": "ジョン・ファヴロー",
+  "genres": [
+   "アクション",
+   "SF",
+   "冒険"
+  ],
+  "wikidata": "Q192724",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アイアンマン_(映画)"
+  },
+  "note": "2008年。MCU 公開順 第1作"
+ },
+ {
+  "id": "f553",
+  "kind": "film",
+  "title": "インクレディブル・ハルク",
+  "creator": "ルイ・レテリエ",
+  "genres": [
+   "SF",
+   "アクション",
+   "冒険"
+  ],
+  "wikidata": "Q466611",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/インクレディブル・ハルク_(映画)"
+  },
+  "note": "2008年。MCU 公開順 第2作"
+ },
+ {
+  "id": "f554",
+  "kind": "film",
+  "title": "アイアンマン2",
+  "creator": "ジョン・ファヴロー",
+  "genres": [
+   "冒険",
+   "アクション",
+   "SF"
+  ],
+  "wikidata": "Q205028",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アイアンマン2"
+  },
+  "note": "2010年。MCU 公開順 第3作"
+ },
+ {
+  "id": "f555",
+  "kind": "film",
+  "title": "マイティ・ソー",
+  "creator": "ケネス・ブラナー",
+  "genres": [
+   "冒険",
+   "ファンタジー",
+   "アクション"
+  ],
+  "wikidata": "Q217020",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/マイティ・ソー_(映画)"
+  },
+  "note": "2011年。MCU 公開順 第4作"
+ },
+ {
+  "id": "f556",
+  "kind": "film",
+  "title": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+  "creator": "ジョー・ジョンストン",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q275120",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/キャプテン・アメリカ/ザ・ファースト・アベンジャー"
+  },
+  "note": "2011年。MCU 公開順 第5作"
+ },
+ {
+  "id": "f557",
+  "kind": "film",
+  "title": "アベンジャーズ",
+  "creator": "ジョス・ウェドン",
+  "genres": [
+   "SF",
+   "アクション",
+   "冒険"
+  ],
+  "wikidata": "Q182218",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アベンジャーズ_(2012年の映画)"
+  },
+  "note": "2012年。MCU 公開順 第6作"
+ },
+ {
+  "id": "f558",
+  "kind": "film",
+  "title": "アイアンマン3",
+  "creator": "シェーン・ブラック",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q209538",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アイアンマン3"
+  },
+  "note": "2013年。MCU 公開順 第7作"
+ },
+ {
+  "id": "f559",
+  "kind": "film",
+  "title": "マイティ・ソー／ダーク・ワールド",
+  "creator": "アラン・テイラー",
+  "genres": [
+   "アクション",
+   "冒険",
+   "ファンタジー"
+  ],
+  "wikidata": "Q1201853",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/マイティ・ソー/ダーク・ワールド"
+  },
+  "note": "2013年。MCU 公開順 第8作"
+ },
+ {
+  "id": "f560",
+  "kind": "film",
+  "title": "キャプテン・アメリカ／ウィンター・ソルジャー",
+  "creator": "アンソニー・ルッソ、ジョー・ルッソ",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q1765358",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/キャプテン・アメリカ/ウィンター・ソルジャー"
+  },
+  "note": "2014年。MCU 公開順 第9作"
+ },
+ {
+  "id": "f561",
+  "kind": "film",
+  "title": "ガーディアンズ・オブ・ギャラクシー",
+  "creator": "ジェームズ・ガン",
+  "genres": [
+   "アクション",
+   "SF",
+   "冒険"
+  ],
+  "wikidata": "Q5887360",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ガーディアンズ・オブ・ギャラクシー_(映画)"
+  },
+  "note": "2014年。MCU 公開順 第10作"
+ },
+ {
+  "id": "f562",
+  "kind": "film",
+  "title": "アベンジャーズ／エイジ・オブ・ウルトロン",
+  "creator": "ジョス・ウェドン",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q14171368",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アベンジャーズ/エイジ・オブ・ウルトロン"
+  },
+  "note": "2015年。MCU 公開順 第11作"
+ },
+ {
+  "id": "f563",
+  "kind": "film",
+  "title": "アントマン",
+  "creator": "ペイトン・リード、エドガー・ライト",
+  "genres": [
+   "SF",
+   "冒険",
+   "アクション"
+  ],
+  "wikidata": "Q5901134",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アントマン_(映画)"
+  },
+  "note": "2015年。MCU 公開順 第12作"
+ },
+ {
+  "id": "f564",
+  "kind": "film",
+  "title": "シビル・ウォー／キャプテン・アメリカ",
+  "creator": "アンソニー・ルッソ、ジョー・ルッソ",
+  "genres": [
+   "冒険",
+   "アクション",
+   "SF"
+  ],
+  "wikidata": "Q18407657",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/シビル・ウォー/キャプテン・アメリカ"
+  },
+  "note": "2016年。MCU 公開順 第13作"
+ },
+ {
+  "id": "f565",
+  "kind": "film",
+  "title": "ドクター・ストレンジ",
+  "creator": "スコット・デリクソン",
+  "genres": [
+   "ファンタジー",
+   "冒険",
+   "アクション"
+  ],
+  "wikidata": "Q18406872",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ドクター・ストレンジ_(映画)"
+  },
+  "note": "2016年。MCU 公開順 第14作"
+ },
+ {
+  "id": "f566",
+  "kind": "film",
+  "title": "ガーディアンズ・オブ・ギャラクシー：リミックス",
+  "creator": "ジェームズ・ガン",
+  "genres": [
+   "SF",
+   "冒険",
+   "アクション"
+  ],
+  "wikidata": "Q20001199",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ガーディアンズ・オブ・ギャラクシー:リミックス"
+  },
+  "note": "2017年。MCU 公開順 第15作"
+ },
+ {
+  "id": "f567",
+  "kind": "film",
+  "title": "スパイダーマン：ホームカミング",
+  "creator": "ジョン・ワッツ",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q23010088",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/スパイダーマン:ホームカミング"
+  },
+  "note": "2017年。MCU 公開順 第16作"
+ },
+ {
+  "id": "f568",
+  "kind": "film",
+  "title": "マイティ・ソー バトルロイヤル",
+  "creator": "タイカ・ワイティティ",
+  "genres": [
+   "アクション",
+   "冒険",
+   "コメディ"
+  ],
+  "wikidata": "Q22665878",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/マイティ・ソー_バトルロイヤル"
+  },
+  "note": "2017年。MCU 公開順 第17作"
+ },
+ {
+  "id": "f569",
+  "kind": "film",
+  "title": "ブラックパンサー",
+  "creator": "ライアン・クーグラー",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q23780734",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ブラックパンサー_(映画)"
+  },
+  "note": "2018年。MCU 公開順 第18作"
+ },
+ {
+  "id": "f570",
+  "kind": "film",
+  "title": "アベンジャーズ／インフィニティ・ウォー",
+  "creator": "アンソニー・ルッソ、ジョー・ルッソ",
+  "genres": [
+   "冒険",
+   "アクション",
+   "SF"
+  ],
+  "wikidata": "Q23780914",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アベンジャーズ/インフィニティ・ウォー"
+  },
+  "note": "2018年。MCU 公開順 第19作"
+ },
+ {
+  "id": "f571",
+  "kind": "film",
+  "title": "アントマン&ワスプ",
+  "creator": "ペイトン・リード",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q22957393",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アントマン&ワスプ"
+  },
+  "note": "2018年。MCU 公開順 第20作"
+ },
+ {
+  "id": "f572",
+  "kind": "film",
+  "title": "キャプテン・マーベル",
+  "creator": "ライアン・フレック、アンナ・ボーデン",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q23781129",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/キャプテン・マーベル_(映画)"
+  },
+  "note": "2019年。MCU 公開順 第21作"
+ },
+ {
+  "id": "f573",
+  "kind": "film",
+  "title": "アベンジャーズ／エンドゲーム",
+  "creator": "アンソニー・ルッソ、ジョー・ルッソ",
+  "genres": [
+   "冒険",
+   "SF",
+   "アクション"
+  ],
+  "wikidata": "Q23781155",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アベンジャーズ/エンドゲーム"
+  },
+  "note": "2019年。MCU 公開順 第22作"
+ },
+ {
+  "id": "f574",
+  "kind": "film",
+  "title": "スパイダーマン：ファー・フロム・ホーム",
+  "creator": "ジョン・ワッツ",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q27985819",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/スパイダーマン:ファー・フロム・ホーム"
+  },
+  "note": "2019年。MCU 公開順 第23作"
+ },
+ {
+  "id": "f575",
+  "kind": "film",
+  "title": "ブラック・ウィドウ",
+  "creator": "ケイト・ショートランド",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q23894626",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ブラック・ウィドウ_(映画)"
+  },
+  "note": "2021年。MCU 公開順 第24作"
+ },
+ {
+  "id": "f576",
+  "kind": "film",
+  "title": "シャン・チー／テン・リングスの伝説",
+  "creator": "デスティン・ダニエル・クレットン",
+  "genres": [
+   "アクション",
+   "冒険",
+   "ファンタジー"
+  ],
+  "wikidata": "Q65768589",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/シャン・チー/テン・リングスの伝説"
+  },
+  "note": "2021年。MCU 公開順 第25作"
+ },
+ {
+  "id": "f577",
+  "kind": "film",
+  "title": "エターナルズ",
+  "creator": "クロエ・ジャオ",
+  "genres": [
+   "SF",
+   "アクション",
+   "冒険"
+  ],
+  "wikidata": "Q23894629",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/エターナルズ_(映画)"
+  },
+  "note": "2021年。MCU 公開順 第26作"
+ },
+ {
+  "id": "f578",
+  "kind": "film",
+  "title": "スパイダーマン：ノー・ウェイ・ホーム",
+  "creator": "ジョン・ワッツ",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q68934496",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/スパイダーマン:ノー・ウェイ・ホーム"
+  },
+  "note": "2021年。MCU 公開順 第27作"
+ },
+ {
+  "id": "f579",
+  "kind": "film",
+  "title": "ドクター・ストレンジ/マルチバース・オブ・マッドネス",
+  "creator": "サム・ライミ",
+  "genres": [
+   "ファンタジー",
+   "アクション",
+   "冒険"
+  ],
+  "wikidata": "Q64211112",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ドクター・ストレンジ/マルチバース・オブ・マッドネス"
+  },
+  "note": "2022年。MCU 公開順 第28作"
+ },
+ {
+  "id": "f580",
+  "kind": "film",
+  "title": "ソー：ラブ＆サンダー",
+  "creator": "タイカ・ワイティティ",
+  "genres": [
+   "ファンタジー",
+   "アクション",
+   "コメディ"
+  ],
+  "wikidata": "Q65768604",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ソー:ラブ&サンダー"
+  },
+  "note": "2022年。MCU 公開順 第29作"
+ },
+ {
+  "id": "f581",
+  "kind": "film",
+  "title": "ブラックパンサー／ワカンダ・フォーエバー",
+  "creator": "ライアン・クーグラー",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q54860489",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ブラックパンサー/ワカンダ・フォーエバー"
+  },
+  "note": "2022年。MCU 公開順 第30作"
+ },
+ {
+  "id": "f582",
+  "kind": "film",
+  "title": "アントマン＆ワスプ：クアントマニア",
+  "creator": "ペイトン・リード",
+  "genres": [
+   "アクション",
+   "冒険",
+   "SF"
+  ],
+  "wikidata": "Q105359456",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アントマン&ワスプ:クアントマニア"
+  },
+  "note": "2023年。MCU 公開順 第31作"
+ },
+ {
+  "id": "f583",
+  "kind": "film",
+  "title": "ガーディアンズ・オブ・ギャラクシー：VOLUME 3",
+  "creator": "ジェームズ・ガン",
+  "genres": [
+   "SF",
+   "冒険",
+   "アクション"
+  ],
+  "wikidata": "Q29226331",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ガーディアンズ・オブ・ギャラクシー:VOLUME_3"
+  },
+  "note": "2023年。MCU 公開順 第32作"
+ },
+ {
+  "id": "f584",
+  "kind": "film",
+  "title": "マーベルズ",
+  "creator": "ニア・ダコスタ",
+  "genres": [
+   "SF",
+   "冒険",
+   "アクション"
+  ],
+  "wikidata": "Q89474225",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/マーベルズ"
+  },
+  "note": "2023年。MCU 公開順 第33作"
+ },
+ {
+  "id": "f585",
+  "kind": "film",
+  "title": "デッドプール＆ウルヴァリン",
+  "creator": "ショーン・レヴィ",
+  "genres": [
+   "アクション",
+   "コメディ",
+   "SF"
+  ],
+  "wikidata": "Q102180106",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/デッドプール&ウルヴァリン"
+  },
+  "note": "2024年。MCU 公開順 第34作"
+ },
+ {
+  "id": "f586",
+  "kind": "film",
+  "title": "キャプテン・アメリカ：ブレイブ・ニュー・ワールド",
+  "creator": "ジュリアス・オナー",
+  "genres": [
+   "アクション",
+   "サスペンス",
+   "SF"
+  ],
+  "wikidata": "Q112322116",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/キャプテン・アメリカ:ブレイブ・ニュー・ワールド"
+  },
+  "note": "2025年。MCU 公開順 第35作"
+ },
+ {
+  "id": "f587",
+  "kind": "film",
+  "title": "サンダーボルツ*",
+  "creator": "ジェイク・シュライヤー",
+  "genres": [
+   "アクション",
+   "SF",
+   "冒険"
+  ],
+  "wikidata": "Q112322474",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/サンダーボルツ*"
+  },
+  "note": "2025年。MCU 公開順 第36作"
+ },
+ {
+  "id": "f588",
+  "kind": "film",
+  "title": "ファンタスティック４：ファースト・ステップ",
+  "creator": "マット・シャックマン",
+  "genres": [
+   "SF",
+   "冒険",
+   "アクション"
+  ],
+  "wikidata": "Q105105219",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ファンタスティック4:ファースト・ステップ"
+  },
+  "note": "2025年。MCU 公開順 第37作"
+ },
+ {
+  "id": "f589",
+  "kind": "film",
+  "title": "スパイダーマン：ブランド・ニュー・デイ",
+  "creator": "デスティン・ダニエル・クレットン",
+  "genres": [
+   "SF",
+   "アクション",
+   "冒険"
+  ],
+  "wikidata": "Q113244935",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/スパイダーマン:ブランド・ニュー・デイ"
+  },
+  "note": "2026年。MCU 公開順 第38作"
+ },
+ {
+  "id": "f590",
+  "kind": "film",
+  "title": "アベンジャーズ／ドゥームズデイ",
+  "creator": "ジョー・ルッソ、アンソニー・ルッソ",
+  "genres": [
+   "SF",
+   "アクション",
+   "冒険"
+  ],
+  "wikidata": "Q113244839",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アベンジャーズ/ドゥームズデイ"
+  },
+  "note": "2026年12月公開予定。MCU 公開順 第39作"
+ },
+ {
+  "id": "f591",
+  "kind": "film",
+  "title": "007／ドクター・ノオ",
+  "creator": "テレンス・ヤング",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q102754",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007は殺しの番号"
+  },
+  "note": "1962年。007シリーズ 第1作"
+ },
+ {
+  "id": "f592",
+  "kind": "film",
+  "title": "007／ロシアより愛をこめて",
+  "creator": "テレンス・ヤング",
+  "genres": [
+   "アクション",
+   "サスペンス",
+   "冒険"
+  ],
+  "wikidata": "Q106571",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/危機一発"
+  },
+  "note": "1963年。007シリーズ 第2作"
+ },
+ {
+  "id": "f593",
+  "kind": "film",
+  "title": "007／ゴールドフィンガー",
+  "creator": "ガイ・ハミルトン",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q106440",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/ゴールドフィンガー_(映画)"
+  },
+  "note": "1964年。007シリーズ 第3作"
+ },
+ {
+  "id": "f594",
+  "kind": "film",
+  "title": "007／サンダーボール作戦",
+  "creator": "テレンス・ヤング",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q107724",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/サンダーボール作戦_(映画)"
+  },
+  "note": "1965年。007シリーズ 第4作"
+ },
+ {
+  "id": "f595",
+  "kind": "film",
+  "title": "007は二度死ぬ",
+  "creator": "ルイス・ギルバート",
+  "genres": [
+   "アクション",
+   "サスペンス",
+   "冒険"
+  ],
+  "wikidata": "Q107761",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007は二度死ぬ_(映画)"
+  },
+  "note": "1967年。007シリーズ 第5作"
+ },
+ {
+  "id": "f596",
+  "kind": "film",
+  "title": "女王陛下の007",
+  "creator": "ピーター・R・ハント",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q107894",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/女王陛下の007_(映画)"
+  },
+  "note": "1969年。007シリーズ 第6作"
+ },
+ {
+  "id": "f597",
+  "kind": "film",
+  "title": "007／ダイヤモンドは永遠に",
+  "creator": "ガイ・ハミルトン",
+  "genres": [
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q107914",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/ダイヤモンドは永遠に_(映画)"
+  },
+  "note": "1971年。007シリーズ 第7作"
+ },
+ {
+  "id": "f598",
+  "kind": "film",
+  "title": "007／死ぬのは奴らだ",
+  "creator": "ガイ・ハミルトン",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q27204",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/死ぬのは奴らだ_(映画)"
+  },
+  "note": "1973年。007シリーズ 第8作"
+ },
+ {
+  "id": "f599",
+  "kind": "film",
+  "title": "007／黄金銃を持つ男",
+  "creator": "ガイ・ハミルトン",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q309289",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/黄金銃を持つ男_(映画)"
+  },
+  "note": "1974年。007シリーズ 第9作"
+ },
+ {
+  "id": "f600",
+  "kind": "film",
+  "title": "007／私を愛したスパイ",
+  "creator": "ルイス・ギルバート",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q320423",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/私を愛したスパイ"
+  },
+  "note": "1977年。007シリーズ 第10作"
+ },
+ {
+  "id": "f601",
+  "kind": "film",
+  "title": "007／ムーンレイカー",
+  "creator": "ルイス・ギルバート",
+  "genres": [
+   "アクション",
+   "冒険",
+   "サスペンス"
+  ],
+  "wikidata": "Q334780",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/ムーンレイカー_(映画)"
+  },
+  "note": "1979年。007シリーズ 第11作"
+ },
+ {
+  "id": "f602",
+  "kind": "film",
+  "title": "007／ユア・アイズ・オンリー",
+  "creator": "ジョン・グレン",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q332330",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/ユア・アイズ・オンリー"
+  },
+  "note": "1981年。007シリーズ 第12作"
+ },
+ {
+  "id": "f603",
+  "kind": "film",
+  "title": "007／オクトパシー",
+  "creator": "ジョン・グレン",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q204398",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/オクトパシー"
+  },
+  "note": "1983年。007シリーズ 第13作"
+ },
+ {
+  "id": "f604",
+  "kind": "film",
+  "title": "007／美しき獲物たち",
+  "creator": "ジョン・グレン",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q332368",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/美しき獲物たち"
+  },
+  "note": "1985年。007シリーズ 第14作"
+ },
+ {
+  "id": "f605",
+  "kind": "film",
+  "title": "007／リビング・デイライツ",
+  "creator": "ジョン・グレン",
+  "genres": [
+   "アクション",
+   "冒険",
+   "サスペンス"
+  ],
+  "wikidata": "Q272064",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/リビング・デイライツ"
+  },
+  "note": "1987年。007シリーズ 第15作"
+ },
+ {
+  "id": "f606",
+  "kind": "film",
+  "title": "007／消されたライセンス",
+  "creator": "ジョン・グレン",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q309086",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/消されたライセンス"
+  },
+  "note": "1989年。007シリーズ 第16作"
+ },
+ {
+  "id": "f607",
+  "kind": "film",
+  "title": "007／ゴールデンアイ",
+  "creator": "マーティン・キャンベル",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q19089",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/ゴールデンアイ"
+  },
+  "note": "1995年。007シリーズ 第17作"
+ },
+ {
+  "id": "f608",
+  "kind": "film",
+  "title": "007／トゥモロー・ネバー・ダイ",
+  "creator": "ロジャー・スポティスウッド",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q207916",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/トゥモロー・ネバー・ダイ"
+  },
+  "note": "1997年。007シリーズ 第18作"
+ },
+ {
+  "id": "f609",
+  "kind": "film",
+  "title": "007／ワールド・イズ・ノット・イナフ",
+  "creator": "マイケル・アプテッド",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q212145",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ワールド・イズ・ノット・イナフ"
+  },
+  "note": "1999年。007シリーズ 第19作"
+ },
+ {
+  "id": "f610",
+  "kind": "film",
+  "title": "007／ダイ・アナザー・デイ",
+  "creator": "リー・タマホリ",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q30931",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/ダイ・アナザー・デイ"
+  },
+  "note": "2002年。007シリーズ 第20作"
+ },
+ {
+  "id": "f611",
+  "kind": "film",
+  "title": "007／カジノ・ロワイヤル",
+  "creator": "マーティン・キャンベル",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q151904",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/カジノ・ロワイヤル_(2006年の映画)"
+  },
+  "note": "2006年。007シリーズ 第21作"
+ },
+ {
+  "id": "f612",
+  "kind": "film",
+  "title": "007／慰めの報酬",
+  "creator": "マーク・フォースター",
+  "genres": [
+   "冒険",
+   "アクション",
+   "サスペンス"
+  ],
+  "wikidata": "Q181540",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/慰めの報酬"
+  },
+  "note": "2008年。007シリーズ 第22作"
+ },
+ {
+  "id": "f613",
+  "kind": "film",
+  "title": "007 スカイフォール",
+  "creator": "サム・メンデス",
+  "genres": [
+   "アクション",
+   "冒険",
+   "サスペンス"
+  ],
+  "wikidata": "Q4941",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007_スカイフォール"
+  },
+  "note": "2012年。007シリーズ 第23作"
+ },
+ {
+  "id": "f614",
+  "kind": "film",
+  "title": "007 スペクター",
+  "creator": "サム・メンデス",
+  "genres": [
+   "アクション",
+   "冒険",
+   "サスペンス"
+  ],
+  "wikidata": "Q18602670",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007_スペクター"
+  },
+  "note": "2015年。007シリーズ 第24作"
+ },
+ {
+  "id": "f615",
+  "kind": "film",
+  "title": "007／ノー・タイム・トゥ・ダイ",
+  "creator": "キャリー・フクナガ、サム・メンデス",
+  "genres": [
+   "アクション",
+   "サスペンス",
+   "冒険"
+  ],
+  "wikidata": "Q21534241",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/007/ノー・タイム・トゥ・ダイ"
+  },
+  "note": "2021年。007シリーズ 第25作"
  }
 ]

@@ -24,6 +24,16 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # TMDB から取った文章はリポジトリに置かず、Actions のキャッシュで持ち越す（7日より古いものだけ取り直す）
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: tmdb-${{ github.run_id }}
+          restore-keys: tmdb-
+      - run: python3 -I scripts/fetch_tmdb.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: python3 -I scripts/build_catalog.py
       - run: npm test
       - run: npm run build
         env:

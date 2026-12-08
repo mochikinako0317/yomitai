@@ -1,0 +1,670 @@
+{
+ "_説明": "tmdb_add.py の入力。fill=既存の項目をTMDBの作品に結び付けて題名・監督・年を補う（replace=元の作品情報を置き換える）。add=順に追加する。",
+ "fill": {
+  "f018": {
+   "type": "movie",
+   "id": 335578
+  },
+  "f083": {
+   "type": "movie",
+   "id": 476299
+  },
+  "f177": {
+   "type": "movie",
+   "id": 207052
+  },
+  "f331": {
+   "type": "movie",
+   "id": 108049
+  },
+  "f425": {
+   "type": "movie",
+   "id": 432226
+  },
+  "f448": {
+   "type": "movie",
+   "id": 91929
+  },
+  "f456": {
+   "type": "movie",
+   "id": 26525
+  },
+  "f459": {
+   "type": "movie",
+   "id": 7015
+  },
+  "f474": {
+   "type": "movie",
+   "id": 38164
+  },
+  "f487": {
+   "type": "movie",
+   "id": 170830
+  },
+  "f465": {
+   "type": "movie",
+   "id": 341257
+  },
+  "f417": {
+   "type": "tv",
+   "id": 69087,
+   "kind": "drama"
+  },
+  "a010": {
+   "type": "movie",
+   "id": 15877
+  },
+  "d001": {
+   "type": "tv",
+   "id": 218038
+  },
+  "a011": {
+   "type": "tv",
+   "id": 69293
+  },
+  "d016": {
+   "type": "tv",
+   "id": 2328
+  },
+  "f190": {
+   "type": "movie",
+   "id": 619589
+  },
+  "f217": {
+   "type": "movie",
+   "id": 294422
+  },
+  "f263": {
+   "type": "movie",
+   "id": 395979
+  },
+  "f285": {
+   "type": "movie",
+   "id": 426918
+  },
+  "f356": {
+   "type": "movie",
+   "id": 419139
+  },
+  "f382": {
+   "type": "movie",
+   "id": 37530
+  },
+  "f413": {
+   "type": "movie",
+   "id": 11227
+  },
+  "f317": {
+   "type": "movie",
+   "id": 511809,
+   "replace": true
+  },
+  "f407": {
+   "type": "movie",
+   "id": 26171,
+   "replace": true
+  }
+ },
+ "unlink": [
+  "f060"
+ ],
+ "add": [
+  {
+   "type": "movie",
+   "id": 106134,
+   "title": "はなしかわって",
+   "note": "元リストの「話変わって」"
+  },
+  {
+   "type": "movie",
+   "id": 1245728,
+   "title": "PEACOCK ピーコック",
+   "note": "元リストの「ピーコック 映画」"
+  },
+  {
+   "type": "movie",
+   "id": 30020,
+   "group": "アッバス・キアロスタミの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 30017,
+   "group": "アッバス・キアロスタミの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 48303,
+   "group": "アッバス・キアロスタミの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 49964,
+   "group": "アッバス・キアロスタミの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 102001,
+   "group": "アッバス・キアロスタミの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 374473,
+   "group": "ケン・ローチの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 1116,
+   "group": "ケン・ローチの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 522369,
+   "group": "ケン・ローチの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 103747,
+   "group": "ケン・ローチの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 13384,
+   "group": "ケン・ローチの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 221902,
+   "group": "ダルデンヌ兄弟の代表作"
+  },
+  {
+   "type": "movie",
+   "id": 63831,
+   "group": "ダルデンヌ兄弟の代表作"
+  },
+  {
+   "type": "movie",
+   "id": 340481,
+   "group": "ダルデンヌ兄弟の代表作"
+  },
+  {
+   "type": "movie",
+   "id": 11489,
+   "group": "ダルデンヌ兄弟の代表作"
+  },
+  {
+   "type": "movie",
+   "id": 11490,
+   "group": "ダルデンヌ兄弟の代表作"
+  },
+  {
+   "type": "movie",
+   "id": 389,
+   "group": "シドニー・ルメットの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 968,
+   "group": "シドニー・ルメットの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 9040,
+   "group": "シドニー・ルメットの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 10774,
+   "group": "シドニー・ルメットの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 7972,
+   "group": "シドニー・ルメットの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 343,
+   "group": "ハル・アシュビーの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 10322,
+   "group": "ハル・アシュビーの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 14886,
+   "group": "ハル・アシュビーの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 31121,
+   "group": "ハル・アシュビーの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 31657,
+   "group": "ハル・アシュビーの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 665753,
+   "group": "ギヨーム・ブラックの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 170832,
+   "group": "ギヨーム・ブラックの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 208837,
+   "group": "ギヨーム・ブラックの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 467746,
+   "group": "ギヨーム・ブラックの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 170830,
+   "group": "ギヨーム・ブラックの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 1391,
+   "group": "ディエゴ・ルナの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 330459,
+   "group": "ディエゴ・ルナの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 10139,
+   "group": "ディエゴ・ルナの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 1360,
+   "group": "ディエゴ・ルナの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 4786,
+   "group": "ディエゴ・ルナの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 55,
+   "group": "ガエル・ガルシア・ベルナルの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 1391,
+   "group": "ガエル・ガルシア・ベルナルの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 1653,
+   "group": "ガエル・ガルシア・ベルナルの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 1164,
+   "group": "ガエル・ガルシア・ベルナルの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 140,
+   "group": "ガエル・ガルシア・ベルナルの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 90,
+   "group": "エディ・マーフィの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 9602,
+   "group": "エディ・マーフィの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 1621,
+   "group": "エディ・マーフィの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 150,
+   "group": "エディ・マーフィの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 1125,
+   "group": "エディ・マーフィの代表作"
+  },
+  {
+   "type": "movie",
+   "id": 1726,
+   "group": "MCU 公開順 第1作"
+  },
+  {
+   "type": "movie",
+   "id": 1724,
+   "group": "MCU 公開順 第2作"
+  },
+  {
+   "type": "movie",
+   "id": 10138,
+   "group": "MCU 公開順 第3作"
+  },
+  {
+   "type": "movie",
+   "id": 10195,
+   "group": "MCU 公開順 第4作"
+  },
+  {
+   "type": "movie",
+   "id": 1771,
+   "group": "MCU 公開順 第5作"
+  },
+  {
+   "type": "movie",
+   "id": 24428,
+   "group": "MCU 公開順 第6作"
+  },
+  {
+   "type": "movie",
+   "id": 68721,
+   "group": "MCU 公開順 第7作"
+  },
+  {
+   "type": "movie",
+   "id": 76338,
+   "group": "MCU 公開順 第8作"
+  },
+  {
+   "type": "movie",
+   "id": 100402,
+   "group": "MCU 公開順 第9作"
+  },
+  {
+   "type": "movie",
+   "id": 118340,
+   "group": "MCU 公開順 第10作"
+  },
+  {
+   "type": "movie",
+   "id": 99861,
+   "group": "MCU 公開順 第11作"
+  },
+  {
+   "type": "movie",
+   "id": 102899,
+   "group": "MCU 公開順 第12作"
+  },
+  {
+   "type": "movie",
+   "id": 271110,
+   "group": "MCU 公開順 第13作"
+  },
+  {
+   "type": "movie",
+   "id": 284052,
+   "group": "MCU 公開順 第14作"
+  },
+  {
+   "type": "movie",
+   "id": 283995,
+   "group": "MCU 公開順 第15作"
+  },
+  {
+   "type": "movie",
+   "id": 315635,
+   "group": "MCU 公開順 第16作"
+  },
+  {
+   "type": "movie",
+   "id": 284053,
+   "group": "MCU 公開順 第17作"
+  },
+  {
+   "type": "movie",
+   "id": 284054,
+   "group": "MCU 公開順 第18作"
+  },
+  {
+   "type": "movie",
+   "id": 299536,
+   "group": "MCU 公開順 第19作"
+  },
+  {
+   "type": "movie",
+   "id": 363088,
+   "group": "MCU 公開順 第20作"
+  },
+  {
+   "type": "movie",
+   "id": 299537,
+   "group": "MCU 公開順 第21作"
+  },
+  {
+   "type": "movie",
+   "id": 299534,
+   "group": "MCU 公開順 第22作"
+  },
+  {
+   "type": "movie",
+   "id": 429617,
+   "group": "MCU 公開順 第23作"
+  },
+  {
+   "type": "movie",
+   "id": 497698,
+   "group": "MCU 公開順 第24作"
+  },
+  {
+   "type": "movie",
+   "id": 566525,
+   "group": "MCU 公開順 第25作"
+  },
+  {
+   "type": "movie",
+   "id": 524434,
+   "group": "MCU 公開順 第26作"
+  },
+  {
+   "type": "movie",
+   "id": 634649,
+   "group": "MCU 公開順 第27作"
+  },
+  {
+   "type": "movie",
+   "id": 453395,
+   "group": "MCU 公開順 第28作"
+  },
+  {
+   "type": "movie",
+   "id": 616037,
+   "group": "MCU 公開順 第29作"
+  },
+  {
+   "type": "movie",
+   "id": 505642,
+   "group": "MCU 公開順 第30作"
+  },
+  {
+   "type": "movie",
+   "id": 640146,
+   "group": "MCU 公開順 第31作"
+  },
+  {
+   "type": "movie",
+   "id": 447365,
+   "group": "MCU 公開順 第32作"
+  },
+  {
+   "type": "movie",
+   "id": 609681,
+   "group": "MCU 公開順 第33作"
+  },
+  {
+   "type": "movie",
+   "id": 533535,
+   "group": "MCU 公開順 第34作"
+  },
+  {
+   "type": "movie",
+   "id": 822119,
+   "group": "MCU 公開順 第35作"
+  },
+  {
+   "type": "movie",
+   "id": 986056,
+   "group": "MCU 公開順 第36作"
+  },
+  {
+   "type": "movie",
+   "id": 617126,
+   "group": "MCU 公開順 第37作"
+  },
+  {
+   "type": "movie",
+   "id": 969681,
+   "group": "MCU 公開順 第38作"
+  },
+  {
+   "type": "movie",
+   "id": 1003596,
+   "group": "MCU 公開順 第39作"
+  },
+  {
+   "type": "movie",
+   "id": 646,
+   "group": "007シリーズ 第1作"
+  },
+  {
+   "type": "movie",
+   "id": 657,
+   "group": "007シリーズ 第2作"
+  },
+  {
+   "type": "movie",
+   "id": 658,
+   "group": "007シリーズ 第3作"
+  },
+  {
+   "type": "movie",
+   "id": 660,
+   "group": "007シリーズ 第4作"
+  },
+  {
+   "type": "movie",
+   "id": 667,
+   "group": "007シリーズ 第5作"
+  },
+  {
+   "type": "movie",
+   "id": 668,
+   "group": "007シリーズ 第6作"
+  },
+  {
+   "type": "movie",
+   "id": 681,
+   "group": "007シリーズ 第7作"
+  },
+  {
+   "type": "movie",
+   "id": 253,
+   "group": "007シリーズ 第8作"
+  },
+  {
+   "type": "movie",
+   "id": 682,
+   "group": "007シリーズ 第9作"
+  },
+  {
+   "type": "movie",
+   "id": 691,
+   "group": "007シリーズ 第10作"
+  },
+  {
+   "type": "movie",
+   "id": 698,
+   "group": "007シリーズ 第11作"
+  },
+  {
+   "type": "movie",
+   "id": 699,
+   "group": "007シリーズ 第12作"
+  },
+  {
+   "type": "movie",
+   "id": 700,
+   "group": "007シリーズ 第13作"
+  },
+  {
+   "type": "movie",
+   "id": 707,
+   "group": "007シリーズ 第14作"
+  },
+  {
+   "type": "movie",
+   "id": 708,
+   "group": "007シリーズ 第15作"
+  },
+  {
+   "type": "movie",
+   "id": 709,
+   "group": "007シリーズ 第16作"
+  },
+  {
+   "type": "movie",
+   "id": 710,
+   "group": "007シリーズ 第17作"
+  },
+  {
+   "type": "movie",
+   "id": 714,
+   "group": "007シリーズ 第18作"
+  },
+  {
+   "type": "movie",
+   "id": 36643,
+   "group": "007シリーズ 第19作"
+  },
+  {
+   "type": "movie",
+   "id": 36669,
+   "group": "007シリーズ 第20作"
+  },
+  {
+   "type": "movie",
+   "id": 36557,
+   "group": "007シリーズ 第21作"
+  },
+  {
+   "type": "movie",
+   "id": 10764,
+   "group": "007シリーズ 第22作"
+  },
+  {
+   "type": "movie",
+   "id": 37724,
+   "group": "007シリーズ 第23作"
+  },
+  {
+   "type": "movie",
+   "id": 206647,
+   "group": "007シリーズ 第24作"
+  },
+  {
+   "type": "movie",
+   "id": 370172,
+   "group": "007シリーズ 第25作"
+  }
+ ]
+}

@@ -612,5 +612,1498 @@
   },
   "digitalCount": 0,
   "editions": []
+ },
+ "b029": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "苦役列車",
+   "cnt": "500",
+   "creator": "西村賢太"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b030": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "箱男",
+   "cnt": "500",
+   "creator": "安部公房"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b031": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "哀愁の街に霧が降るのだ",
+   "cnt": "500",
+   "creator": "椎名誠"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b032": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "遠野物語",
+   "cnt": "500",
+   "creator": "柳田国男"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "6021022",
+    "title": "遠野物語",
+    "volume": null,
+    "issued": "1963.4",
+    "publisher": "筑摩書房",
+    "creators": [
+     "柳田, 国男, 1875-1962"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/6021022"
+   }
+  ]
+ },
+ "b033": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "阿Q正伝",
+   "cnt": "500",
+   "creator": "魯迅"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b034": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "三国志",
+   "cnt": "500",
+   "creator": "吉川英治"
+  },
+  "digitalCount": 9,
+  "editions": [
+   {
+    "pid": "1187206",
+    "title": "江戸三国志",
+    "volume": "前篇",
+    "issued": "昭和3",
+    "publisher": "平凡社",
+    "creators": [
+     "吉川, 英治, 1892-1962"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1187206"
+   },
+   {
+    "pid": "1187222",
+    "title": "江戸三国志",
+    "volume": "後篇",
+    "issued": "昭和4",
+    "publisher": "平凡社",
+    "creators": [
+     "吉川, 英治, 1892-1962"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1187222"
+   },
+   {
+    "pid": "14787704",
+    "title": "江戸三国志",
+    "volume": "1",
+    "issued": "1975.",
+    "publisher": "講談社",
+    "creators": [
+     "吉川, 英治, 1892-1962"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14787704"
+   },
+   {
+    "pid": "14787705",
+    "title": "江戸三国志",
+    "volume": "2",
+    "issued": "1975.",
+    "publisher": "講談社",
+    "creators": [
+     "吉川, 英治, 1892-1962"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14787705"
+   },
+   {
+    "pid": "14787706",
+    "title": "江戸三国志",
+    "volume": "3",
+    "issued": "1975.",
+    "publisher": "講談社",
+    "creators": [
+     "吉川, 英治, 1892-1962"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14787706"
+   },
+   {
+    "pid": "1136023",
+    "title": "三国志",
+    "volume": "巻の2",
+    "issued": "昭和15-23",
+    "publisher": "講談社",
+    "creators": [
+     "吉川, 英治, 1892-1962"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1136023"
+   },
+   {
+    "pid": "1136034",
+    "title": "三国志",
+    "volume": "巻の7",
+    "issued": "昭和15-23",
+    "publisher": "講談社",
+    "creators": [
+     "吉川, 英治, 1892-1962"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1136034"
+   },
+   {
+    "pid": "1668005",
+    "title": "三国志",
+    "volume": "巻の1",
+    "issued": "昭和17 11版",
+    "publisher": "大日本雄弁会講談社",
+    "creators": [
+     "吉川, 英治, 1892-1962"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1668005"
+   },
+   {
+    "pid": "14786852",
+    "title": "三国志",
+    "volume": "1",
+    "issued": "1975.",
+    "publisher": "講談社",
+    "creators": [
+     "吉川, 英治, 1892-1962"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14786852"
+   }
+  ]
+ },
+ "b035": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "水滸伝",
+   "cnt": "500",
+   "creator": "施耐庵"
+  },
+  "digitalCount": 6,
+  "editions": [
+   {
+    "pid": "12573894",
+    "title": "水滸伝",
+    "volume": "下",
+    "issued": "1972.",
+    "publisher": "平凡社",
+    "creators": [
+     "施, 耐庵",
+     "駒田, 信二, 1914-1994"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12573894"
+   },
+   {
+    "pid": "12573895",
+    "title": "水滸伝",
+    "volume": "上",
+    "issued": "1972.",
+    "publisher": "平凡社",
+    "creators": [
+     "施, 耐庵",
+     "駒田, 信二, 1914-1994"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12573895"
+   },
+   {
+    "pid": "12573896",
+    "title": "水滸伝",
+    "volume": "中",
+    "issued": "1972.",
+    "publisher": "平凡社",
+    "creators": [
+     "施, 耐庵",
+     "駒田, 信二, 1914-1994"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12573896"
+   },
+   {
+    "pid": "1671346",
+    "title": "水滸伝",
+    "volume": "上巻",
+    "issued": "昭和37",
+    "publisher": "平凡社",
+    "creators": [
+     "施, 耐庵",
+     "駒田, 信二, 1914-1994"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1671346"
+   },
+   {
+    "pid": "1671345",
+    "title": "水滸伝",
+    "volume": "中巻",
+    "issued": "昭和37",
+    "publisher": "平凡社",
+    "creators": [
+     "施, 耐庵",
+     "駒田, 信二, 1914-1994"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1671345"
+   },
+   {
+    "pid": "1671344",
+    "title": "水滸伝",
+    "volume": "下巻",
+    "issued": "昭和37",
+    "publisher": "平凡社",
+    "creators": [
+     "施, 耐庵",
+     "駒田, 信二, 1914-1994"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1671344"
+   }
+  ]
+ },
+ "b036": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "蒼茫の大地、滅ぶ",
+   "cnt": "500",
+   "creator": "西村寿行"
+  },
+  "digitalCount": 8,
+  "editions": [
+   {
+    "pid": "12544986",
+    "title": "蒼茫の大地、滅ぶ",
+    "volume": "下",
+    "issued": "1978.9.",
+    "publisher": "講談社",
+    "creators": [
+     "西村, 寿行, 1930-2007"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12544986"
+   },
+   {
+    "pid": "12545468",
+    "title": "蒼茫の大地、滅ぶ",
+    "volume": "下",
+    "issued": "1984.6.",
+    "publisher": "角川書店",
+    "creators": [
+     "西村, 寿行, 1930-2007"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12545468"
+   },
+   {
+    "pid": "12545170",
+    "title": "蒼茫の大地、滅ぶ",
+    "volume": "下",
+    "issued": "1981.5.",
+    "publisher": "講談社",
+    "creators": [
+     "西村, 寿行, 1930-2007"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12545170"
+   },
+   {
+    "pid": "14792915",
+    "title": "蒼茫の大地、滅ぶ",
+    "volume": "上",
+    "issued": "1981.3.",
+    "publisher": "徳間書店",
+    "creators": [
+     "西村, 寿行, 1930-2007"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14792915"
+   },
+   {
+    "pid": "14792916",
+    "title": "蒼茫の大地、滅ぶ",
+    "volume": "下",
+    "issued": "1981.3.",
+    "publisher": "徳間書店",
+    "creators": [
+     "西村, 寿行, 1930-2007"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14792916"
+   },
+   {
+    "pid": "12544987",
+    "title": "蒼茫の大地、滅ぶ",
+    "volume": "上",
+    "issued": "1978.9.",
+    "publisher": "講談社",
+    "creators": [
+     "西村, 寿行, 1930-2007"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12544987"
+   },
+   {
+    "pid": "12545469",
+    "title": "蒼茫の大地、滅ぶ",
+    "volume": "上",
+    "issued": "1984.6.",
+    "publisher": "角川書店",
+    "creators": [
+     "西村, 寿行, 1930-2007"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12545469"
+   },
+   {
+    "pid": "12545171",
+    "title": "蒼茫の大地、滅ぶ",
+    "volume": "上",
+    "issued": "1981.5.",
+    "publisher": "講談社",
+    "creators": [
+     "西村, 寿行, 1930-2007"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12545171"
+   }
+  ]
+ },
+ "b037": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "アンナ・カレーニナ",
+   "cnt": "500",
+   "creator": "トルストイ"
+  },
+  "digitalCount": 30,
+  "editions": [
+   {
+    "pid": "962338",
+    "title": "アンナ・カレーニナ",
+    "volume": "第3巻",
+    "issued": "大正10",
+    "publisher": "新潮社",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "原, 白光, 1890-1971"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/962338"
+   },
+   {
+    "pid": "1137113",
+    "title": "アンナ・カレーニナ",
+    "volume": "上巻",
+    "issued": "昭和23",
+    "publisher": "聯合プレス社",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1137113"
+   },
+   {
+    "pid": "1195421",
+    "title": "アンナ・カレーニナ",
+    "volume": "第2",
+    "issued": "昭和10",
+    "publisher": "岩波書店",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1195421"
+   },
+   {
+    "pid": "1706058",
+    "title": "アンナ・カレーニナ",
+    "volume": "第１",
+    "issued": "1949",
+    "publisher": "岩波書店",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1706058"
+   },
+   {
+    "pid": "1705999",
+    "title": "アンナ・カレーニナ",
+    "volume": "第１",
+    "issued": "1949",
+    "publisher": "中央公論社",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "原, 久一郎, 1890-1971"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1705999"
+   },
+   {
+    "pid": "1137117",
+    "title": "アンナ・カレーニナ",
+    "volume": "第2",
+    "issued": "昭和24",
+    "publisher": "思索社",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1137117"
+   },
+   {
+    "pid": "1137127",
+    "title": "アンナ・カレーニナ",
+    "volume": "中巻",
+    "issued": "昭和23",
+    "publisher": "聯合プレス社",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1137127"
+   },
+   {
+    "pid": "1195434",
+    "title": "アンナ・カレーニナ",
+    "volume": "第3",
+    "issued": "昭和10",
+    "publisher": "岩波書店",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1195434"
+   },
+   {
+    "pid": "1706063",
+    "title": "アンナ・カレーニナ",
+    "volume": "第２",
+    "issued": "1949",
+    "publisher": "岩波書店",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1706063"
+   },
+   {
+    "pid": "1706008",
+    "title": "アンナ・カレーニナ",
+    "volume": "第２",
+    "issued": "1949",
+    "publisher": "中央公論社",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "原, 久一郎, 1890-1971"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1706008"
+   },
+   {
+    "pid": "1137126",
+    "title": "アンナ・カレーニナ",
+    "volume": "第3",
+    "issued": "昭和24",
+    "publisher": "思索社",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1137126"
+   },
+   {
+    "pid": "1137138",
+    "title": "アンナ・カレーニナ",
+    "volume": "下巻",
+    "issued": "昭和23",
+    "publisher": "聯合プレス社",
+    "creators": [
+     "Tolstoy, Leo, 1828-1910",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1137138"
+   }
+  ]
+ },
+ "b038": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "罪と罰",
+   "cnt": "500",
+   "creator": "ドストエフスキー"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "1703564",
+    "title": "罪と罰",
+    "volume": "上巻",
+    "issued": "1947",
+    "publisher": "大泉書店",
+    "creators": [
+     "Dostoyevsky, Fyodor, 1821-1881",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1703564"
+   },
+   {
+    "pid": "1703571",
+    "title": "罪と罰",
+    "volume": "下巻",
+    "issued": "1947",
+    "publisher": "大泉書店",
+    "creators": [
+     "Dostoyevsky, Fyodor, 1821-1881",
+     "中村, 白葉, 1890-1974"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1703571"
+   }
+  ]
+ },
+ "b039": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "悪霊",
+   "cnt": "500",
+   "creator": "ドストエフスキー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b040": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "片恋・ファウスト",
+   "cnt": "500",
+   "creator": "ツルゲーネフ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b041": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "猟人日記",
+   "cnt": "500",
+   "creator": "ツルゲーネフ"
+  },
+  "digitalCount": 7,
+  "editions": [
+   {
+    "pid": "11511158",
+    "title": "猟人日記",
+    "volume": null,
+    "issued": "1972",
+    "publisher": "新潮社",
+    "creators": [
+     "Turgenev, Ivan Sergeevich",
+     "工藤,精一郎"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11511158"
+   },
+   {
+    "pid": "1137150",
+    "title": "猟人日記",
+    "volume": "正",
+    "issued": "昭和21-23",
+    "publisher": "第三書房",
+    "creators": [
+     "Turgenev, Ivan Sergeevich, 1818-1883",
+     "米川, 正夫, 1891-1965"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1137150"
+   },
+   {
+    "pid": "1137149",
+    "title": "猟人日記",
+    "volume": "上",
+    "issued": "昭和23",
+    "publisher": "岩波書店",
+    "creators": [
+     "Turgenev, Ivan Sergeevich, 1818-1883",
+     "中山, 省三郎, 1904-1947"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1137149"
+   },
+   {
+    "pid": "1137157",
+    "title": "猟人日記",
+    "volume": "続",
+    "issued": "昭和21-23",
+    "publisher": "第三書房",
+    "creators": [
+     "Turgenev, Ivan Sergeevich, 1818-1883",
+     "米川, 正夫, 1891-1965"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1137157"
+   },
+   {
+    "pid": "1137154",
+    "title": "猟人日記",
+    "volume": "中",
+    "issued": "昭和23",
+    "publisher": "岩波書店",
+    "creators": [
+     "Turgenev, Ivan Sergeevich, 1818-1883",
+     "中山, 省三郎, 1904-1947"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1137154"
+   },
+   {
+    "pid": "1137164",
+    "title": "猟人日記",
+    "volume": "続ー",
+    "issued": "昭和21-23",
+    "publisher": "第三書房",
+    "creators": [
+     "Turgenev, Ivan Sergeevich, 1818-1883",
+     "米川, 正夫, 1891-1965"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1137164"
+   },
+   {
+    "pid": "1137159",
+    "title": "猟人日記",
+    "volume": "下",
+    "issued": "昭和23",
+    "publisher": "岩波書店",
+    "creators": [
+     "Turgenev, Ivan Sergeevich, 1818-1883",
+     "中山, 省三郎, 1904-1947"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1137159"
+   }
+  ]
+ },
+ "b042": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "静かなドン",
+   "cnt": "500",
+   "creator": "ショーロホフ"
+  },
+  "digitalCount": 16,
+  "editions": [
+   {
+    "pid": "1137101",
+    "title": "静かなドン",
+    "volume": "第1巻",
+    "issued": "昭和22",
+    "publisher": "河出書房",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "上田, 進, 1907-1947"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1137101"
+   },
+   {
+    "pid": "1193794",
+    "title": "静かなドン",
+    "volume": "第1篇",
+    "issued": "昭和12",
+    "publisher": "改造社",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "上田, 進, 1907-1947"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1193794"
+   },
+   {
+    "pid": "1137107",
+    "title": "静かなドン",
+    "volume": "第3巻",
+    "issued": "昭和22",
+    "publisher": "河出書房",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "上田, 進, 1907-1947"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1137107"
+   },
+   {
+    "pid": "1193802",
+    "title": "静かなドン",
+    "volume": "第2篇",
+    "issued": "昭和12",
+    "publisher": "改造社",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "上田, 進, 1907-1947"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1193802"
+   },
+   {
+    "pid": "1193811",
+    "title": "静かなドン",
+    "volume": "第3篇",
+    "issued": "昭和12",
+    "publisher": "改造社",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "上田, 進, 1907-1947"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1193811"
+   },
+   {
+    "pid": "12576197",
+    "title": "静かなドン",
+    "volume": "1",
+    "issued": "1976",
+    "publisher": "河出書房新社",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "横田, 瑞穂, 1904-1986"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12576197"
+   },
+   {
+    "pid": "1693519",
+    "title": "静かなドン",
+    "volume": "1",
+    "issued": "昭和31",
+    "publisher": "新潮社",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "原, 久一郎, 1890-1971",
+     "原, 卓也, 1930-2004"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1693519"
+   },
+   {
+    "pid": "12576198",
+    "title": "静かなドン",
+    "volume": "2",
+    "issued": "1976",
+    "publisher": "河出書房新社",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "横田, 瑞穂, 1904-1986"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12576198"
+   },
+   {
+    "pid": "1693518",
+    "title": "静かなドン",
+    "volume": "2",
+    "issued": "昭和31",
+    "publisher": "新潮社",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "原, 久一郎, 1890-1971",
+     "原, 卓也, 1930-2004"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1693518"
+   },
+   {
+    "pid": "12576199",
+    "title": "静かなドン",
+    "volume": "3",
+    "issued": "1976",
+    "publisher": "河出書房新社",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "横田, 瑞穂, 1904-1986"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12576199"
+   },
+   {
+    "pid": "1696376",
+    "title": "静かなドン",
+    "volume": "第3",
+    "issued": "昭和34",
+    "publisher": "岩波書店",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "横田, 瑞穂, 1904-1986"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1696376"
+   },
+   {
+    "pid": "1696377",
+    "title": "静かなドン",
+    "volume": "第4",
+    "issued": "昭和34",
+    "publisher": "岩波書店",
+    "creators": [
+     "Sholokhov, Mikhail Aleksandrovich, 1905-1984",
+     "横田, 瑞穂, 1904-1986"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1696377"
+   }
+  ]
+ },
+ "b043": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ドクトル・ジバゴ",
+   "cnt": "500",
+   "creator": "パステルナーク"
+  },
+  "digitalCount": 6,
+  "editions": [
+   {
+    "pid": "13610907",
+    "title": "ドクトル・ジバゴ",
+    "volume": "下巻",
+    "issued": "1989.4.",
+    "publisher": "新潮社",
+    "creators": [
+     "Pasternak, Boris Leonidovich, 1890-1960",
+     "江川, 卓, 1927-2001"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/13610907"
+   },
+   {
+    "pid": "13610917",
+    "title": "ドクトル・ジバゴ",
+    "volume": "上巻",
+    "issued": "1989.4.",
+    "publisher": "新潮社",
+    "creators": [
+     "Pasternak, Boris Leonidovich, 1890-1960",
+     "江川, 卓, 1927-2001"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/13610917"
+   },
+   {
+    "pid": "12576161",
+    "title": "ドクトル・ジバゴ",
+    "volume": "第1部",
+    "issued": "1980.3.",
+    "publisher": "時事通信社",
+    "creators": [
+     "Pasternak, Boris Leonidovich, 1890-1960",
+     "江川, 卓, 1927-2001"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12576161"
+   },
+   {
+    "pid": "12576162",
+    "title": "ドクトル・ジバゴ",
+    "volume": "第2部",
+    "issued": "1980.3.",
+    "publisher": "時事通信社",
+    "creators": [
+     "Pasternak, Boris Leonidovich, 1890-1960",
+     "江川, 卓, 1927-2001"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12576162"
+   },
+   {
+    "pid": "12576150",
+    "title": "ドクトル・ジバゴ",
+    "volume": "1",
+    "issued": "1972",
+    "publisher": "時事通信社",
+    "creators": [
+     "Pasternak, Boris Leonidovich, 1890-1960",
+     "原子, 林二郎, 1912-1980"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12576150"
+   },
+   {
+    "pid": "12576151",
+    "title": "ドクトル・ジバゴ",
+    "volume": "2",
+    "issued": "1972",
+    "publisher": "時事通信社",
+    "creators": [
+     "Pasternak, Boris Leonidovich, 1890-1960",
+     "原子, 林二郎, 1912-1980"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12576151"
+   }
+  ]
+ },
+ "b044": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "収容所群島",
+   "cnt": "500",
+   "creator": "ソルジェニーツィン"
+  },
+  "digitalCount": 4,
+  "editions": [
+   {
+    "pid": "12576193",
+    "title": "収容所群島 : 文学的考察",
+    "volume": "3",
+    "issued": "1976",
+    "publisher": "新潮社",
+    "creators": [
+     "Solzhenitsyn, Aleksandr Isaevich, 1918-2008",
+     "木村, 浩, 1925-1992"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12576193"
+   },
+   {
+    "pid": "14786909",
+    "title": "収容所群島 : 1918-1956 文学的考察",
+    "volume": "3",
+    "issued": "1976.",
+    "publisher": "新潮社",
+    "creators": [
+     "Solzhenitsyn, Aleksandr Isaevich, 1918-2008"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14786909"
+   },
+   {
+    "pid": "12576194",
+    "title": "収容所群島 : 文学的考察",
+    "volume": "4",
+    "issued": "1976",
+    "publisher": "新潮社",
+    "creators": [
+     "Solzhenitsyn, Aleksandr Isaevich, 1918-2008",
+     "木村, 浩, 1925-1992"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12576194"
+   },
+   {
+    "pid": "14786910",
+    "title": "収容所群島 : 1918-1956 文学的考察",
+    "volume": "4",
+    "issued": "1976.",
+    "publisher": "新潮社",
+    "creators": [
+     "Solzhenitsyn, Aleksandr Isaevich, 1918-2008"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14786910"
+   }
+  ]
+ },
+ "b045": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "城",
+   "cnt": "500",
+   "creator": "カフカ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b046": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "変身",
+   "cnt": "500",
+   "creator": "カフカ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b047": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "車輪の下",
+   "cnt": "500",
+   "creator": "ヘッセ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b048": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ガラス玉演戯",
+   "cnt": "500",
+   "creator": "ヘッセ"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "14898302",
+    "title": "ガラス玉演戯",
+    "volume": "下巻",
+    "issued": "1971.",
+    "publisher": "新潮社",
+    "creators": [
+     "Hesse, Hermann, 1877-1962"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14898302"
+   },
+   {
+    "pid": "14898301",
+    "title": "ガラス玉演戯",
+    "volume": "上巻",
+    "issued": "1971.",
+    "publisher": "新潮社",
+    "creators": [
+     "Hesse, Hermann, 1877-1962"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14898301"
+   }
+  ]
+ },
+ "b049": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "特性のない男",
+   "cnt": "500",
+   "creator": "ムージル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b050": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "魔の山",
+   "cnt": "500",
+   "creator": "マン"
+  },
+  "digitalCount": 22,
+  "editions": [
+   {
+    "pid": "13406090",
+    "title": "魔の山",
+    "volume": "下",
+    "issued": "1988.10.",
+    "publisher": "岩波書店",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "関, 泰祐, 1890-1988",
+     "望月, 市恵, 1901-1991"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/13406090"
+   },
+   {
+    "pid": "13406088",
+    "title": "魔の山",
+    "volume": "上",
+    "issued": "1988.10.",
+    "publisher": "岩波書店",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "関, 泰祐, 1890-1988",
+     "望月, 市恵, 1901-1991"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/13406088"
+   },
+   {
+    "pid": "12625432",
+    "title": "魔の山",
+    "volume": "第1巻",
+    "issued": "1978.1.",
+    "publisher": "筑摩書房",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "佐藤, 晃一, 1914-1967"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12625432"
+   },
+   {
+    "pid": "12625431",
+    "title": "魔の山",
+    "volume": "第2巻",
+    "issued": "1978.1.",
+    "publisher": "筑摩書房",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "佐藤, 晃一, 1914-1967"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12625431"
+   },
+   {
+    "pid": "1217628",
+    "title": "魔の山",
+    "volume": "上巻",
+    "issued": "昭13-14",
+    "publisher": "三笠書房",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "熊岡, 初弥",
+     "竹田, 敏行, 1913-1967"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1217628"
+   },
+   {
+    "pid": "1704086",
+    "title": "魔の山",
+    "volume": "上",
+    "issued": "1949",
+    "publisher": "養徳社",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "関, 泰祐, 1890-1988",
+     "望月, 市恵, 1901-1991"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1704086"
+   },
+   {
+    "pid": "1149753",
+    "title": "魔の山",
+    "volume": "第1",
+    "issued": "昭和14",
+    "publisher": "岩波書店",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "関, 泰祐, 1890-1988",
+     "望月, 市恵, 1901-1991"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1149753"
+   },
+   {
+    "pid": "1136507",
+    "title": "魔の山",
+    "volume": "第4",
+    "issued": "昭和15-16",
+    "publisher": "岩波書店",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "関, 泰祐, 1890-1988",
+     "望月, 市恵, 1901-1991"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1136507"
+   },
+   {
+    "pid": "1217640",
+    "title": "魔の山",
+    "volume": "下巻",
+    "issued": "昭13-14",
+    "publisher": "三笠書房",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "熊岡, 初弥",
+     "竹田, 敏行, 1913-1967"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1217640"
+   },
+   {
+    "pid": "1704094",
+    "title": "魔の山",
+    "volume": "中",
+    "issued": "1949",
+    "publisher": "養徳社",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "関, 泰祐, 1890-1988",
+     "望月, 市恵, 1901-1991"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1704094"
+   },
+   {
+    "pid": "1149759",
+    "title": "魔の山",
+    "volume": "第2",
+    "issued": "昭和15",
+    "publisher": "岩波書店",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "関, 泰祐, 1890-1988",
+     "望月, 市恵, 1901-1991"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1149759"
+   },
+   {
+    "pid": "1136514",
+    "title": "魔の山",
+    "volume": "第5",
+    "issued": "昭和15-16",
+    "publisher": "岩波書店",
+    "creators": [
+     "Mann, Thomas, 1875-1955",
+     "関, 泰祐, 1890-1988",
+     "望月, 市恵, 1901-1991"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1136514"
+   }
+  ]
+ },
+ "b051": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "みずうみ",
+   "cnt": "500",
+   "creator": "シュトルム"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b052": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "大学時代",
+   "cnt": "500",
+   "creator": "シュトルム"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b053": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ヴィルヘルム・マイスターの修業時代",
+   "cnt": "500",
+   "creator": "ゲーテ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b054": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ヴィルヘルム・マイスターの遍歴時代",
+   "cnt": "500",
+   "creator": "ゲーテ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b055": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ヒュペーリオン",
+   "cnt": "500",
+   "creator": "ヘルダーリン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b056": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ブリキの太鼓",
+   "cnt": "500",
+   "creator": "グラス"
+  },
+  "digitalCount": 3,
+  "editions": [
+   {
+    "pid": "12587658",
+    "title": "ブリキの太鼓",
+    "volume": "第1部",
+    "issued": "1978.9.",
+    "publisher": "集英社",
+    "creators": [
+     "Grass, Günter, 1927-2015",
+     "高本, 研一, 1926-2010"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12587658"
+   },
+   {
+    "pid": "12587659",
+    "title": "ブリキの太鼓",
+    "volume": "第2部",
+    "issued": "1978.9.",
+    "publisher": "集英社",
+    "creators": [
+     "Grass, Günter, 1927-2015",
+     "高本, 研一, 1926-2010"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12587659"
+   },
+   {
+    "pid": "12587660",
+    "title": "ブリキの太鼓",
+    "volume": "第3部",
+    "issued": "1978.9.",
+    "publisher": "集英社",
+    "creators": [
+     "Grass, Günter, 1927-2015",
+     "高本, 研一, 1926-2010"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12587660"
+   }
+  ]
+ },
+ "b057": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "眩暈",
+   "cnt": "500",
+   "creator": "カネッティ"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "11238244",
+    "title": "眩暈",
+    "volume": null,
+    "issued": "2014",
+    "publisher": "法政大学出版局",
+    "creators": [
+     "カネッティ, エリアス"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11238244"
+   }
+  ]
+ },
+ "b058": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "失われた時を求めて",
+   "cnt": "500",
+   "creator": "プルースト"
+  },
+  "digitalCount": 7,
+  "editions": [
+   {
+    "pid": "12578401",
+    "title": "失われた時を求めて",
+    "volume": "第1巻",
+    "issued": "1974.",
+    "publisher": "新潮社",
+    "creators": [
+     "Proust, Marcel, 1871-1922"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12578401"
+   },
+   {
+    "pid": "12578402",
+    "title": "失われた時を求めて",
+    "volume": "第2巻",
+    "issued": "1974.",
+    "publisher": "新潮社",
+    "creators": [
+     "Proust, Marcel, 1871-1922"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12578402"
+   },
+   {
+    "pid": "12578403",
+    "title": "失われた時を求めて",
+    "volume": "第3巻",
+    "issued": "1974.",
+    "publisher": "新潮社",
+    "creators": [
+     "Proust, Marcel, 1871-1922"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12578403"
+   },
+   {
+    "pid": "12578404",
+    "title": "失われた時を求めて",
+    "volume": "第4巻",
+    "issued": "1974.",
+    "publisher": "新潮社",
+    "creators": [
+     "Proust, Marcel, 1871-1922"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12578404"
+   },
+   {
+    "pid": "12578405",
+    "title": "失われた時を求めて",
+    "volume": "第5巻",
+    "issued": "1974.",
+    "publisher": "新潮社",
+    "creators": [
+     "Proust, Marcel, 1871-1922"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12578405"
+   },
+   {
+    "pid": "12578406",
+    "title": "失われた時を求めて",
+    "volume": "第6巻",
+    "issued": "1974.",
+    "publisher": "新潮社",
+    "creators": [
+     "Proust, Marcel, 1871-1922"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12578406"
+   },
+   {
+    "pid": "12578407",
+    "title": "失われた時を求めて",
+    "volume": "第7巻",
+    "issued": "1974.",
+    "publisher": "新潮社",
+    "creators": [
+     "Proust, Marcel, 1871-1922"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12578407"
+   }
+  ]
  }
 }

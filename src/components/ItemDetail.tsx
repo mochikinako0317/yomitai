@@ -119,7 +119,17 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal
           )}
         </section>
       )}
-      {e.note && <p className="note">{e.note}</p>}
+      {(e.note || e.source) && (
+        <p className="note">
+          {e.note}
+          {e.source && (
+            <>
+              {e.note && ' '}
+              <SourceLink {...e.source} />
+            </>
+          )}
+        </p>
+      )}
 
       <section>
         <h3>
@@ -130,7 +140,7 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal
           key={`${e.id}-review`}
           value={e.review ?? ''}
           disabled={!canEdit}
-          placeholder="読んで思ったこと"
+          placeholder={e.kind === 'book' || e.kind === 'manga' || e.kind === 'other' ? '読んで思ったこと' : e.kind === 'game' ? '遊んで思ったこと' : '観て思ったこと'}
           onSave={(review) => onSave(e.id, { review: review || null })}
         />
       </section>
@@ -142,7 +152,7 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal
           key={`${e.id}-memo`}
           value={e.memo ?? ''}
           disabled={!canEdit}
-          placeholder="どの版で読むか、気になった点など"
+          placeholder={e.kind === 'book' || e.kind === 'manga' ? 'どの版で読むか、気になった点など' : '気になった点など'}
           onSave={(memo) => onSave(e.id, { memo: memo || null })}
         />
       </section>

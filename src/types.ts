@@ -29,6 +29,9 @@ export type Item = {
   creator: string;
   genres: string[];
   note?: string;
+  /** 作品情報（題名・監督・年など）の出典 */
+  source?: Source;
+  wikidata?: string;
   synopsis?: { text: string; source?: Source };
   difficulty?: { level: Level; basis: string; source?: Source };
   pages?: { count: number; edition?: string; source?: Source };

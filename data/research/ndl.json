@@ -5531,5 +5531,174 @@
   },
   "digitalCount": 0,
   "editions": []
+ },
+ "b028": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "世界の終りとハードボイルド・ワンダーランド",
+   "cnt": "500",
+   "creator": "村上春樹"
+  },
+  "digitalCount": 4,
+  "editions": [
+   {
+    "pid": "13396091",
+    "title": "世界の終りとハードボイルド・ワンダーランド",
+    "volume": "上巻",
+    "issued": "1988.10.",
+    "publisher": "新潮社",
+    "creators": [
+     "村上, 春樹, 1949-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/13396091"
+   },
+   {
+    "pid": "13398717",
+    "title": "世界の終りとハードボイルド・ワンダーランド",
+    "volume": "下巻",
+    "issued": "1988.10.",
+    "publisher": "新潮社",
+    "creators": [
+     "村上, 春樹, 1949-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/13398717"
+   },
+   {
+    "pid": "14434067",
+    "title": "世界の終りとハードボイルド・ワンダーランド",
+    "volume": "上巻",
+    "issued": "1988.10.05",
+    "publisher": "新潮社",
+    "creators": [
+     "村上, 春樹, 1949-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14434067"
+   },
+   {
+    "pid": "14434068",
+    "title": "世界の終りとハードボイルド・ワンダーランド",
+    "volume": "下巻",
+    "issued": "1988.10.05",
+    "publisher": "新潮社",
+    "creators": [
+     "村上, 春樹, 1949-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14434068"
+   }
+  ]
+ },
+ "b226": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "三体",
+   "cnt": "500",
+   "creator": "劉慈欣"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b227": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ちがうかな？ヘンかな？",
+   "cnt": "500",
+   "creator": "スファン）"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b228": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ミリーのすてきなぼうし",
+   "cnt": "500",
+   "creator": "きたむらさとし"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b229": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "三つの棺〔新訳版〕",
+   "cnt": "500",
+   "creator": "カー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b230": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "姫君を喰う話",
+   "cnt": "500",
+   "creator": "宇能鴻一郎"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b231": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "占星術殺人事件",
+   "cnt": "500",
+   "creator": "島田荘司"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b232": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "アクロイド殺し",
+   "cnt": "500",
+   "creator": "クリスティー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b233": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "拳闘士の休息",
+   "cnt": "500",
+   "creator": "ジョーンズ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b234": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "モノレールねこ",
+   "cnt": "500",
+   "creator": "加納朋子"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b235": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "黒い天使",
+   "cnt": "500",
+   "creator": "ウールリッチ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b236": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ナクーラ伝説の森",
+   "cnt": "500",
+   "creator": "ナマエ"
+  },
+  "digitalCount": 0,
+  "editions": []
  }
 }

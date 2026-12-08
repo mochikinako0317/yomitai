@@ -1,3 +1,4 @@
+import { Heart } from 'lucide-react';
 import { KIND_LABEL } from '../lib/entries';
 import { activeCount, clearFilters, genreCounts, type Filters } from '../lib/filter';
 import type { Entry, Kind, Status } from '../types';
@@ -55,7 +56,7 @@ export function FilterPanel({ entries, filters: f, shownCount, onChange, onClose
           </Chip>
         ))}
         <Chip on={f.keep} className="keep" onClick={() => set({ keep: !f.keep })}>
-          ♥ 手元に置きたい
+          <Heart size={14} aria-hidden /> 手元に置きたい
         </Chip>
         <Chip on={f.free} className="free" onClick={() => set({ free: !f.free })}>
           無料で読める

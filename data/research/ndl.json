@@ -557,5 +557,60 @@
     "url": "https://dl.ndl.go.jp/pid/1135570"
    }
   ]
+ },
+ "b026": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "破戒",
+   "cnt": "500",
+   "creator": "島崎藤村"
+  },
+  "digitalCount": 3,
+  "editions": [
+   {
+    "pid": "12554560",
+    "title": "破戒",
+    "volume": "下",
+    "issued": "1985.5.",
+    "publisher": "ほるぷ出版",
+    "creators": [
+     "島崎, 藤村, 1872-1943"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12554560"
+   },
+   {
+    "pid": "12554561",
+    "title": "破戒",
+    "volume": "上",
+    "issued": "1985.5.",
+    "publisher": "ほるぷ出版",
+    "creators": [
+     "島崎, 藤村, 1872-1943"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12554561"
+   },
+   {
+    "pid": "10256517",
+    "title": "破戒",
+    "volume": "1～9",
+    "issued": "1961-11-3、10、17、24、12-1、8、15、22、29",
+    "publisher": "日本テレビ",
+    "creators": [],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/10256517"
+   }
+  ]
+ },
+ "b027": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "風の歌を聴け",
+   "cnt": "500",
+   "creator": "村上春樹"
+  },
+  "digitalCount": 0,
+  "editions": []
  }
 }

@@ -1,4 +1,6 @@
 import { KIND_LABEL, hasFreeAccess, statusLabel } from '../lib/entries';
+import { Heart } from 'lucide-react';
+import { Preview } from './Preview';
 import { formatRating } from './Stars';
 import type { Entry } from '../types';
 
@@ -17,9 +19,14 @@ export function ItemList({ entries, selectedId, onOpen }: Props) {
                 {e.kind !== 'book' && <span className="kind">{KIND_LABEL[e.kind]}</span>}
                 {e.creator}
               </span>
+              <Preview entry={e} />
             </span>
             <span className="row-meta">
-              {e.keep && <span className="tag keep">♥</span>}
+              {e.keep && (
+                <span className="tag keep" aria-label="手元に置きたい">
+                  <Heart size={12} fill="currentColor" />
+                </span>
+              )}
               {hasFreeAccess(e) && <span className="tag free">無料</span>}
               {e.difficulty && <span className="tag">難{e.difficulty.level}</span>}
               {e.rating && <span className="tag stars">★{formatRating(e.rating)}</span>}

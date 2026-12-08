@@ -1,3 +1,4 @@
+import { ArrowLeft, BookOpen, Heart, MessageSquareText, NotebookPen, Pencil, Trash2, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { KIND_LABEL, statusLabel } from '../lib/entries';
 import type { Access, Entry, Status, UserRecord } from '../types';
@@ -9,11 +10,12 @@ type Props = {
   onSave: (id: string, patch: Partial<UserRecord>) => void;
   onEdit: () => void;
   onClose: () => void;
+  inModal?: boolean;
 };
 
 const today = () => new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD
 
-export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose }: Props) {
+export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal }: Props) {
   const setStatus = (status: Status) => {
     const patch: Partial<UserRecord> = { status };
     if (status === 'reading' && !e.startedAt) patch.startedAt = today();
@@ -32,13 +34,30 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose }: Props
   return (
     <article className="detail">
       <div className="detail-head">
-        <button className="back" onClick={onClose} aria-label="一覧に戻る">
-          ←
-        </button>
-        <div>
+        {!inModal && (
+          <button className="back icon-btn" onClick={onClose} aria-label="一覧に戻る">
+            <ArrowLeft size={22} />
+          </button>
+        )}
+        <div className="grow">
           <h2>{e.title}</h2>
           <p className="creator">{e.creator}</p>
         </div>
+        <button
+          className={`icon-btn keep-toggle ${e.keep ? 'on' : ''}`}
+          aria-pressed={e.keep}
+          aria-label="手元に置きたい"
+          title="手元に置きたい"
+          disabled={!canEdit}
+          onClick={() => onSave(e.id, { keep: e.keep ? null : true })}
+        >
+          <Heart size={22} fill={e.keep ? 'currentColor' : 'none'} />
+        </button>
+        {inModal && (
+          <button className="icon-btn" onClick={onClose} aria-label="閉じる">
+            <X size={22} />
+          </button>
+        )}
       </div>
 
       <p className="genres">
@@ -70,14 +89,6 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose }: Props
           {e.finishedAt && <>完了 {e.finishedAt}</>}
         </p>
       )}
-      <button
-        className={`keep-toggle ${e.keep ? 'on' : ''}`}
-        aria-pressed={e.keep}
-        disabled={!canEdit}
-        onClick={() => onSave(e.id, { keep: e.keep ? null : true })}
-      >
-        {e.keep ? '♥ 手元に置きたい' : '♡ 手元に置きたい'}
-      </button>
       {!canEdit && <p className="hint">ログインすると記録できます。</p>}
 
       {free.length > 0 && <AccessList title="無料で読める" items={free} />}
@@ -85,7 +96,9 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose }: Props
 
       {e.synopsis && (
         <section>
-          <h3>あらすじ</h3>
+          <h3>
+            <BookOpen size={16} aria-hidden /> あらすじ
+          </h3>
           <p>{e.synopsis.text}</p>
           {e.synopsis.source && <SourceLink {...e.synopsis.source} />}
         </section>
@@ -109,7 +122,9 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose }: Props
       {e.note && <p className="note">{e.note}</p>}
 
       <section>
-        <h3>感想</h3>
+        <h3>
+          <MessageSquareText size={16} aria-hidden /> 感想
+        </h3>
         <Stars value={e.rating} disabled={!canEdit} onChange={(rating) => onSave(e.id, { rating })} />
         <AutoSaveText
           key={`${e.id}-review`}
@@ -120,7 +135,9 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose }: Props
         />
       </section>
       <section>
-        <h3>メモ</h3>
+        <h3>
+          <NotebookPen size={16} aria-hidden /> メモ
+        </h3>
         <AutoSaveText
           key={`${e.id}-memo`}
           value={e.memo ?? ''}
@@ -132,9 +149,11 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose }: Props
 
       {canEdit && (
         <div className="actions">
-          <button onClick={onEdit}>情報を編集</button>
+          <button onClick={onEdit}>
+            <Pencil size={16} aria-hidden /> 編集
+          </button>
           <button className="danger" onClick={remove}>
-            一覧から外す
+            <Trash2 size={16} aria-hidden /> 外す
           </button>
         </div>
       )}

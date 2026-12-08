@@ -1,15 +1,19 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Gamepad2, Clapperboard, BookOpen, Plus, Settings as SettingsIcon } from 'lucide-react';
 import { FilterPanel } from './components/FilterPanel';
 import { ItemDetail } from './components/ItemDetail';
 import { ItemForm } from './components/ItemForm';
 import { ItemList } from './components/ItemList';
 import { ItemTable } from './components/ItemTable';
 import { ListToolbar, type View } from './components/ListToolbar';
+import { Modal } from './components/Modal';
+import { Settings, type OpenMode } from './components/Settings';
 import { mergeEntries } from './lib/entries';
 import { decodeImport } from './lib/importLink';
 import { applyFilters, filtersToParams, genresOf, paramsToFilters, type Filters } from './lib/filter';
 import { useHashParams } from './lib/useHashParams';
 import { usePref } from './lib/usePref';
+import { TABS, parseTab, type Tab } from './lib/tabs';
 import { createStore, type Records, type Store, type User } from './store';
 import type { Item, UserRecord } from './types';
 
@@ -23,6 +27,8 @@ export function App() {
   const [view, setView] = usePref<View>('view', 'list');
   const [panelOpen, setPanelOpen] = usePref<boolean>('panel', true); // PC の絞り込みパネル
   const [sheetOpen, setSheetOpen] = useState(false); // スマホの絞り込みシート
+  const [openMode, setOpenMode] = usePref<OpenMode>('openMode', 'pane');
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const isWide = () => window.matchMedia('(min-width: 900px)').matches;
   const togglePanel = () => (isWide() ? setPanelOpen(!panelOpen) : setSheetOpen(true));
 
@@ -44,14 +50,17 @@ export function App() {
     };
   }, [store]);
 
-  const entries = useMemo(() => (catalog ? mergeEntries(catalog, records) : []), [catalog, records]);
+  const allEntries = useMemo(() => (catalog ? mergeEntries(catalog, records) : []), [catalog, records]);
+  const tab = parseTab(params.get('tab'));
+  const tabKinds = TABS.find((t) => t.id === tab)!.kinds;
+  const entries = useMemo(() => allEntries.filter((e) => tabKinds.includes(e.kind)), [allEntries, tab]); // eslint-disable-line react-hooks/exhaustive-deps
   const filters = paramsToFilters(params);
   const shown = useMemo(() => applyFilters(entries, filters), [entries, params]); // eslint-disable-line react-hooks/exhaustive-deps
-  const genres = useMemo(() => genresOf(entries), [entries]);
+  const genres = useMemo(() => genresOf(allEntries), [allEntries]);
 
   const openId = params.get('id');
   const mode = params.get('edit'); // 'new' | 'item'
-  const selected = openId ? entries.find((e) => e.id === openId) : undefined;
+  const selected = openId ? allEntries.find((e) => e.id === openId) : undefined;
 
   const setFilters = (f: Filters) => {
     const p = filtersToParams(f, new URLSearchParams(params));
@@ -64,6 +73,13 @@ export function App() {
     if (edit) p.set('edit', edit);
     else p.delete('edit');
     setParams(p, push);
+  };
+  const switchTab = (t: Tab) => {
+    const p = new URLSearchParams(params);
+    for (const k of ['id', 'edit', 'kinds', 'genres']) p.delete(k);
+    if (t === 'book') p.delete('tab');
+    else p.set('tab', t);
+    setParams(p);
   };
   // アプリ内で開いた画面なら「戻る」と同じ動き、URL 直開きなら一覧に置き換える。
   const close = () => (history.state?.yomitai ? history.back() : open(null, undefined, false));
@@ -98,6 +114,7 @@ export function App() {
   const pane = mode ? (
     <ItemForm
       entry={mode === 'item' ? selected : undefined}
+      defaultKind={tabKinds[0]}
       genres={genres}
       onCancel={close}
       onSave={(id, patch) => {
@@ -106,25 +123,46 @@ export function App() {
       }}
     />
   ) : selected ? (
-    <ItemDetail entry={selected} canEdit={canEdit} onSave={save} onEdit={() => open(selected.id, 'item')} onClose={close} />
+    <ItemDetail
+      entry={selected}
+      canEdit={canEdit}
+      onSave={save}
+      onEdit={() => open(selected.id, 'item')}
+      onClose={close}
+      inModal={openMode === 'modal'}
+    />
   ) : null;
 
+  const asModal = openMode === 'modal' && !!pane;
+  const TAB_ICON = { book: BookOpen, video: Clapperboard, game: Gamepad2 };
+
   return (
-    <div className={`app ${pane ? 'has-pane' : ''} ${panelOpen ? 'panel-open' : ''} ${sheetOpen ? 'sheet-open' : ''}`}>
+    <div
+      className={`app ${pane && !asModal ? 'has-pane' : ''} ${panelOpen ? 'panel-open' : ''} ${sheetOpen ? 'sheet-open' : ''}`}
+    >
       <header className="topbar">
         <h1>よみたい</h1>
-        {store?.mode === 'local' && <span className="badge">この端末に保存</span>}
+        <nav className="tabs" aria-label="媒体">
+          {TABS.map((t) => {
+            const Icon = TAB_ICON[t.id];
+            return (
+              <button key={t.id} className={tab === t.id ? 'on' : ''} aria-current={tab === t.id ? 'page' : undefined} onClick={() => switchTab(t.id)}>
+                <Icon size={16} aria-hidden />
+                {t.label}
+              </button>
+            );
+          })}
+        </nav>
         <div className="spacer" />
+        {store?.mode === 'local' && <span className="badge">この端末に保存</span>}
         {store?.mode === 'cloud' && user === null && (
           <button className="primary" onClick={() => store.signIn()}>
-            Googleでログイン
+            ログイン
           </button>
         )}
-        {store?.mode === 'cloud' && user && (
-          <button className="link" onClick={() => store.signOut()} title={user.email}>
-            ログアウト
-          </button>
-        )}
+        <button className="icon-btn" onClick={() => setSettingsOpen(true)} aria-label="設定" title="設定">
+          <SettingsIcon size={20} />
+        </button>
       </header>
       <main className="layout">
         <aside className="panel-pane" aria-label="絞り込み">
@@ -161,12 +199,32 @@ export function App() {
           </p>
           {canEdit && (
             <button className="fab" onClick={() => open(null, 'new')} aria-label="作品を追加">
-              ＋
+              <Plus size={26} />
             </button>
           )}
         </section>
-        {pane && <section className="detail-pane">{pane}</section>}
+        {pane && !asModal && <section className="detail-pane">{pane}</section>}
       </main>
+      {asModal && (
+        <Modal label={selected?.title ?? '作品'} onClose={close}>
+          {pane}
+        </Modal>
+      )}
+      {settingsOpen && (
+        <Modal label="設定" onClose={() => setSettingsOpen(false)}>
+          <Settings
+            openMode={openMode}
+            onOpenMode={setOpenMode}
+            user={user}
+            cloud={store?.mode === 'cloud'}
+            onSignOut={() => {
+              store?.signOut();
+              setSettingsOpen(false);
+            }}
+            onClose={() => setSettingsOpen(false)}
+          />
+        </Modal>
+      )}
     </div>
   );
 }

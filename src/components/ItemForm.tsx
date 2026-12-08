@@ -4,6 +4,7 @@ import type { Entry, Item, Kind, UserRecord } from '../types';
 
 type Props = {
   entry?: Entry; // 無ければ新規追加
+  defaultKind?: Kind;
   genres: string[];
   onCancel: () => void;
   onSave: (id: string, patch: Partial<UserRecord>) => void;
@@ -15,10 +16,10 @@ const splitGenres = (s: string) =>
     .map((g) => g.trim())
     .filter(Boolean);
 
-export function ItemForm({ entry, genres, onCancel, onSave }: Props) {
+export function ItemForm({ entry, defaultKind = 'book', genres, onCancel, onSave }: Props) {
   const [title, setTitle] = useState(entry?.title ?? '');
   const [creator, setCreator] = useState(entry?.creator ?? '');
-  const [kind, setKind] = useState<Kind>(entry?.kind ?? 'book');
+  const [kind, setKind] = useState<Kind>(entry?.kind ?? defaultKind);
   const [genreText, setGenreText] = useState(entry?.genres.join('、') ?? '');
   const [pages, setPages] = useState(entry?.pages?.count ? String(entry.pages.count) : '');
   const [note, setNote] = useState(entry?.note ?? '');

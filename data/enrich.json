@@ -306,5 +306,55 @@
     "url": "https://www.hanmoto.com/bd/isbn/9784152103697"
    }
   }
+ },
+ "g013": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://store.steampowered.com/app/420530/",
+    "free": false,
+    "note": "OneShot（2016年）",
+    "checkedAt": "2026-12-08"
+   },
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://store.steampowered.com/app/2915460/",
+    "free": false,
+    "note": "World Machine Edition（2024年）",
+    "checkedAt": "2026-12-08"
+   },
+   {
+    "type": "platform",
+    "label": "Nintendo Switch",
+    "url": "https://game.watch.impress.co.jp/docs/news/1441377.html",
+    "free": false,
+    "note": "World Machine Edition（2022年、DANGEN Entertainment）",
+    "checkedAt": "2026-12-08"
+   }
+  ]
+ },
+ "b236": {
+  "pages": {
+   "count": 63,
+   "edition": "愛育社 B6判",
+   "source": {
+    "label": "紀伊國屋書店",
+    "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784750000831"
+   }
+  }
+ },
+ "a012": {
+  "access": [
+   {
+    "type": "streaming",
+    "label": "国内の定額配信なし",
+    "url": "https://www.showcase-tv.com/entertainment/subscription-ghibli/",
+    "free": false,
+    "note": "DVD・Blu-ray（宅配レンタルなど）で観る",
+    "checkedAt": "2026-12-08"
+   }
+  ]
  }
 }

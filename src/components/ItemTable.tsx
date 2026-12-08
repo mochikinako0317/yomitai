@@ -1,6 +1,8 @@
 import { KIND_LABEL, hasFreeAccess, statusLabel } from '../lib/entries';
 import { DESC_FIRST, type Filters, type Sort } from '../lib/filter';
+import { Heart } from 'lucide-react';
 import type { Entry } from '../types';
+import { Preview } from './Preview';
 import { formatRating } from './Stars';
 
 type Props = {
@@ -11,9 +13,10 @@ type Props = {
   onSort: (f: Filters) => void;
 };
 
-const COLS: { key: Sort; label: string; cls?: string }[] = [
+const COLS: { key: Sort | 'preview'; label: string; cls?: string }[] = [
   { key: 'title', label: '題名', cls: 'col-title' },
-  { key: 'creator', label: '作者' },
+  { key: 'creator', label: '作者', cls: 'col-creator' },
+  { key: 'preview', label: 'あらすじ・感想', cls: 'col-preview' },
   { key: 'kind', label: '種類' },
   { key: 'genre', label: 'ジャンル' },
   { key: 'difficulty', label: '難易度', cls: 'num' },
@@ -38,10 +41,14 @@ export function ItemTable({ entries, filters: f, selectedId, onOpen, onSort }: P
                 className={`${c.cls ?? ''} ${f.sort === c.key ? 'sorted' : ''}`}
                 aria-sort={f.sort === c.key ? (f.desc ? 'descending' : 'ascending') : undefined}
               >
-                <button onClick={() => sortBy(c.key)}>
-                  {c.label}
-                  {f.sort === c.key && <span className="arrow">{f.desc ? '▼' : '▲'}</span>}
-                </button>
+                {c.key === 'preview' ? (
+                  <span className="th-plain">{c.label}</span>
+                ) : (
+                  <button onClick={() => sortBy(c.key as Sort)}>
+                    {c.label}
+                    {f.sort === c.key && <span className="arrow">{f.desc ? '▼' : '▲'}</span>}
+                  </button>
+                )}
               </th>
             ))}
           </tr>
@@ -53,10 +60,17 @@ export function ItemTable({ entries, filters: f, selectedId, onOpen, onSort }: P
                 <button className="cell-link" onClick={(ev) => (ev.stopPropagation(), onOpen(e.id))}>
                   {e.title}
                 </button>
-                {e.keep && <span className="tag keep">♥</span>}
+                {e.keep && (
+                  <span className="tag keep" aria-label="手元に置きたい">
+                    <Heart size={12} fill="currentColor" />
+                  </span>
+                )}
                 {hasFreeAccess(e) && <span className="tag free">無料</span>}
               </td>
-              <td>{e.creator}</td>
+              <td className="col-creator">{e.creator}</td>
+              <td className="col-preview">
+                <Preview entry={e} />
+              </td>
               <td>{KIND_LABEL[e.kind]}</td>
               <td className="col-genres">{e.genres.join('・')}</td>
               <td className="num">{e.difficulty?.level ?? '—'}</td>

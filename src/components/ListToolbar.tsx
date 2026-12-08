@@ -1,3 +1,4 @@
+import { ArrowDown, ArrowUp, List, SlidersHorizontal, Table2 } from 'lucide-react';
 import { DESC_FIRST, activeCount, type Filters, type Sort } from '../lib/filter';
 
 export type View = 'list' | 'table';
@@ -34,8 +35,15 @@ export function ListToolbar({ filters: f, count, view, panelOpen, onChange, onVi
         onChange={(e) => onChange({ ...f, q: e.target.value })}
       />
       <div className="toolbar-row">
-        <button className={`filter-btn ${n ? 'active' : ''}`} aria-expanded={panelOpen} onClick={onTogglePanel}>
-          絞り込み{n > 0 && <span className="badge-n">{n}</span>}
+        <button
+          className={`filter-btn ${n ? 'active' : ''}`}
+          aria-expanded={panelOpen}
+          aria-label="絞り込み"
+          title="絞り込み"
+          onClick={onTogglePanel}
+        >
+          <SlidersHorizontal size={18} aria-hidden />
+          {n > 0 && <span className="badge-n">{n}</span>}
         </button>
         <select
           value={f.sort}
@@ -56,18 +64,26 @@ export function ListToolbar({ filters: f, count, view, panelOpen, onChange, onVi
           aria-label={f.desc ? '降順（押すと昇順）' : '昇順（押すと降順）'}
           onClick={() => onChange({ ...f, desc: !f.desc })}
         >
-          {f.desc ? '↓' : '↑'}
+          {f.desc ? <ArrowDown size={18} /> : <ArrowUp size={18} />}
         </button>
         <span className="count">{count}件</span>
         <div className="view-toggle" role="radiogroup" aria-label="表示">
           {(
             [
-              ['list', 'リスト'],
-              ['table', '表'],
-            ] as [View, string][]
-          ).map(([v, label]) => (
-            <button key={v} role="radio" aria-checked={view === v} className={view === v ? 'on' : ''} onClick={() => onView(v)}>
-              {label}
+              ['list', 'リスト', List],
+              ['table', '表', Table2],
+            ] as const
+          ).map(([v, label, Icon]) => (
+            <button
+              key={v}
+              role="radio"
+              aria-checked={view === v}
+              aria-label={label}
+              title={label}
+              className={view === v ? 'on' : ''}
+              onClick={() => onView(v as View)}
+            >
+              <Icon size={18} aria-hidden />
             </button>
           ))}
         </div>

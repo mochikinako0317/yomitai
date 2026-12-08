@@ -20,7 +20,8 @@ export function useHashParams(): [URLSearchParams, (p: URLSearchParams, push?: b
   const update = useCallback((p: URLSearchParams, push = false) => {
     const s = p.toString();
     const url = `${location.pathname}${location.search}${s ? `#/?${s}` : ''}`;
-    if (push) history.pushState({ yomitai: true }, '', url);
+    // yomitai は一覧の上に積んだ画面の数。閉じるときはその数だけ戻る。
+    if (push) history.pushState({ yomitai: (Number(history.state?.yomitai) || 0) + 1 }, '', url);
     else history.replaceState(history.state, '', url);
     setParams(new URLSearchParams(s));
   }, []);

@@ -37,6 +37,11 @@ export type Item = {
   synopsis?: { text: string; source?: Source };
   difficulty?: { level: Level; basis: string; source?: Source };
   pages?: { count: number; edition?: string; source?: Source };
+  /** 漫画の巻数。ongoing は連載中（既刊） */
+  volumes?: { count: number; edition?: string; ongoing?: boolean; source?: Source };
+  /** 映画の上映時間（分）・テレビの話数。TMDB から */
+  runtime?: number;
+  episodes?: number;
   access: Access[];
   /** TMDB（配信情報は JustWatch）を確かめた日 */
   tmdbCheckedAt?: string;

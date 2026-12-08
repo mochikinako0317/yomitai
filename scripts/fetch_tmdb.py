@@ -30,7 +30,7 @@ def main() -> None:
     stale = []
     for item_id, ref in ids.items():
         c = cache.get(item_id)
-        fresh = c and c["type"] == ref["type"] and c["id"] == ref["id"] and \
+        fresh = c and c["type"] == ref["type"] and c["id"] == ref["id"] and "runtime" in c and \
             now - dt.datetime.fromisoformat(c["fetchedAt"]) < dt.timedelta(days=max_age)
         if not fresh:
             stale.append(item_id)
@@ -52,6 +52,8 @@ def main() -> None:
         cache[item_id] = {
             "type": ref["type"], "id": ref["id"], "fetchedAt": now.isoformat(timespec="seconds"),
             "overview": overview, "overviewLang": lang if overview else None,
+            "runtime": d.get("runtime") or None,  # 映画の上映時間（分）
+            "episodes": d.get("number_of_episodes") or None,  # テレビの話数
             "watchLink": jp.get("link"),
             "providers": {cat: [p["provider_name"] for p in sorted(jp.get(cat, []), key=lambda p: p.get("display_priority", 99))]
                           for cat in CATS if jp.get(cat)},

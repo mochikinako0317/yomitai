@@ -2811,5 +2811,403 @@
   },
   "digitalCount": 0,
   "editions": []
+ },
+ "b083": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "船出",
+   "cnt": "500",
+   "creator": "ウルフ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b084": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "響きと怒り",
+   "cnt": "500",
+   "creator": "フォークナー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b085": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "真夜中の子供たち",
+   "cnt": "500",
+   "creator": "ラシュディ"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "13393001",
+    "title": "真夜中の子供たち",
+    "volume": "下",
+    "issued": "1989.1.",
+    "publisher": "早川書房",
+    "creators": [
+     "Rushdie, Salman, 1947-",
+     "寺門, 泰彦, 1934-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/13393001"
+   },
+   {
+    "pid": "13397098",
+    "title": "真夜中の子供たち",
+    "volume": "上",
+    "issued": "1989.1.",
+    "publisher": "早川書房",
+    "creators": [
+     "Rushdie, Salman, 1947-",
+     "寺門, 泰彦, 1934-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/13397098"
+   }
+  ]
+ },
+ "b086": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "アレクサンドリア四重奏",
+   "cnt": "500",
+   "creator": "ダレル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b087": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "V.",
+   "cnt": "500",
+   "creator": "ピンチョン"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "12625536",
+    "title": "V",
+    "volume": "1",
+    "issued": "1979.2",
+    "publisher": "国書刊行会",
+    "creators": [
+     "Pynchon, Thomas, 1937-",
+     "三宅, 卓雄, 1938-"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12625536"
+   },
+   {
+    "pid": "12625541",
+    "title": "V",
+    "volume": "2",
+    "issued": "1979.2",
+    "publisher": "国書刊行会",
+    "creators": [
+     "Pynchon, Thomas, 1937-",
+     "三宅, 卓雄, 1938-"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/12625541"
+   }
+  ]
+ },
+ "b088": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "日はまた昇る",
+   "cnt": "500",
+   "creator": "ヘミングウェイ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b089": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "テス",
+   "cnt": "500",
+   "creator": "ハーディ"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "10348936",
+    "title": "テス",
+    "volume": "上巻",
+    "issued": "1960",
+    "publisher": "岩波書店",
+    "creators": [
+     "Hardy, Thomas, 1840-1928",
+     "井上, 宗次, 1909-1997",
+     "石田, 英二, 1908-1980"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/10348936"
+   },
+   {
+    "pid": "10348937",
+    "title": "テス",
+    "volume": "下巻",
+    "issued": "1960",
+    "publisher": "岩波書店",
+    "creators": [
+     "Hardy, Thomas, 1840-1928",
+     "井上, 宗次, 1909-1997",
+     "石田, 英二, 1908-1980"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/10348937"
+   }
+  ]
+ },
+ "b090": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "緋文字",
+   "cnt": "500",
+   "creator": "ホーソーン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b091": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "西瓜糖の日々",
+   "cnt": "500",
+   "creator": "ブローティガン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b092": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "グレート・ギャツビー",
+   "cnt": "500",
+   "creator": "フィッツジェラルド"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b093": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "神曲",
+   "cnt": "500",
+   "creator": "ダンテ"
+  },
+  "digitalCount": 10,
+  "editions": [
+   {
+    "pid": "13609296",
+    "title": "神曲",
+    "volume": "地獄",
+    "issued": "1993.11.",
+    "publisher": "大空社",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "山川, 丙三郎, -1947"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/13609296"
+   },
+   {
+    "pid": "13609314",
+    "title": "神曲",
+    "volume": "浄火",
+    "issued": "1993.11.",
+    "publisher": "大空社",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "山川, 丙三郎, -1947"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/13609314"
+   },
+   {
+    "pid": "13609304",
+    "title": "神曲",
+    "volume": "天堂",
+    "issued": "1993.11.",
+    "publisher": "大空社",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "山川, 丙三郎, -1947"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/13609304"
+   },
+   {
+    "pid": "1695078",
+    "title": "神曲",
+    "volume": "地獄篇",
+    "issued": "昭和26",
+    "publisher": "風間書房",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "中山, 昌樹, 1886-1944"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1695078"
+   },
+   {
+    "pid": "1695079",
+    "title": "神曲",
+    "volume": "煉獄篇",
+    "issued": "昭和26 再版",
+    "publisher": "風間書房",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "中山, 昌樹, 1886-1944"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1695079"
+   },
+   {
+    "pid": "1695077",
+    "title": "神曲",
+    "volume": "天國篇",
+    "issued": null,
+    "publisher": "風間書房",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "中山, 昌樹, 1886-1944"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1695077"
+   },
+   {
+    "pid": "944008",
+    "title": "ダンテ神曲",
+    "volume": "浄火",
+    "issued": "大正3-11",
+    "publisher": "警醒社書店",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "山川, 丙三郎, -1947"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/944008"
+   },
+   {
+    "pid": "945533",
+    "title": "ダンテ神曲",
+    "volume": "地獄篇",
+    "issued": "大正6",
+    "publisher": "洛陽堂",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "中山, 昌樹, 1886-1944"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/945533"
+   },
+   {
+    "pid": "944009",
+    "title": "ダンテ神曲",
+    "volume": "天堂",
+    "issued": "大正3-11",
+    "publisher": "警醒社書店",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "山川, 丙三郎, -1947"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/944009"
+   },
+   {
+    "pid": "945534",
+    "title": "ダンテ神曲",
+    "volume": "煉獄篇",
+    "issued": "大正6",
+    "publisher": "洛陽堂",
+    "creators": [
+     "Dante Alighieri, 1265-1321",
+     "中山, 昌樹, 1886-1944"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/945534"
+   }
+  ]
+ },
+ "b094": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "エルサレム解放",
+   "cnt": "500",
+   "creator": "タッソ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b095": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "いいなづけ",
+   "cnt": "500",
+   "creator": "マンゾーニ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b096": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "薔薇の名前",
+   "cnt": "500",
+   "creator": "エーコ"
+  },
+  "digitalCount": 3,
+  "editions": [
+   {
+    "pid": "14601300",
+    "title": "薔薇の名前",
+    "volume": "下",
+    "issued": "2025-12-26",
+    "publisher": "東京創元社",
+    "creators": [],
+    "rule": "ndl_only_no_print_no_snippet",
+    "url": "https://dl.ndl.go.jp/pid/14601300"
+   },
+   {
+    "pid": "14601299",
+    "title": "薔薇の名前",
+    "volume": "上",
+    "issued": "2025-12-26",
+    "publisher": "東京創元社",
+    "creators": [],
+    "rule": "ndl_only_no_print_no_snippet",
+    "url": "https://dl.ndl.go.jp/pid/14601299"
+   },
+   {
+    "pid": "13828313",
+    "title": "薔薇の名前",
+    "volume": "下",
+    "issued": "1990.1",
+    "publisher": "東京創元社",
+    "creators": [
+     "Eco, Umberto, 1932-2016",
+     "河島, 英昭, 1933-2018"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/13828313"
+   }
+  ]
+ },
+ "b097": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "タタール人の砂漠",
+   "cnt": "500",
+   "creator": "ブッツァーティ"
+  },
+  "digitalCount": 0,
+  "editions": []
  }
 }

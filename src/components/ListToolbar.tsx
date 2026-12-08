@@ -11,6 +11,7 @@ type Props = {
   onChange: (f: Filters) => void;
   onView: (v: View) => void;
   onTogglePanel: () => void;
+  lengthLabel?: string;
 };
 
 export const SORTS: [Sort, string][] = [
@@ -23,7 +24,7 @@ export const SORTS: [Sort, string][] = [
   ['status', '状態'],
 ];
 
-export function ListToolbar({ filters: f, count, view, panelOpen, onChange, onView, onTogglePanel }: Props) {
+export function ListToolbar({ filters: f, count, view, panelOpen, onChange, onView, onTogglePanel, lengthLabel = 'ページ数' }: Props) {
   const n = activeCount(f);
   return (
     <div className="toolbar">
@@ -55,7 +56,7 @@ export function ListToolbar({ filters: f, count, view, panelOpen, onChange, onVi
         >
           {SORTS.map(([s, label]) => (
             <option key={s} value={s}>
-              {label}
+              {s === 'pages' ? lengthLabel : label}
             </option>
           ))}
         </select>

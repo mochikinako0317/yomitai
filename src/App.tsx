@@ -72,7 +72,8 @@ export function App() {
     else p.delete('id');
     if (edit) p.set('edit', edit);
     else p.delete('edit');
-    setParams(p, push);
+    // 別の作品に切り替えるときは履歴を積まない（×や戻るで一覧に戻れるように）。編集画面へは積む。
+    setParams(p, push && (!openId || !!edit));
   };
   const switchTab = (t: Tab) => {
     const p = new URLSearchParams(params);
@@ -83,8 +84,15 @@ export function App() {
   };
   // アプリ内で開いた画面なら「戻る」と同じ動き、URL 直開きなら一覧に置き換える。
   // 開いている作品をもう一度押したら閉じる。
-  const toggleOpen = (id: string) => (id === openId && !params.get('edit') ? close() : open(id));
+  const toggleOpen = (id: string) => (id === openId && !params.get('edit') ? closeAll() : open(id));
+  // 編集画面の「やめる」は1つ前（詳細）へ。
   const close = () => (history.state?.yomitai ? history.back() : open(null, undefined, false));
+  // 詳細の×は一覧まで戻る。
+  const closeAll = () => {
+    const depth = Number(history.state?.yomitai) || 0;
+    if (depth > 0) history.go(-depth);
+    else open(null, undefined, false);
+  };
 
   const canEdit = !!user;
   const save = useCallback(
@@ -130,7 +138,7 @@ export function App() {
       canEdit={canEdit}
       onSave={save}
       onEdit={() => open(selected.id, 'item')}
-      onClose={close}
+      onClose={closeAll}
       inModal={openMode === 'modal'}
     />
   ) : null;
@@ -179,6 +187,7 @@ export function App() {
         <div className="sheet-back" onClick={() => setSheetOpen(false)} />
         <section className="list-pane">
           <ListToolbar
+            lengthLabel={tab === 'video' ? '上映時間' : 'ページ数'}
             filters={filters}
             count={shown.length}
             view={view}
@@ -192,7 +201,7 @@ export function App() {
           ) : !catalog ? (
             <p className="empty">読み込み中…</p>
           ) : view === 'table' ? (
-            <ItemTable entries={shown} filters={filters} selectedId={openId} onOpen={toggleOpen} onSort={setFilters} />
+            <ItemTable lengthLabel={tab === 'video' ? '上映時間' : 'ページ'} entries={shown} filters={filters} selectedId={openId} onOpen={toggleOpen} onSort={setFilters} />
           ) : (
             <ItemList entries={shown} selectedId={openId} onOpen={toggleOpen} />
           )}
@@ -211,7 +220,7 @@ export function App() {
         {pane && !asModal && <section className="detail-pane">{pane}</section>}
       </main>
       {asModal && (
-        <Modal label={selected?.title ?? '作品'} onClose={close}>
+        <Modal label={selected?.title ?? '作品'} onClose={mode ? close : closeAll}>
           {pane}
         </Modal>
       )}

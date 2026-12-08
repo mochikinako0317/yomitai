@@ -47,7 +47,7 @@ const sortKey: Record<Exclude<Sort, 'added'>, (e: Entry) => string | number | un
   kind: (e) => e.kind,
   genre: (e) => e.genres[0],
   difficulty: (e) => e.difficulty?.level,
-  pages: (e) => e.pages?.count,
+  pages: (e) => e.pages?.count ?? e.runtime ?? e.volumes?.count, // 「長さ」：本はページ、映画は分、漫画は巻
   rating: (e) => e.rating,
   status: (e) => STATUS_ORDER.indexOf(e.status),
 };

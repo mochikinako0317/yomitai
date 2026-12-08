@@ -49,7 +49,14 @@ def main() -> None:
     for k in spec.get("unlink", []):
         ids.pop(k, None)
 
+    def done(kind, k, v) -> bool:  # 前回までに済んだものは取り直さない
+        if kind == "fill":
+            same = ids.get(k, {}).get("type") == v["type"] and ids.get(k, {}).get("id") == v["id"]
+            return same and "未確認" not in by_id[k].get("note", "")
+        return (v["type"], v["id"]) in have
+
     jobs = [("fill", k, v) for k, v in spec.get("fill", {}).items()] + [("add", None, v) for v in spec.get("add", [])]
+    jobs = [j for j in jobs if not done(*j)]
     got = {}
     for n, (_, _, v) in enumerate(jobs, 1):
         key = (v["type"], v["id"])

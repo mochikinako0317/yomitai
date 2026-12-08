@@ -356,5 +356,110 @@
     "checkedAt": "2026-12-08"
    }
   ]
+ },
+ "m001": {
+  "volumes": {
+   "count": 11,
+   "edition": "手塚治虫文庫全集",
+   "source": {
+    "label": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/火の鳥_(漫画)"
+   }
+  }
+ },
+ "m002": {
+  "volumes": {
+   "count": 5,
+   "edition": "文春コミックス",
+   "source": {
+    "label": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/アドルフに告ぐ"
+   }
+  }
+ },
+ "m003": {
+  "volumes": {
+   "count": 8
+  }
+ },
+ "m004": {
+  "volumes": {
+   "count": 42,
+   "source": {
+    "label": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/僕のヒーローアカデミア"
+   }
+  }
+ },
+ "m005": {
+  "volumes": {
+   "count": 19,
+   "edition": "ジャンプ・コミックス",
+   "source": {
+    "label": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/幽☆遊☆白書"
+   }
+  }
+ },
+ "m006": {
+  "volumes": {
+   "count": 23,
+   "edition": "花とゆめコミックス",
+   "source": {
+    "label": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/フルーツバスケット_(漫画)"
+   }
+  }
+ },
+ "m007": {
+  "volumes": {
+   "count": 14,
+   "edition": "第1部。第2部『:re』は全16巻",
+   "source": {
+    "label": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/東京喰種トーキョーグール"
+   }
+  }
+ },
+ "m008": {
+  "volumes": {
+   "count": 5,
+   "source": {
+    "label": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/彼方のアストラ"
+   }
+  }
+ },
+ "m009": {
+  "volumes": {
+   "count": 14,
+   "source": {
+    "label": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/ダンジョン飯"
+   }
+  }
+ },
+ "m010": {
+  "volumes": {
+   "count": 1,
+   "edition": "イースト・プレス（単巻）"
+  }
+ },
+ "m011": {
+  "volumes": {
+   "count": 8,
+   "edition": "PERFECT版"
+  }
+ },
+ "f511": {
+  "volumes": {
+   "count": 6,
+   "edition": "既刊（2026年4月時点）",
+   "ongoing": true,
+   "source": {
+    "label": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/男女の友情は成立する?（いや、しないっ!!）"
+   }
+  }
  }
 }

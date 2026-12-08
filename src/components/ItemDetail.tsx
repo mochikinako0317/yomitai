@@ -1,6 +1,6 @@
 import { ArrowLeft, BookOpen, Heart, MessageSquareText, NotebookPen, Pencil, Trash2, Tv, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import { KIND_LABEL, statusLabel } from '../lib/entries';
+import { KIND_LABEL, formatRuntime, statusLabel } from '../lib/entries';
 import type { Access, Entry, Status, UserRecord } from '../types';
 import { Stars } from './Stars';
 
@@ -139,7 +139,7 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal
         </section>
       )}
 
-      {(e.difficulty || e.pages) && (
+      {(e.difficulty || e.pages || e.runtime || e.episodes || e.volumes) && (
         <section className="facts">
           {e.difficulty && (
             <p>
@@ -152,6 +152,20 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose, inModal
               {e.pages.count}ページ{e.pages.edition && `（${e.pages.edition}）`}
             </p>
           )}
+          {e.volumes && (
+            <p>
+              {e.volumes.ongoing ? '既刊' : '全'}
+              {e.volumes.count}巻{e.volumes.edition && `（${e.volumes.edition}）`}
+              {e.volumes.source && (
+                <>
+                  {' '}
+                  <SourceLink {...e.volumes.source} />
+                </>
+              )}
+            </p>
+          )}
+          {e.runtime && <p>上映時間 {formatRuntime(e.runtime)}（TMDB）</p>}
+          {e.episodes && <p>全{e.episodes}話（TMDB）</p>}
         </section>
       )}
       {(e.note || e.source) && (

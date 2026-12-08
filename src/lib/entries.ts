@@ -60,3 +60,19 @@ export function mergeEntries(catalog: Item[], records: Record<string, UserRecord
 export function hasFreeAccess(e: Item): boolean {
   return e.access.some((a) => a.free);
 }
+
+/** 上映時間を「2時間6分」の形にする。 */
+export function formatRuntime(min: number): string {
+  const h = Math.floor(min / 60);
+  const m = min % 60;
+  return h ? `${h}時間${m ? `${m}分` : ''}` : `${m}分`;
+}
+
+/** 一覧・表に出す短い「長さ」（ページ・上映時間・巻数・話数）。 */
+export function lengthShort(e: Entry): string | null {
+  if (e.pages) return `${e.pages.count}p`;
+  if (e.runtime) return `${e.runtime}分`;
+  if (e.volumes) return `${e.volumes.ongoing ? '既刊' : '全'}${e.volumes.count}巻`;
+  if (e.episodes) return `全${e.episodes}話`;
+  return null;
+}

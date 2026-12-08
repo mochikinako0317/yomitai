@@ -1,4 +1,4 @@
-import { KIND_LABEL, hasFreeAccess, statusLabel } from '../lib/entries';
+import { KIND_LABEL, hasFreeAccess, lengthShort, statusLabel } from '../lib/entries';
 import { DESC_FIRST, type Filters, type Sort } from '../lib/filter';
 import { Heart } from 'lucide-react';
 import type { Entry } from '../types';
@@ -11,6 +11,8 @@ type Props = {
   selectedId: string | null;
   onOpen: (id: string) => void;
   onSort: (f: Filters) => void;
+  /** 「長さ」列の見出し（本はページ、映像は上映時間） */
+  lengthLabel?: string;
 };
 
 const COLS: { key: Sort | 'preview'; label: string; cls?: string }[] = [
@@ -25,7 +27,7 @@ const COLS: { key: Sort | 'preview'; label: string; cls?: string }[] = [
   { key: 'status', label: '状態' },
 ];
 
-export function ItemTable({ entries, filters: f, selectedId, onOpen, onSort }: Props) {
+export function ItemTable({ entries, filters: f, selectedId, onOpen, onSort, lengthLabel = 'ページ' }: Props) {
   if (entries.length === 0) return <p className="empty">条件に合う作品はありません。</p>;
   const sortBy = (key: Sort) =>
     onSort(f.sort === key ? { ...f, desc: !f.desc } : { ...f, sort: key, desc: DESC_FIRST.includes(key) });
@@ -45,7 +47,7 @@ export function ItemTable({ entries, filters: f, selectedId, onOpen, onSort }: P
                   <span className="th-plain">{c.label}</span>
                 ) : (
                   <button onClick={() => sortBy(c.key as Sort)}>
-                    {c.label}
+                    {c.key === 'pages' ? lengthLabel : c.label}
                     {f.sort === c.key && <span className="arrow">{f.desc ? '▼' : '▲'}</span>}
                   </button>
                 )}
@@ -74,7 +76,7 @@ export function ItemTable({ entries, filters: f, selectedId, onOpen, onSort }: P
               <td>{KIND_LABEL[e.kind]}</td>
               <td className="col-genres">{e.genres.join('・')}</td>
               <td className="num">{e.difficulty?.level ?? '—'}</td>
-              <td className="num">{e.pages?.count ?? '—'}</td>
+              <td className="num">{e.pages?.count ?? lengthShort(e) ?? '—'}</td>
               <td className="num">{e.rating ? `★${formatRating(e.rating)}` : '—'}</td>
               <td>
                 {e.status === 'unread' ? (

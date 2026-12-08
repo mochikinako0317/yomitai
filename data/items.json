@@ -3329,10 +3329,19 @@
  {
   "id": "f038",
   "kind": "film",
-  "title": "新感線",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Netflix, Hulu, Unext"
+  "title": "新感染 ファイナル・エクスプレス",
+  "creator": "ヨン・サンホ",
+  "genres": [
+   "アクション",
+   "ホラー",
+   "サスペンス"
+  ],
+  "note": "2016年。リスト作成時の配信メモ：Netflix, Hulu, Unext",
+  "wikidata": "Q20948236",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/新感染_ファイナル・エクスプレス"
+  }
  },
  {
   "id": "f039",
@@ -3746,10 +3755,19 @@
  {
   "id": "f060",
   "kind": "film",
-  "title": "フラッシュ",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Netflix, UNExt"
+  "title": "ザ・フラッシュ",
+  "creator": "アンディ・ムスキエティ",
+  "genres": [
+   "アクション",
+   "SF",
+   "冒険"
+  ],
+  "note": "2023年。リスト作成時の配信メモ：Netflix, UNExt",
+  "wikidata": "Q23562553",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ザ・フラッシュ_(映画)"
+  }
  },
  {
   "id": "d006",
@@ -3804,18 +3822,28 @@
  {
   "id": "f063",
   "kind": "film",
-  "title": "アポカリプス",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Amazon"
+  "title": "アポカリプスZ ～終末の始まり～",
+  "creator": "Carles Torrens",
+  "genres": [
+   "ドラマ",
+   "アクション",
+   "ホラー"
+  ],
+  "note": "2024年。リスト作成時の配信メモ：Amazon",
+  "wikidata": "Q130447150"
  },
  {
   "id": "f064",
   "kind": "film",
   "title": "ゴンドラ",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Amazon"
+  "creator": "ファイト・ヘルマー",
+  "genres": [
+   "ドラマ",
+   "恋愛",
+   "コメディ"
+  ],
+  "note": "2023年。リスト作成時の配信メモ：Amazon",
+  "wikidata": "Q126680444"
  },
  {
   "id": "f065",
@@ -5127,10 +5155,12 @@
  {
   "id": "f141",
   "kind": "film",
-  "title": "グラスロード",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：激レア"
+  "title": "グラスドラゴン",
+  "creator": "Nik Shaw",
+  "genres": [
+   "アクション"
+  ],
+  "note": "2026年。リスト作成時の配信メモ：激レア"
  },
  {
   "id": "f142",
@@ -7051,10 +7081,18 @@
  {
   "id": "f254",
   "kind": "film",
-  "title": "エンド・オブ・ワールド",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "エンド・オブ・ザ・ワールド",
+  "creator": "ラッセル・マルケイ",
+  "genres": [
+   "ドラマ",
+   "SF"
+  ],
+  "note": "2000年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q747395",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/エンド・オブ・ザ・ワールド_(2000年の映画)"
+  }
  },
  {
   "id": "f255",
@@ -7364,10 +7402,19 @@
  {
   "id": "f273",
   "kind": "film",
-  "title": "IT",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（1990年のドラマ版／2017年の映画版など）。リスト作成時の配信メモ：Disney+"
+  "title": "IT／イット “それ”が見えたら、終わり。",
+  "creator": "アンディ・ムスキエティ",
+  "genres": [
+   "ホラー",
+   "サスペンス",
+   "ドラマ"
+  ],
+  "note": "2017年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q25136484",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/IT/イット_“それ”が見えたら、終わり。"
+  }
  },
  {
   "id": "f274",
@@ -7519,10 +7566,13 @@
  {
   "id": "f283",
   "kind": "film",
-  "title": "つなぐ",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "ツナグ",
+  "creator": "平川雄一朗",
+  "genres": [
+   "ドラマ"
+  ],
+  "note": "2012年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q94577087"
  },
  {
   "id": "f284",
@@ -8459,10 +8509,17 @@
  {
   "id": "f342",
   "kind": "film",
-  "title": "赫い女",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "赫い髪の女",
+  "creator": "神代辰巳",
+  "genres": [
+   "ドラマ"
+  ],
+  "note": "1979年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q8030768",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/赫い髪の女"
+  }
  },
  {
   "id": "f343",
@@ -8695,9 +8752,17 @@
   "id": "f358",
   "kind": "film",
   "title": "アスファルト",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "サミュエル・ベンシェトリ",
+  "genres": [
+   "ドラマ",
+   "コメディ"
+  ],
+  "note": "2015年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q19543842",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/アスファルト_(2015年の映画)"
+  }
  },
  {
   "id": "f359",
@@ -8783,9 +8848,12 @@
   "id": "f363",
   "kind": "film",
   "title": "ファウスト",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "ヤン・シュヴァンクマイエル",
+  "genres": [
+   "ファンタジー"
+  ],
+  "note": "1994年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q2593047"
  },
  {
   "id": "f364",
@@ -8823,10 +8891,19 @@
  {
   "id": "f366",
   "kind": "film",
-  "title": "エベレスト",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "エベレスト 3D",
+  "creator": "バルタザル・コルマキュル",
+  "genres": [
+   "冒険",
+   "ドラマ",
+   "歴史"
+  ],
+  "note": "2015年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q15631013",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/エベレスト_3D"
+  }
  },
  {
   "id": "f367",
@@ -8881,10 +8958,15 @@
  {
   "id": "f370",
   "kind": "film",
-  "title": "パンデミックフライト",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "パンデミック・フライト",
+  "creator": "Anthony Woodley",
+  "genres": [
+   "アクション",
+   "サスペンス",
+   "SF"
+  ],
+  "note": "2015年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q115606154"
  },
  {
   "id": "f371",
@@ -10226,9 +10308,13 @@
   "id": "f453",
   "kind": "film",
   "title": "麻花売りの女",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "周暁文",
+  "genres": [
+   "コメディ",
+   "ドラマ"
+  ],
+  "note": "1994年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q15062177"
  },
  {
   "id": "f454",
@@ -10560,10 +10646,13 @@
  {
   "id": "f477",
   "kind": "film",
-  "title": "エコエコアザラク",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "title": "エコエコアザラク -WIZARD OF DARKNESS-",
+  "creator": "佐藤嗣麻子",
+  "genres": [
+   "ホラー"
+  ],
+  "note": "1995年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q3049627"
  },
  {
   "id": "f478",
@@ -10580,17 +10669,29 @@
   "id": "f479",
   "kind": "film",
   "title": "ラストファンタジー",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "ジャン＝クロード・ラリュー",
+  "genres": [
+   "ドラマ",
+   "冒険",
+   "SF"
+  ],
+  "note": "1991年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q11347020",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/ラストファンタジー"
+  }
  },
  {
   "id": "f480",
   "kind": "film",
   "title": "この愛を忘れない",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "creator": "マイケル・L・ミラー",
+  "genres": [
+   "ドラマ"
+  ],
+  "note": "1990年。リスト作成時の配信メモ：Disney+",
+  "wikidata": "Q4738442"
  },
  {
   "id": "f481",
@@ -10818,11 +10919,13 @@
  },
  {
   "id": "f496",
-  "kind": "film",
-  "title": "ザ・ライフ大麻汚染",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "kind": "drama",
+  "title": "ザ・ライフ「“いつでもやめられたけど...” 急拡大する大麻汚染」",
+  "creator": "NHK",
+  "genres": [
+   "ドキュメンタリー"
+  ],
+  "note": "NHKのドキュメンタリー番組『ザ・ライフ』の特集回（2024年9月20日初回放送）。リスト作成時の配信メモ：Disney+"
  },
  {
   "id": "a034",
@@ -11117,11 +11220,17 @@
  },
  {
   "id": "f511",
-  "kind": "film",
-  "title": "少年少女の友情は生き残れるか",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認（題名のみ）。リスト作成時の配信メモ：Disney+"
+  "kind": "manga",
+  "title": "男女の友情は成立する？（いや、しないっ!!）",
+  "creator": "七菜なな（原作）、Kamelie（作画）",
+  "genres": [
+   "ラブコメ"
+  ],
+  "note": "電撃コミックスNEXT。原作は電撃文庫のライトノベル（キャラクター原案：Parum）",
+  "source": {
+   "label": "Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/男女の友情は成立する?（いや、しないっ!!）"
+  }
  },
  {
   "id": "f512",

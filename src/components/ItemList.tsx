@@ -1,4 +1,4 @@
-import { KIND_LABEL, hasFreeAccess, statusLabel } from '../lib/entries';
+import { KIND_LABEL, hasFreeAccess, lengthShort, statusLabel } from '../lib/entries';
 import { Heart } from 'lucide-react';
 import { Preview } from './Preview';
 import { formatRating } from './Stars';
@@ -29,6 +29,7 @@ export function ItemList({ entries, selectedId, onOpen }: Props) {
               )}
               {hasFreeAccess(e) && <span className="tag free">無料</span>}
               {e.difficulty && <span className="tag">難{e.difficulty.level}</span>}
+              {!e.pages && lengthShort(e) && <span className="tag">{lengthShort(e)}</span>}
               {e.rating && <span className="tag stars">★{formatRating(e.rating)}</span>}
               {e.status !== 'unread' && (
                 <span className={`tag status ${e.status}`}>{statusLabel(e.kind, e.status)}</span>

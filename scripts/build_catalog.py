@@ -85,7 +85,7 @@ def main() -> None:
     for item in items:
         it = dict(item)
         extra = enrich.get(it["id"], {})
-        for key in ("synopsis", "difficulty", "pages"):
+        for key in ("synopsis", "difficulty", "pages", "volumes"):
             if key in extra:
                 it[key] = extra[key]
         access = list(extra.get("access", []))
@@ -101,6 +101,9 @@ def main() -> None:
                 # TMDB（JustWatch）で確かめた日があれば、手で調べた古い配信情報より新しいものを使う
                 access = [a for a in access if a.get("type") != "streaming"] + watch
             it["tmdbCheckedAt"] = tmdb[it["id"]]["fetchedAt"][:10]
+            for key in ("runtime", "episodes"):
+                if tmdb[it["id"]].get(key):
+                    it[key] = tmdb[it["id"]][key]
         it["access"] = access
         catalog.append(it)
     OUT.parent.mkdir(parents=True, exist_ok=True)

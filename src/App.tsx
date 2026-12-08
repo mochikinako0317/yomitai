@@ -1,9 +1,10 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { FilterBar } from './components/FilterBar';
 import { ItemDetail } from './components/ItemDetail';
 import { ItemForm } from './components/ItemForm';
 import { ItemList } from './components/ItemList';
 import { mergeEntries } from './lib/entries';
+import { decodeImport } from './lib/importLink';
 import { applyFilters, filtersToParams, genresOf, paramsToFilters, type Filters } from './lib/filter';
 import { useHashParams } from './lib/useHashParams';
 import { createStore, type Records, type Store, type User } from './store';
@@ -68,6 +69,24 @@ export function App() {
     [store, user],
   );
 
+  // 記録の取り込みリンク（#/?import=...）。ログインしてから一度だけ取り込む。
+  const importing = useRef(false);
+  const importParam = params.get('import');
+  useEffect(() => {
+    if (!importParam || !store || !user || importing.current) return;
+    importing.current = true;
+    const records = decodeImport(importParam);
+    const p = new URLSearchParams(params);
+    p.delete('import');
+    setParams(p, false);
+    if (!records) return alert('取り込みリンクを読み取れませんでした。');
+    const ids = Object.keys(records);
+    if (!confirm(`${ids.length}件の記録を取り込みますか？`)) return;
+    Promise.all(ids.map((id) => store.save(id, records[id])))
+      .then(() => alert(`${ids.length}件の記録を取り込みました。`))
+      .catch(() => alert('取り込めませんでした。通信状態を確認して、もう一度リンクを開いてください。'));
+  }, [importParam, store, user]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const pane = mode ? (
     <ItemForm
       entry={mode === 'item' ? selected : undefined}
@@ -109,6 +128,9 @@ export function App() {
           ) : (
             <ItemList entries={shown} selectedId={openId} onOpen={(id) => open(id)} />
           )}
+          <p className="quotes">
+            読書は人間を深くするが広げない。人生の成功においては深度よりも幅が重要だ。しかし自分を知るためには深く掘っていくしかない。
+          </p>
           {canEdit && (
             <button className="fab" onClick={() => open(null, 'new')} aria-label="作品を追加">
               ＋

@@ -60,3 +60,28 @@ describe('URL パラメータ', () => {
     expect(paramsToFilters(p)).toEqual(f);
   });
 });
+
+describe('手元に置きたい・小数の評価', () => {
+  it('手元フラグで絞り込み、小数の評価で並べる', () => {
+    const entries = mergeEntries(catalog, {
+      b001: { rating: 3.5, keep: true },
+      b002: { rating: 3.6 },
+    });
+    const ids = (f: Partial<typeof DEFAULT_FILTERS>) =>
+      applyFilters(entries, { ...DEFAULT_FILTERS, ...f }).map((e) => e.id);
+    expect(ids({ keep: true })).toEqual(['b001']);
+    expect(ids({ sort: 'rating' })).toEqual(['b002', 'b001', 'a001']);
+    expect(paramsToFilters(filtersToParams({ ...DEFAULT_FILTERS, keep: true })).keep).toBe(true);
+  });
+});
+
+describe('取り込みリンク', () => {
+  it('日本語を含む記録を往復でき、許可外の項目は落とす', async () => {
+    const { encodeImport, decodeImport } = await import('./importLink');
+    const link = encodeImport({ b100: { status: 'done', rating: 3, review: '日本の古文みたい' } });
+    expect(decodeImport(link)).toEqual({ b100: { status: 'done', rating: 3, review: '日本の古文みたい' } });
+    const bad = encodeImport({ b1: { status: 'done', deleted: true } as never });
+    expect(decodeImport(bad)).toEqual({ b1: { status: 'done' } });
+    expect(decodeImport('壊れた')).toBeNull();
+  });
+});

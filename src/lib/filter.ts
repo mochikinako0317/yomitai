@@ -8,6 +8,7 @@ export type Filters = {
   kind: Kind | '';
   status: Status | '';
   free: boolean;
+  keep: boolean;
   genre: string;
   level: number; // 0 = 指定なし
   sort: Sort;
@@ -18,6 +19,7 @@ export const DEFAULT_FILTERS: Filters = {
   kind: '',
   status: '',
   free: false,
+  keep: false,
   genre: '',
   level: 0,
   sort: 'added',
@@ -33,6 +35,7 @@ export function applyFilters(entries: Entry[], f: Filters): Entry[] {
       (!f.kind || e.kind === f.kind) &&
       (!f.status || e.status === f.status) &&
       (!f.free || hasFreeAccess(e)) &&
+      (!f.keep || e.keep) &&
       (!f.genre || e.genres.includes(f.genre)) &&
       (!f.level || e.difficulty?.level === f.level),
   );
@@ -57,7 +60,7 @@ export function genresOf(entries: Entry[]): string[] {
   return [...count.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ja')).map(([g]) => g);
 }
 
-const KEYS: (keyof Filters)[] = ['q', 'kind', 'status', 'free', 'genre', 'level', 'sort'];
+const KEYS: (keyof Filters)[] = ['q', 'kind', 'status', 'free', 'keep', 'genre', 'level', 'sort'];
 
 export function filtersToParams(f: Filters, params = new URLSearchParams()): URLSearchParams {
   for (const k of KEYS) {
@@ -74,6 +77,7 @@ export function paramsToFilters(p: URLSearchParams): Filters {
     kind: (p.get('kind') as Kind) ?? '',
     status: (p.get('status') as Status) ?? '',
     free: p.get('free') === '1',
+    keep: p.get('keep') === '1',
     genre: p.get('genre') ?? '',
     level: Number(p.get('level') ?? 0) || 0,
     sort: (p.get('sort') as Sort) ?? 'added',

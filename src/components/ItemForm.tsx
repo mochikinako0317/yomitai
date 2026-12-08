@@ -40,8 +40,8 @@ export function ItemForm({ entry, genres, onCancel, onSave }: Props) {
       const custom: Item = { id, ...fields, access: [] };
       onSave(id, { custom: JSON.parse(JSON.stringify(custom)), status: 'unread' });
     } else if (entry.isCustom) {
-      const { status, rating, review, memo, startedAt, finishedAt, isCustom, ...item } = entry;
-      void [status, rating, review, memo, startedAt, finishedAt, isCustom];
+      const { status, rating, keep, review, memo, startedAt, finishedAt, isCustom, ...item } = entry;
+      void [status, rating, keep, review, memo, startedAt, finishedAt, isCustom];
       onSave(entry.id, { custom: JSON.parse(JSON.stringify({ ...item, ...fields })) });
     } else {
       onSave(entry.id, { overrides: JSON.parse(JSON.stringify(fields)) });

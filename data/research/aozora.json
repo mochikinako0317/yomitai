@@ -450,5 +450,20 @@
     "note": "下村湖人による現代語訳"
    }
   ]
+ },
+ "b203": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "ゴリオ爺さん",
+    "url": "https://www.aozora.gr.jp/cards/001850/card57353.html",
+    "orthography": "新字新仮名",
+    "author": "バルザックオノレ・ド",
+    "translators": [
+     "中島英之"
+    ],
+    "note": null
+   }
+  ]
  }
 }

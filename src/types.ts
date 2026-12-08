@@ -38,7 +38,10 @@ export type Item = {
 /** Firestore / localStorage に保存する個人の記録。null は「未設定に戻す」。 */
 export type UserRecord = {
   status?: Status;
-  rating?: Level | null;
+  /** 0.5〜5.0（小数可） */
+  rating?: number | null;
+  /** 手元に置きたい */
+  keep?: boolean | null;
   review?: string | null;
   memo?: string | null;
   startedAt?: string | null;
@@ -52,7 +55,8 @@ export type UserRecord = {
 /** 画面で使う、作品情報と個人の記録を合わせたもの。 */
 export type Entry = Item & {
   status: Status;
-  rating?: Level;
+  rating?: number;
+  keep: boolean;
   review?: string;
   memo?: string;
   startedAt?: string;

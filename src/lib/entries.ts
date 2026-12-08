@@ -1,4 +1,4 @@
-import type { Entry, Item, Kind, Level, Status, UserRecord } from '../types';
+import type { Entry, Item, Kind, Status, UserRecord } from '../types';
 
 export const KIND_LABEL: Record<Kind, string> = {
   book: '本',
@@ -38,7 +38,8 @@ export function mergeEntries(catalog: Item[], records: Record<string, UserRecord
     ...base,
     ...(rec?.overrides ?? {}),
     status: rec?.status ?? 'unread',
-    rating: clean(rec?.rating) as Level | undefined,
+    rating: clean(rec?.rating),
+    keep: rec?.keep === true,
     review: clean(rec?.review),
     memo: clean(rec?.memo),
     startedAt: clean(rec?.startedAt),

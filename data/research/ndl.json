@@ -167,5 +167,395 @@
   },
   "digitalCount": 0,
   "editions": []
+ },
+ "b009": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "復活の日",
+   "cnt": "500",
+   "creator": "小松左京"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "13771126",
+    "title": "復活の日",
+    "volume": null,
+    "issued": "1980.3",
+    "publisher": "角川書店",
+    "creators": [
+     "小松, 左京, 1931-2011"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/13771126"
+   }
+  ]
+ },
+ "b010": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "2001年宇宙の旅",
+   "cnt": "500",
+   "creator": "クラーク"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b011": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "宇宙のランデヴー",
+   "cnt": "500",
+   "creator": "クラーク"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b012": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "地底旅行",
+   "cnt": "500",
+   "creator": "ヴェルヌ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b013": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "一九八四年",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b014": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "華氏451度",
+   "cnt": "500",
+   "creator": "ブラッドベリ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b015": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "時計じかけのオレンジ",
+   "cnt": "500",
+   "creator": "バージェス"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "14090465",
+    "title": "時計じかけのオレンジ [画像PDF未校正テキスト付]",
+    "volume": null,
+    "issued": "1977.6",
+    "publisher": "早川書房",
+    "creators": [
+     "Burgess, Anthony, 1917-1993",
+     "乾, 信一郎, 1906-2000"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14090465"
+   }
+  ]
+ },
+ "b016": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ハイペリオン",
+   "cnt": "500",
+   "creator": "シモンズ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b017": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "プロジェクト・ヘイル・メアリー",
+   "cnt": "500",
+   "creator": "ウィアー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b018": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "アルジャーノンに花束を",
+   "cnt": "500",
+   "creator": "キイス"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b002": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "果しなき流れの果に",
+   "cnt": "500",
+   "creator": "小松左京"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b019": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "金閣寺",
+   "cnt": "500",
+   "creator": "三島由紀夫"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b020": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "人間失格",
+   "cnt": "500",
+   "creator": "太宰治"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b021": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "斜陽",
+   "cnt": "500",
+   "creator": "太宰治"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "1086021",
+    "title": "斜陽",
+    "volume": null,
+    "issued": "昭和22",
+    "publisher": "新潮社",
+    "creators": [
+     "太宰, 治, 1909-1948"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1086021"
+   },
+   {
+    "pid": "1133167",
+    "title": "斜陽",
+    "volume": null,
+    "issued": "昭和22",
+    "publisher": "新潮社",
+    "creators": [
+     "太宰, 治, 1909-1948"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/1133167"
+   }
+  ]
+ },
+ "b022": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "蜜柑",
+   "cnt": "500",
+   "creator": "芥川龍之介"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b023": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "河童",
+   "cnt": "500",
+   "creator": "芥川龍之介"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b024": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "檸檬",
+   "cnt": "500",
+   "creator": "梶井基次郎"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "11690199",
+    "title": "檸檬",
+    "volume": null,
+    "issued": "1984",
+    "publisher": "新潮社",
+    "creators": [
+     "梶井, 基次郎, 1901-1932"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11690199"
+   }
+  ]
+ },
+ "b025": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "細雪",
+   "cnt": "500",
+   "creator": "谷崎潤一郎"
+  },
+  "digitalCount": 19,
+  "editions": [
+   {
+    "pid": "12561043",
+    "title": "細雪",
+    "volume": "上巻",
+    "issued": "1985.5.",
+    "publisher": "ほるぷ出版",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12561043"
+   },
+   {
+    "pid": "14895929",
+    "title": "細雪",
+    "volume": "下",
+    "issued": "1969.",
+    "publisher": "旺文社",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14895929"
+   },
+   {
+    "pid": "14899326",
+    "title": "細雪",
+    "volume": "下巻",
+    "issued": "1972.",
+    "publisher": "講談社",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14899326"
+   },
+   {
+    "pid": "12561045",
+    "title": "細雪",
+    "volume": "下巻",
+    "issued": "1985.5.",
+    "publisher": "ほるぷ出版",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12561045"
+   },
+   {
+    "pid": "14895927",
+    "title": "細雪",
+    "volume": "上",
+    "issued": "1969.",
+    "publisher": "旺文社",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14895927"
+   },
+   {
+    "pid": "14899324",
+    "title": "細雪",
+    "volume": "上巻",
+    "issued": "1972.",
+    "publisher": "講談社",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14899324"
+   },
+   {
+    "pid": "13743700",
+    "title": "細雪",
+    "volume": "上巻",
+    "issued": "2022.5",
+    "publisher": "新潮社",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/13743700"
+   },
+   {
+    "pid": "14895928",
+    "title": "細雪",
+    "volume": "中",
+    "issued": "1969.",
+    "publisher": "旺文社",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14895928"
+   },
+   {
+    "pid": "14899325",
+    "title": "細雪",
+    "volume": "中巻",
+    "issued": "1972.",
+    "publisher": "講談社",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14899325"
+   },
+   {
+    "pid": "12561044",
+    "title": "細雪",
+    "volume": "中巻",
+    "issued": "1985.5.",
+    "publisher": "ほるぷ出版",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12561044"
+   },
+   {
+    "pid": "13743708",
+    "title": "細雪",
+    "volume": "中巻",
+    "issued": "2021.11",
+    "publisher": "新潮社",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/13743708"
+   },
+   {
+    "pid": "1135570",
+    "title": "細雪",
+    "volume": "上",
+    "issued": "昭和23",
+    "publisher": "中央公論社",
+    "creators": [
+     "谷崎, 潤一郎, 1886-1965"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1135570"
+   }
+  ]
  }
 }

@@ -1,4 +1,5 @@
 import { KIND_LABEL, hasFreeAccess, statusLabel } from '../lib/entries';
+import { formatRating } from './Stars';
 import type { Entry } from '../types';
 
 type Props = { entries: Entry[]; selectedId: string | null; onOpen: (id: string) => void };
@@ -18,9 +19,10 @@ export function ItemList({ entries, selectedId, onOpen }: Props) {
               </span>
             </span>
             <span className="row-meta">
+              {e.keep && <span className="tag keep">♥</span>}
               {hasFreeAccess(e) && <span className="tag free">無料</span>}
               {e.difficulty && <span className="tag">難{e.difficulty.level}</span>}
-              {e.rating && <span className="tag stars">★{e.rating}</span>}
+              {e.rating && <span className="tag stars">★{formatRating(e.rating)}</span>}
               {e.status !== 'unread' && (
                 <span className={`tag status ${e.status}`}>{statusLabel(e.kind, e.status)}</span>
               )}

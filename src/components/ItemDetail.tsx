@@ -70,6 +70,14 @@ export function ItemDetail({ entry: e, canEdit, onSave, onEdit, onClose }: Props
           {e.finishedAt && <>完了 {e.finishedAt}</>}
         </p>
       )}
+      <button
+        className={`keep-toggle ${e.keep ? 'on' : ''}`}
+        aria-pressed={e.keep}
+        disabled={!canEdit}
+        onClick={() => onSave(e.id, { keep: e.keep ? null : true })}
+      >
+        {e.keep ? '♥ 手元に置きたい' : '♡ 手元に置きたい'}
+      </button>
       {!canEdit && <p className="hint">ログインすると記録できます。</p>}
 
       {free.length > 0 && <AccessList title="無料で読める" items={free} />}

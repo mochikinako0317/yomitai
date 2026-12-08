@@ -52,6 +52,9 @@ export function FilterBar({ filters: f, genres, count, onChange }: Props) {
         <button className={`chip free ${f.free ? 'on' : ''}`} onClick={() => set({ free: !f.free })}>
           無料で読める
         </button>
+        <button className={`chip keep ${f.keep ? 'on' : ''}`} onClick={() => set({ keep: !f.keep })}>
+          ♥ 手元に置きたい
+        </button>
       </div>
       <div className="selects">
         <select value={f.genre} onChange={(e) => set({ genre: e.target.value })} aria-label="ジャンル">

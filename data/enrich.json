@@ -1,0 +1,310 @@
+{
+ "o006": {
+  "access": [
+   {
+    "type": "free_web",
+    "label": "ニコニコ大百科",
+    "title": "詭弁の特徴のガイドライン",
+    "url": "https://dic.nicovideo.jp/a/%E8%A9%AD%E5%BC%81%E3%81%AE%E7%89%B9%E5%BE%B4%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "free": true,
+    "note": "本文を掲載",
+    "checkedAt": "2026-12-08"
+   }
+  ],
+  "difficulty": {
+   "level": 1,
+   "basis": "15項目の短い箇条書き"
+  },
+  "pages": {
+   "count": 1,
+   "edition": "ウェブ"
+  }
+ },
+ "a011": {
+  "access": [
+   {
+    "type": "streaming",
+    "label": "Netflix",
+    "url": "https://www.netflix.com/search?q=%E3%83%AA%E3%83%88%E3%83%AB%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2",
+    "free": false,
+    "note": "見放題。JustWatch で確認",
+    "checkedAt": "2026-12-08",
+    "title": "TVシリーズ"
+   },
+   {
+    "type": "streaming",
+    "label": "Netflix",
+    "title": "劇場版『魔法仕掛けのパレード』",
+    "url": "https://www.netflix.com/search?q=%E9%AD%94%E6%B3%95%E4%BB%95%E6%8E%9B%E3%81%91%E3%81%AE%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89",
+    "free": false,
+    "note": "見放題（利用者が配信を確認）",
+    "checkedAt": "2026-12-08"
+   }
+  ]
+ },
+ "g002": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "PlayStation 4",
+    "url": "https://www.playstation.com/ja-jp/games/dark-souls-remastered/",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   },
+   {
+    "type": "platform",
+    "label": "Nintendo Switch（公式サイト）",
+    "url": "https://www.darksouls.jp/remastered/",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   },
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://store.steampowered.com/app/570940/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "DARK SOULS: REMASTERED"
+   },
+   {
+    "type": "platform",
+    "label": "Xbox One",
+    "url": "https://www.xbox.com/ja-JP/search?q=DARK%20SOULS%20REMASTERED",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   }
+  ]
+ },
+ "g003": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "PlayStation 4",
+    "url": "https://www.playstation.com/ja-jp/games/dark-souls-ii-scholar-of-the-first-sin/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "SCHOLAR OF THE FIRST SIN"
+   },
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://store.steampowered.com/app/335300/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "SCHOLAR OF THE FIRST SIN"
+   },
+   {
+    "type": "platform",
+    "label": "Xbox One",
+    "url": "https://www.xbox.com/ja-JP/search?q=DARK%20SOULS%20II",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "SCHOLAR OF THE FIRST SIN"
+   }
+  ]
+ },
+ "g004": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "PlayStation 4",
+    "url": "https://www.playstation.com/ja-jp/games/dark-souls-iii/",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   },
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://store.steampowered.com/app/374320/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "DARK SOULS III"
+   },
+   {
+    "type": "platform",
+    "label": "Xbox One",
+    "url": "https://www.xbox.com/ja-JP/search?q=DARK%20SOULS%20III",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   }
+  ]
+ },
+ "g005": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "PlayStation 4",
+    "url": "https://www.playstation.com/ja-jp/games/bloodborne/",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   }
+  ]
+ },
+ "g006": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "PlayStation 4",
+    "url": "https://www.playstation.com/ja-jp/games/sekiro-shadows-die-twice/",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   },
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://store.steampowered.com/app/814380/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "GOTY Edition"
+   },
+   {
+    "type": "platform",
+    "label": "Xbox One",
+    "url": "https://www.xbox.com/ja-JP/search?q=SEKIRO",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   }
+  ]
+ },
+ "g007": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "Nintendo Switch 2",
+    "url": "https://www.eldenring.jp/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "Tarnished Edition（2026年8月28日発売）"
+   },
+   {
+    "type": "platform",
+    "label": "PS5 / PS4",
+    "url": "https://www.playstation.com/ja-jp/games/elden-ring/",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   },
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://store.steampowered.com/app/1245620/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "ELDEN RING"
+   },
+   {
+    "type": "platform",
+    "label": "Xbox Series X|S / Xbox One",
+    "url": "https://www.xbox.com/ja-JP/search?q=ELDEN%20RING",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   }
+  ]
+ },
+ "g008": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "公式サイト（PS4・Switch・PS Vita）",
+    "url": "https://www.gamecity.ne.jp/atelier/nelke/",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   },
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://store.steampowered.com/app/886820/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "ネルケと伝説の錬金術士たち"
+   }
+  ]
+ },
+ "g009": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://store.steampowered.com/app/2286780/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "Aeruta アルタ"
+   },
+   {
+    "type": "platform",
+    "label": "公式サイト（PS5・PS4・Switch）",
+    "url": "https://aeruta.startgravity.jp/",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "2026年12月10日発売予定。PS4版はダウンロードのみ"
+   }
+  ]
+ },
+ "g010": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "Nintendo Switch",
+    "url": "https://www.nintendo.com/jp/switch/ayfna/index.html",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   }
+  ]
+ },
+ "g011": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "Nintendo Switch 2",
+    "url": "https://www.nintendo.com/jp/games/switch2/aamqa/index.html",
+    "free": false,
+    "checkedAt": "2026-12-08",
+    "note": "2027年3月4日発売予定"
+   }
+  ]
+ },
+ "g012": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "Nintendo Switch 2",
+    "url": "https://www.nintendo.com/jp/games/switch2/aa9ja/index.html",
+    "free": false,
+    "checkedAt": "2026-12-08"
+   }
+  ]
+ },
+ "b212": {
+  "synopsis": {
+   "text": "『無限病院』の続篇。一夜にして数十歳も老いた楊偉は、巨大な病院船に閉じ込められていることに気づく。",
+   "source": {
+    "label": "早川書房",
+    "url": "https://www.hayakawa-online.co.jp/shop/g/g0000615002/"
+   }
+  },
+  "pages": {
+   "count": 472,
+   "edition": "早川書房 四六判",
+   "source": {
+    "label": "版元ドットコム",
+    "url": "https://www.hanmoto.com/bd/isbn/9784152105110"
+   }
+  }
+ },
+ "b211": {
+  "synopsis": {
+   "text": "出張先のC市でミネラルウォーターを飲んで倒れた楊偉は、巨大で得体の知れない迷宮のような病院に運び込まれる。《病院》三部作の開幕篇。",
+   "source": {
+    "label": "版元ドットコム",
+    "url": "https://www.hanmoto.com/bd/isbn/9784152103697"
+   }
+  },
+  "pages": {
+   "count": 432,
+   "edition": "早川書房 四六判",
+   "source": {
+    "label": "版元ドットコム",
+    "url": "https://www.hanmoto.com/bd/isbn/9784152103697"
+   }
+  }
+ }
+}

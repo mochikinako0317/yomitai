@@ -1,0 +1,61 @@
+export type Kind = 'book' | 'manga' | 'anime' | 'film' | 'drama' | 'game' | 'other';
+export type Status = 'unread' | 'reading' | 'done';
+export type Level = 1 | 2 | 3 | 4 | 5;
+
+export type Source = { label: string; url: string };
+
+export type AccessType =
+  | 'aozora'
+  | 'ndl_internet'
+  | 'ndl_individual'
+  | 'free_web'
+  | 'streaming'
+  | 'platform';
+
+export type Access = {
+  type: AccessType;
+  label: string;
+  title?: string;
+  url?: string;
+  free: boolean;
+  note?: string | null;
+  checkedAt?: string;
+};
+
+export type Item = {
+  id: string;
+  kind: Kind;
+  title: string;
+  creator: string;
+  genres: string[];
+  note?: string;
+  synopsis?: { text: string; source?: Source };
+  difficulty?: { level: Level; basis: string; source?: Source };
+  pages?: { count: number; edition?: string; source?: Source };
+  access: Access[];
+};
+
+/** Firestore / localStorage に保存する個人の記録。null は「未設定に戻す」。 */
+export type UserRecord = {
+  status?: Status;
+  rating?: Level | null;
+  review?: string | null;
+  memo?: string | null;
+  startedAt?: string | null;
+  finishedAt?: string | null;
+  overrides?: Partial<Pick<Item, 'title' | 'creator' | 'kind' | 'genres' | 'note' | 'pages'>> | null;
+  custom?: Item | null;
+  deleted?: boolean;
+  updatedAt?: number;
+};
+
+/** 画面で使う、作品情報と個人の記録を合わせたもの。 */
+export type Entry = Item & {
+  status: Status;
+  rating?: Level;
+  review?: string;
+  memo?: string;
+  startedAt?: string;
+  finishedAt?: string;
+  isCustom: boolean;
+};

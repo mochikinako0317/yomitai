@@ -1,0 +1,454 @@
+{
+ "b020": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "人間失格",
+    "url": "https://www.aozora.gr.jp/cards/000035/card301.html",
+    "orthography": "新字新仮名",
+    "author": "太宰治",
+    "translators": [],
+    "note": null
+   }
+  ]
+ },
+ "b021": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "斜陽",
+    "url": "https://www.aozora.gr.jp/cards/000035/card1565.html",
+    "orthography": "新字新仮名",
+    "author": "太宰治",
+    "translators": [],
+    "note": null
+   }
+  ]
+ },
+ "b022": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "蜜柑",
+    "url": "https://www.aozora.gr.jp/cards/000879/card43017.html",
+    "orthography": "新字新仮名",
+    "author": "芥川竜之介",
+    "translators": [],
+    "note": null
+   }
+  ]
+ },
+ "b023": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "河童",
+    "url": "https://www.aozora.gr.jp/cards/000879/card69.html",
+    "orthography": "新字新仮名",
+    "author": "芥川竜之介",
+    "translators": [],
+    "note": null
+   }
+  ]
+ },
+ "b024": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "檸檬",
+    "url": "https://www.aozora.gr.jp/cards/000074/card424.html",
+    "orthography": "新字新仮名",
+    "author": "梶井基次郎",
+    "translators": [],
+    "note": null
+   }
+  ]
+ },
+ "b025": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "細雪 01 上巻",
+    "url": "https://www.aozora.gr.jp/cards/001383/card56698.html",
+    "orthography": "新字新仮名",
+    "author": "谷崎潤一郎",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "細雪 02 中巻",
+    "url": "https://www.aozora.gr.jp/cards/001383/card57416.html",
+    "orthography": "新字新仮名",
+    "author": "谷崎潤一郎",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "細雪 03 下巻",
+    "url": "https://www.aozora.gr.jp/cards/001383/card57394.html",
+    "orthography": "新字新仮名",
+    "author": "谷崎潤一郎",
+    "translators": [],
+    "note": null
+   }
+  ]
+ },
+ "b026": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "破戒",
+    "url": "https://www.aozora.gr.jp/cards/000158/card1502.html",
+    "orthography": "新字旧仮名",
+    "author": "島崎藤村",
+    "translators": [],
+    "note": null
+   }
+  ]
+ },
+ "b032": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "遠野物語",
+    "url": "https://www.aozora.gr.jp/cards/001566/card52504.html",
+    "orthography": "新字新仮名",
+    "author": "柳田国男",
+    "translators": [],
+    "note": null
+   }
+  ]
+ },
+ "b033": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "阿Ｑ正伝",
+    "url": "https://www.aozora.gr.jp/cards/001124/card42934.html",
+    "orthography": "新字新仮名",
+    "author": "魯迅",
+    "translators": [
+     "井上紅梅"
+    ],
+    "note": null
+   }
+  ]
+ },
+ "b034": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "三国志 01 序",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52409.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 02 桃園の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52410.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 03 群星の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52411.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 04 草莽の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52412.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 05 臣道の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52413.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 06 孔明の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52414.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 07 赤壁の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52415.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 08 望蜀の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52416.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 09 図南の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52417.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 10 出師の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52418.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 11 五丈原の巻",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52419.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   },
+   {
+    "title": "三国志 12 篇外余録",
+    "url": "https://www.aozora.gr.jp/cards/001562/card52420.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": null
+   }
+  ]
+ },
+ "b035": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "新・水滸伝",
+    "url": "https://www.aozora.gr.jp/cards/001562/card56146.html",
+    "orthography": "新字新仮名",
+    "author": "吉川英治",
+    "translators": [],
+    "note": "吉川英治による翻案（未完）"
+   }
+  ]
+ },
+ "b038": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "罪と罰",
+    "url": "https://www.aozora.gr.jp/cards/000363/card56656.html",
+    "orthography": "新字新仮名",
+    "author": "ドストエフスキーフィヨードル・ミハイロヴィチ",
+    "translators": [
+     "米川正夫"
+    ],
+    "note": null
+   }
+  ]
+ },
+ "b045": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "城",
+    "url": "https://www.aozora.gr.jp/cards/001235/card49862.html",
+    "orthography": "新字新仮名",
+    "author": "カフカフランツ",
+    "translators": [
+     "原田義人"
+    ],
+    "note": null
+   }
+  ]
+ },
+ "b046": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "変身",
+    "url": "https://www.aozora.gr.jp/cards/001235/card49866.html",
+    "orthography": "新字新仮名",
+    "author": "カフカフランツ",
+    "translators": [
+     "原田義人"
+    ],
+    "note": null
+   }
+  ]
+ },
+ "b063": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "レ・ミゼラブル 03 序",
+    "url": "https://www.aozora.gr.jp/cards/001094/card42606.html",
+    "orthography": "新字新仮名",
+    "author": "ユゴーヴィクトル",
+    "translators": [
+     "豊島与志雄"
+    ],
+    "note": null
+   },
+   {
+    "title": "レ・ミゼラブル 04 第一部　ファンテーヌ",
+    "url": "https://www.aozora.gr.jp/cards/001094/card42600.html",
+    "orthography": "新字新仮名",
+    "author": "ユゴーヴィクトル",
+    "translators": [
+     "豊島与志雄"
+    ],
+    "note": null
+   },
+   {
+    "title": "レ・ミゼラブル 05 第二部　コゼット",
+    "url": "https://www.aozora.gr.jp/cards/001094/card42601.html",
+    "orthography": "新字新仮名",
+    "author": "ユゴーヴィクトル",
+    "translators": [
+     "豊島与志雄"
+    ],
+    "note": null
+   },
+   {
+    "title": "レ・ミゼラブル 06 第三部　マリユス",
+    "url": "https://www.aozora.gr.jp/cards/001094/card42602.html",
+    "orthography": "新字新仮名",
+    "author": "ユゴーヴィクトル",
+    "translators": [
+     "豊島与志雄"
+    ],
+    "note": null
+   },
+   {
+    "title": "レ・ミゼラブル 07 第四部　叙情詩と叙事詩　プリューメ街の恋歌とサン・ドゥニ街の戦歌",
+    "url": "https://www.aozora.gr.jp/cards/001094/card42603.html",
+    "orthography": "新字新仮名",
+    "author": "ユゴーヴィクトル",
+    "translators": [
+     "豊島与志雄"
+    ],
+    "note": null
+   },
+   {
+    "title": "レ・ミゼラブル 08 第五部　ジャン・ヴァルジャン",
+    "url": "https://www.aozora.gr.jp/cards/001094/card42604.html",
+    "orthography": "新字新仮名",
+    "author": "ユゴーヴィクトル",
+    "translators": [
+     "豊島与志雄"
+    ],
+    "note": null
+   }
+  ]
+ },
+ "b093": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "神曲 01 地獄",
+    "url": "https://www.aozora.gr.jp/cards/000961/card4618.html",
+    "orthography": "旧字旧仮名",
+    "author": "ダンテアリギエリ",
+    "translators": [
+     "山川丙三郎"
+    ],
+    "note": null
+   },
+   {
+    "title": "神曲 02 浄火",
+    "url": "https://www.aozora.gr.jp/cards/000961/card42184.html",
+    "orthography": "旧字旧仮名",
+    "author": "ダンテアリギエリ",
+    "translators": [
+     "山川丙三郎"
+    ],
+    "note": null
+   },
+   {
+    "title": "神曲 03 天堂",
+    "url": "https://www.aozora.gr.jp/cards/000961/card4820.html",
+    "orthography": "旧字旧仮名",
+    "author": "ダンテアリギエリ",
+    "translators": [
+     "山川丙三郎"
+    ],
+    "note": null
+   }
+  ]
+ },
+ "b105": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "モルグ街の殺人事件",
+    "url": "https://www.aozora.gr.jp/cards/000094/card605.html",
+    "orthography": "新字新仮名",
+    "author": "ポーエドガー・アラン",
+    "translators": [
+     "佐々木直次郎"
+    ],
+    "note": null
+   }
+  ]
+ },
+ "b113": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "省察 神の存在、及び人間の霊魂と肉体との区別を論証する、第一哲学についての",
+    "url": "https://www.aozora.gr.jp/cards/001029/card43291.html",
+    "orthography": "新字新仮名",
+    "author": "デカルトルネ",
+    "translators": [
+     "三木清"
+    ],
+    "note": null
+   }
+  ]
+ },
+ "b119": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "人間本性論（人性論） 実験的研究方法を精神上の主題に導入する一つの企て",
+    "url": "https://www.aozora.gr.jp/cards/002033/card59405.html",
+    "orthography": "新字新仮名",
+    "author": "ヒュームデイヴィッド",
+    "translators": [
+     "井上基志"
+    ],
+    "note": null
+   }
+  ]
+ },
+ "b188": {
+  "checkedAt": "2026-12-08",
+  "works": [
+   {
+    "title": "現代訳論語",
+    "url": "https://www.aozora.gr.jp/cards/001097/card43785.html",
+    "orthography": "新字新仮名",
+    "author": "下村湖人",
+    "translators": [],
+    "note": "下村湖人による現代語訳"
+   }
+  ]
+ }
+}

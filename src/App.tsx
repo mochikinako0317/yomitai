@@ -1,0 +1,122 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { FilterBar } from './components/FilterBar';
+import { ItemDetail } from './components/ItemDetail';
+import { ItemForm } from './components/ItemForm';
+import { ItemList } from './components/ItemList';
+import { mergeEntries } from './lib/entries';
+import { applyFilters, filtersToParams, genresOf, paramsToFilters, type Filters } from './lib/filter';
+import { useHashParams } from './lib/useHashParams';
+import { createStore, type Records, type Store, type User } from './store';
+import type { Item, UserRecord } from './types';
+
+export function App() {
+  const [catalog, setCatalog] = useState<Item[] | null>(null);
+  const [loadError, setLoadError] = useState(false);
+  const [store, setStore] = useState<Store | null>(null);
+  const [user, setUser] = useState<User | null | undefined>(undefined);
+  const [records, setRecords] = useState<Records>({});
+  const [params, setParams] = useHashParams();
+
+  useEffect(() => {
+    fetch(`${import.meta.env.BASE_URL}catalog.json`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then(setCatalog)
+      .catch(() => setLoadError(true));
+    createStore().then(setStore);
+  }, []);
+
+  useEffect(() => {
+    if (!store) return;
+    const a = store.onUser(setUser);
+    const b = store.onRecords(setRecords);
+    return () => {
+      a();
+      b();
+    };
+  }, [store]);
+
+  const entries = useMemo(() => (catalog ? mergeEntries(catalog, records) : []), [catalog, records]);
+  const filters = paramsToFilters(params);
+  const shown = useMemo(() => applyFilters(entries, filters), [entries, params]); // eslint-disable-line react-hooks/exhaustive-deps
+  const genres = useMemo(() => genresOf(entries), [entries]);
+
+  const openId = params.get('id');
+  const mode = params.get('edit'); // 'new' | 'item'
+  const selected = openId ? entries.find((e) => e.id === openId) : undefined;
+
+  const setFilters = (f: Filters) => {
+    const p = filtersToParams(f, new URLSearchParams(params));
+    setParams(p);
+  };
+  const open = (id: string | null, edit?: 'new' | 'item', push = true) => {
+    const p = new URLSearchParams(params);
+    if (id) p.set('id', id);
+    else p.delete('id');
+    if (edit) p.set('edit', edit);
+    else p.delete('edit');
+    setParams(p, push);
+  };
+  // アプリ内で開いた画面なら「戻る」と同じ動き、URL 直開きなら一覧に置き換える。
+  const close = () => (history.state?.yomitai ? history.back() : open(null, undefined, false));
+
+  const canEdit = !!user;
+  const save = useCallback(
+    (id: string, patch: Partial<UserRecord>) => {
+      if (!store || !user) return;
+      store.save(id, patch).catch(() => alert('保存できませんでした。通信状態を確認して、もう一度お試しください。'));
+    },
+    [store, user],
+  );
+
+  const pane = mode ? (
+    <ItemForm
+      entry={mode === 'item' ? selected : undefined}
+      genres={genres}
+      onCancel={close}
+      onSave={(id, patch) => {
+        save(id, patch);
+        open(id, undefined, false);
+      }}
+    />
+  ) : selected ? (
+    <ItemDetail entry={selected} canEdit={canEdit} onSave={save} onEdit={() => open(selected.id, 'item')} onClose={close} />
+  ) : null;
+
+  return (
+    <div className={`app ${pane ? 'has-pane' : ''}`}>
+      <header className="topbar">
+        <h1>よみたい</h1>
+        {store?.mode === 'local' && <span className="badge">この端末に保存</span>}
+        <div className="spacer" />
+        {store?.mode === 'cloud' && user === null && (
+          <button className="primary" onClick={() => store.signIn()}>
+            Googleでログイン
+          </button>
+        )}
+        {store?.mode === 'cloud' && user && (
+          <button className="link" onClick={() => store.signOut()} title={user.email}>
+            ログアウト
+          </button>
+        )}
+      </header>
+      <main className="layout">
+        <section className="list-pane">
+          <FilterBar filters={filters} genres={genres} count={shown.length} onChange={setFilters} />
+          {loadError ? (
+            <p className="empty">一覧を読み込めませんでした。ページを再読み込みしてください。</p>
+          ) : !catalog ? (
+            <p className="empty">読み込み中…</p>
+          ) : (
+            <ItemList entries={shown} selectedId={openId} onOpen={(id) => open(id)} />
+          )}
+          {canEdit && (
+            <button className="fab" onClick={() => open(null, 'new')} aria-label="作品を追加">
+              ＋
+            </button>
+          )}
+        </section>
+        {pane && <section className="detail-pane">{pane}</section>}
+      </main>
+    </div>
+  );
+}

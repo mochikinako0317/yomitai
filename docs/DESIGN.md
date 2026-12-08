@@ -1,0 +1,114 @@
+# よみたい — 設計
+
+読みたい本・観たい作品を、スマホとPCの両方から同じデータで管理する個人用アプリ。
+
+## 方針
+
+- 対象：本・漫画・アニメ・映画・ドラマ・ゲーム（`kind`）。
+- 1作品に複数ジャンル。分類は `data/items.json` で整理する。
+- 状態は「未読／読書中／読了」の3段階。映像・ゲームも同じ3段階を使い、画面の文言だけ「未視聴／視聴中／視聴済」「未プレイ／プレイ中／クリア」に変える。
+- 無料で読める場所は日本語で読めるものだけ載せる（英語原文のみの公開は載せない）。
+- 図書館での貸出は対象外。NDL個人送信は「要登録」と明示したうえで無料に含める。
+
+## 構成
+
+| 層 | 採用 | 理由 |
+|---|---|---|
+| 画面 | Vite + React + TypeScript、PWA | スマホ・PCとも同じURL。ホーム画面に追加できる |
+| 公開 | GitHub Pages（GitHub Actions でビルド） | 無料、サーバー管理なし |
+| 認証 | Firebase Authentication（Google） | 端末をまたいで同じ人だと分かれば十分 |
+| 個人データ | Cloud Firestore（オフラインキャッシュ有効） | 端末間の同期を自動で行う。無料枠で足りる |
+| 作品の基本情報 | `public/catalog.json`（リポジトリで管理） | 調査結果の更新をデプロイで配れる |
+
+Firebase の設定が無いときは、ブラウザの localStorage に保存するローカルモードで動く（開発・お試し用）。
+
+### データを2つに分ける理由
+
+- **作品情報（catalog）**：題名・作者・ジャンル・あらすじ・難易度・ページ数・無料で読める場所。調査スクリプトで更新し、`public/catalog.json` としてアプリに同梱する。
+- **個人の記録（record）**：状態・評価・感想・メモ・自分で直した項目。Firestore の `users/{uid}/records/{itemId}` に保存する。
+
+こうしておくと、あらすじや無料公開の情報を後から更新しても、個人の記録は上書きされない。自分で追加した作品は record の `custom` に作品情報ごと保存する。作品情報を自分で直した場合は record の `overrides` に入り、catalog より優先される。
+
+## データ
+
+### 作品（catalog の1件）
+
+```ts
+type Item = {
+  id: string;            // b001, m001, a001 …（kind の頭文字＋連番）
+  kind: 'book' | 'manga' | 'anime' | 'film' | 'drama' | 'game' | 'other';
+  title: string;
+  creator: string;       // 作者・監督・原作など
+  genres: string[];
+  note?: string;
+  synopsis?: { text: string; source?: Source };
+  difficulty?: { level: 1|2|3|4|5; basis: string; source?: Source };
+  pages?: { count: number; edition: string; source?: Source };
+  access: Access[];      // 読める・観られる・遊べる場所
+};
+type Access = {
+  type: 'aozora' | 'ndl_internet' | 'ndl_individual' | 'free_web'
+      | 'streaming' | 'platform';
+  label: string;          // 「青空文庫」「Netflix」「Steam」など
+  url?: string;
+  free: boolean;          // 追加料金なしで読める・観られるか（サブスク見放題は false）
+  note?: string;          // 訳者、要登録、見放題/レンタルなど
+  checkedAt: string;      // 確認日（YYYY-MM-DD）
+};
+type Source = { label: string; url: string };
+```
+
+### 個人の記録
+
+```ts
+type Record = {
+  status: 'unread' | 'reading' | 'done';
+  rating?: 1|2|3|4|5;
+  review?: string;
+  memo?: string;
+  startedAt?: string; finishedAt?: string;
+  overrides?: Partial<Item>;
+  custom?: Item;          // 自分で追加した作品
+  deleted?: boolean;      // catalog の作品を一覧から外す
+  updatedAt: number;
+};
+```
+
+### 難易度の目安
+
+| 段階 | 目安 |
+|---|---|
+| 1 | 短編・平易。数時間で読める |
+| 2 | 一般的な長さで読みやすい |
+| 3 | 長編、または背景知識があると楽しめる |
+| 4 | 大長編・難解な文体・専門的な議論 |
+| 5 | 哲学の原典など、解説書と併読したいもの |
+
+根拠（ページ数・巻数、ジャンル、レビューでの評判）と出典を `basis` / `source` に残す。
+
+## データの流れ
+
+```
+data/items.json ─┐
+data/research/aozora.json ─┤  scripts/build_catalog.py
+data/research/ndl.json ─┼──────────────▶ public/catalog.json
+data/enrich.json ─┘   （あらすじ・難易度・ページ数・配信先など手で調べた情報）
+```
+
+- `scripts/check_aozora.py`：青空文庫の公開作品リストと照合する。
+- `scripts/check_ndl.py`：NDLデジタルコレクションの公開範囲を調べる。8秒間隔、429のときは5分以上待つ。途中から再開できる。
+- NDL の公開範囲（`permission.rule`）：`internet`＝インターネット公開（無料）、`ndl_only`＝館内限定（載せない）、`handicapped`＝視覚障害者等用（載せない）。個人送信の値は調査結果で確認して対応する。
+
+## 画面
+
+- **一覧**：検索欄（題名・作者）、絞り込みボタン（種類・状態・無料・ジャンル・難易度）、並び替え。1行に題名・作者・状態・★・難易度・「無料」印。
+- **詳細**：作品情報、読める場所ボタン、状態切り替え、★評価、感想、メモ。その場で保存。
+- **追加・編集**：題名・作者・種類・ジャンル・ページ数など。
+- PC（幅900px以上）は一覧と詳細を左右に並べる。スマホは一覧→詳細を切り替える。
+- 絞り込み条件はURLに残し、戻ったときに同じ一覧が出るようにする。
+
+## 拡張の余地
+
+- JSON の書き出し・読み込み（バックアップ）
+- ISBN からの自動入力（NDLサーチ API）
+- 無料公開・配信先の定期的な再確認

@@ -1,0 +1,171 @@
+{
+ "b001": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "コンタクト",
+   "cnt": "500",
+   "creator": "セーガン"
+  },
+  "digitalCount": 6,
+  "editions": [
+   {
+    "pid": "13396680",
+    "title": "コンタクト",
+    "volume": "下",
+    "issued": "1989.7.",
+    "publisher": "新潮社",
+    "creators": [
+     "Sagan, Carl, 1934-1996",
+     "池, 央耿, 1940-2023",
+     "高見, 浩, 1941-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/13396680"
+   },
+   {
+    "pid": "14090371",
+    "title": "コンタクト [画像PDF未校正テキスト付]",
+    "volume": "上",
+    "issued": "1989.7",
+    "publisher": "新潮社",
+    "creators": [
+     "Sagan, Carl, 1934-1996",
+     "池, 央耿, 1940-",
+     "高見, 浩, 1941-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14090371"
+   },
+   {
+    "pid": "14090372",
+    "title": "コンタクト [画像PDF未校正テキスト付]",
+    "volume": "下",
+    "issued": "1989.7",
+    "publisher": "新潮社",
+    "creators": [
+     "Sagan, Carl, 1934-1996",
+     "池, 央耿, 1940-",
+     "高見, 浩, 1941-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14090372"
+   },
+   {
+    "pid": "12707969",
+    "title": "コンタクト",
+    "volume": "下巻",
+    "issued": "1986.6.",
+    "publisher": "新潮社",
+    "creators": [
+     "Sagan, Carl, 1934-1996",
+     "高見, 浩, 1941-",
+     "池, 央耿, 1940-2023"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12707969"
+   },
+   {
+    "pid": "12707970",
+    "title": "コンタクト",
+    "volume": "上巻",
+    "issued": "1986.6.",
+    "publisher": "新潮社",
+    "creators": [
+     "Sagan, Carl, 1934-1996",
+     "高見, 浩, 1941-",
+     "池, 央耿, 1940-2023"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12707970"
+   },
+   {
+    "pid": "13388247",
+    "title": "コンタクト",
+    "volume": "上",
+    "issued": "1989.7.",
+    "publisher": "新潮社",
+    "creators": [
+     "Sagan, Carl, 1934-1996",
+     "池, 央耿, 1940-2023",
+     "高見, 浩, 1941-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/13388247"
+   }
+  ]
+ },
+ "b003": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "星を継ぐもの",
+   "cnt": "500",
+   "creator": "ホーガン"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "14441675",
+    "title": "星を継ぐもの",
+    "volume": null,
+    "issued": "1980.5",
+    "publisher": "東京創元社",
+    "creators": [
+     "Hogan, James P., 1941-2010",
+     "池, 央耿, 1940-2023"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14441675"
+   }
+  ]
+ },
+ "b004": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "三体X",
+   "cnt": "500",
+   "creator": "宝樹"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b005": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "流浪地球",
+   "cnt": "500",
+   "creator": "劉慈欣"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b006": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "老神介護",
+   "cnt": "500",
+   "creator": "劉慈欣"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b007": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "超新星紀元",
+   "cnt": "500",
+   "creator": "劉慈欣"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b008": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "広い宇宙に地球人しか見当たらない50の理由",
+   "cnt": "500",
+   "creator": "ウェッブ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ }
+}

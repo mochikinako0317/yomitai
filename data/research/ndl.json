@@ -3209,5 +3209,2327 @@
   },
   "digitalCount": 0,
   "editions": []
+ },
+ "b098": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ドン・キホーテ",
+   "cnt": "500",
+   "creator": "セルバンテス"
+  },
+  "digitalCount": 8,
+  "editions": [
+   {
+    "pid": "11362846",
+    "title": "ドン・キホーテ",
+    "volume": "第2巻",
+    "issued": "1985.4",
+    "publisher": "晶文社",
+    "creators": [
+     "Cervantes Saavedra, Miguel de, 1547-1616  会田, 由, 1903-1971"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11362846"
+   },
+   {
+    "pid": "871599",
+    "title": "鈍機翁冒険譚",
+    "volume": "上",
+    "issued": "明26.11",
+    "publisher": "博文館",
+    "creators": [
+     "Cervantes Saavedra, Miguel de, 1547-1616",
+     "松居, 松葉, 1870-1933"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/871599"
+   },
+   {
+    "pid": "871600",
+    "title": "鈍機翁冒険譚",
+    "volume": "下",
+    "issued": "明26.11",
+    "publisher": "博文館",
+    "creators": [
+     "Cervantes Saavedra, Miguel de, 1547-1616",
+     "松居, 松葉, 1870-1933"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/871600"
+   },
+   {
+    "pid": "1226191",
+    "title": "ドン・キホーテ",
+    "volume": "上",
+    "issued": "昭和2",
+    "publisher": "国民文庫刊行会",
+    "creators": [
+     "Cervantes Saavedra, Miguel de, 1547-1616",
+     "森田, 草平, 1881-1949"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1226191"
+   },
+   {
+    "pid": "1226207",
+    "title": "ドン・キホーテ",
+    "volume": "下",
+    "issued": "昭和3",
+    "publisher": "国民文庫刊行会",
+    "creators": [
+     "Cervantes Saavedra, Miguel de, 1547-1616",
+     "森田, 草平, 1881-1949"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1226207"
+   },
+   {
+    "pid": "11362845",
+    "title": "ドン・キホーテ",
+    "volume": "第1巻",
+    "issued": "1985.2",
+    "publisher": "晶文社",
+    "creators": [
+     "Cervantes Saavedra, Miguel de, 1547-1616",
+     "会田, 由, 1903-1971"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11362845"
+   },
+   {
+    "pid": "11362847",
+    "title": "ドン・キホーテ",
+    "volume": "第3巻",
+    "issued": "1985.5",
+    "publisher": "晶文社",
+    "creators": [
+     "Cervantes Saavedra, Miguel de, 1547-1616",
+     "会田, 由, 1903-1971"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11362847"
+   },
+   {
+    "pid": "11362848",
+    "title": "ドン・キホーテ",
+    "volume": "第4巻",
+    "issued": "1985.6",
+    "publisher": "晶文社",
+    "creators": [
+     "Cervantes Saavedra, Miguel de, 1547-1616",
+     "会田, 由, 1903-1971"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11362848"
+   }
+  ]
+ },
+ "b099": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "夜のみだらな鳥",
+   "cnt": "500",
+   "creator": "ドノソ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b100": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "百年の孤独",
+   "cnt": "500",
+   "creator": "マルケス"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b101": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "イリアス",
+   "cnt": "500",
+   "creator": "ホメロス"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b102": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "オデュッセイア",
+   "cnt": "500",
+   "creator": "ホメロス"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b103": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "人狼城の恐怖",
+   "cnt": "500",
+   "creator": "二階堂黎人"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b104": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ユダの窓",
+   "cnt": "500",
+   "creator": "ディクスン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b105": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "モルグ街の殺人",
+   "cnt": "500",
+   "creator": "ポー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b106": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "黄色い部屋の謎",
+   "cnt": "500",
+   "creator": "ルルー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b107": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ズームドルフ事件",
+   "cnt": "500",
+   "creator": "ポースト"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b108": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "51番目の密室",
+   "cnt": "500",
+   "creator": "アーサー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b109": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "国家",
+   "cnt": "500",
+   "creator": "プラトン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b110": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ニコマコス倫理学",
+   "cnt": "500",
+   "creator": "アリストテレス"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b111": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "神学大全",
+   "cnt": "500",
+   "creator": "アクィナス"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "12890001",
+    "title": "神学大全",
+    "volume": "第1冊 (第1問題-第13問題)",
+    "issued": "1995-12-20",
+    "publisher": "株式会社創文社",
+    "creators": [],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/12890001"
+   },
+   {
+    "pid": "12975705",
+    "title": "神学大全",
+    "volume": "第2冊 (第14-26問題)",
+    "issued": "1993-09-20",
+    "publisher": "創文社",
+    "creators": [
+     "Thomas Aquinas, Saint, 1225?-1274",
+     "高田, 三郎, 1902-1994"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/12975705"
+   }
+  ]
+ },
+ "b112": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "ノヴム・オルガヌム",
+   "cnt": "500",
+   "creator": "ベーコン"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "9396349",
+    "title": "ノヴム・オルガヌム(新機関)",
+    "volume": null,
+    "issued": "1978.6",
+    "publisher": "岩波書店",
+    "creators": [
+     "Bacon, Francis, 1561-1626",
+     "桂, 寿一, 1902-1985"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/9396349"
+   }
+  ]
+ },
+ "b113": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "省察",
+   "cnt": "500",
+   "creator": "デカルト"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b114": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "パンセ",
+   "cnt": "500",
+   "creator": "パスカル"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "14915420",
+    "title": "パンセ : 定本",
+    "volume": "下巻",
+    "issued": "1971.",
+    "publisher": "講談社",
+    "creators": [
+     "Pascal, Blaise, 1623-1662"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14915420"
+   },
+   {
+    "pid": "14915419",
+    "title": "パンセ : 定本",
+    "volume": "上巻",
+    "issued": "1971.",
+    "publisher": "講談社",
+    "creators": [
+     "Pascal, Blaise, 1623-1662"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/14915419"
+   }
+  ]
+ },
+ "b115": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "エチカ",
+   "cnt": "500",
+   "creator": "スピノザ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b116": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "単子論",
+   "cnt": "500",
+   "creator": "ライプニッツ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b117": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "人間悟性論",
+   "cnt": "500",
+   "creator": "ロック"
+  },
+  "digitalCount": 4,
+  "editions": [
+   {
+    "pid": "1038920",
+    "title": "人間悟性論",
+    "volume": "上巻 岩波文庫2191-2193",
+    "issued": "昭和22",
+    "publisher": "岩波書店",
+    "creators": [
+     "Locke, John, 1632-1704",
+     "加藤, 卯一郎"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1038920"
+   },
+   {
+    "pid": "1038922",
+    "title": "人間悟性論",
+    "volume": "下巻 岩波文庫2194-2195",
+    "issued": "昭和22",
+    "publisher": "岩波書店",
+    "creators": [
+     "Locke, John, 1632-1704",
+     "加藤, 卯一郎"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1038922"
+   },
+   {
+    "pid": "8797749",
+    "title": "人間悟性論",
+    "volume": "上巻",
+    "issued": "昭和25年",
+    "publisher": "岩波書店",
+    "creators": [
+     "Locke, John, 1632-1704",
+     "加藤, 卯一郎"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/8797749"
+   },
+   {
+    "pid": "8797750",
+    "title": "人間悟性論",
+    "volume": "下巻",
+    "issued": "昭和25年",
+    "publisher": "岩波書店",
+    "creators": [
+     "Locke, John, 1632-1704",
+     "加藤, 卯一郎"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/8797750"
+   }
+  ]
+ },
+ "b118": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "人知原理論",
+   "cnt": "500",
+   "creator": "バークリー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b119": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "人間本性論",
+   "cnt": "500",
+   "creator": "ヒューム"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b120": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "純粋理性批判",
+   "cnt": "500",
+   "creator": "カント"
+  },
+  "digitalCount": 6,
+  "editions": [
+   {
+    "pid": "1195448",
+    "title": "純粋理性批判",
+    "volume": "上巻",
+    "issued": "昭和4",
+    "publisher": "岩波書店",
+    "creators": [
+     "Kant, Immanuel, 1724-1804",
+     "天野, 貞祐, 1884-1980"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1195448"
+   },
+   {
+    "pid": "1038972",
+    "title": "純粋理性批判",
+    "volume": "上巻 岩波文庫418-421 改訂版",
+    "issued": "昭和22",
+    "publisher": "岩波書店",
+    "creators": [
+     "Kant, Immanuel, 1724-1804",
+     "天野, 貞祐, 1884-1980"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1038972"
+   },
+   {
+    "pid": "1195461",
+    "title": "純粋理性批判",
+    "volume": "下巻1",
+    "issued": "昭和12",
+    "publisher": "岩波書店",
+    "creators": [
+     "Kant, Immanuel, 1724-1804",
+     "天野, 貞祐, 1884-1980"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1195461"
+   },
+   {
+    "pid": "1038979",
+    "title": "純粋理性批判",
+    "volume": "下巻1 岩波文庫422-424",
+    "issued": "昭和22",
+    "publisher": "岩波書店",
+    "creators": [
+     "Kant, Immanuel, 1724-1804",
+     "天野, 貞祐, 1884-1980"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1038979"
+   },
+   {
+    "pid": "1195470",
+    "title": "純粋理性批判",
+    "volume": "下巻2",
+    "issued": "昭和12",
+    "publisher": "岩波書店",
+    "creators": [
+     "Kant, Immanuel, 1724-1804",
+     "天野, 貞祐, 1884-1980"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1195470"
+   },
+   {
+    "pid": "1038984",
+    "title": "純粋理性批判",
+    "volume": "下巻2 岩波文庫425-426",
+    "issued": "昭和22",
+    "publisher": "岩波書店",
+    "creators": [
+     "Kant, Immanuel, 1724-1804",
+     "天野, 貞祐, 1884-1980"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1038984"
+   }
+  ]
+ },
+ "b121": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "精神現象学",
+   "cnt": "500",
+   "creator": "ヘーゲル"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "12292287",
+    "title": "精神現象学",
+    "volume": "〔本編〕",
+    "issued": "1987.5",
+    "publisher": "鶏鳴出版",
+    "creators": [
+     "Hegel, Georg Wilhelm Friedrich, 1770-1831",
+     "牧野, 紀之, 1939-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12292287"
+   },
+   {
+    "pid": "12217004",
+    "title": "精神現象学",
+    "volume": "別冊",
+    "issued": "1987.5",
+    "publisher": "鶏鳴出版",
+    "creators": [
+     "Hegel, Georg Wilhelm Friedrich, 1770-1831",
+     "牧野, 紀之, 1939-"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/12217004"
+   }
+  ]
+ },
+ "b122": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "意志と表象としての世界",
+   "cnt": "500",
+   "creator": "ショーペンハウアー"
+  },
+  "digitalCount": 3,
+  "editions": [
+   {
+    "pid": "11050043",
+    "title": "意志と表象としての世界",
+    "volume": "正編 1",
+    "issued": "1975",
+    "publisher": "白水社",
+    "creators": [
+     "Schopenhauer, Arthur, 1788-1860",
+     "斎藤, 忍随, 1917-1986"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11050043"
+   },
+   {
+    "pid": "11050044",
+    "title": "意志と表象としての世界",
+    "volume": "正編 2",
+    "issued": "1975",
+    "publisher": "白水社",
+    "creators": [
+     "Schopenhauer, Arthur, 1788-1860",
+     "斎藤, 忍随, 1917-1986"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11050044"
+   },
+   {
+    "pid": "11050045",
+    "title": "意志と表象としての世界",
+    "volume": "正編 3",
+    "issued": "1975",
+    "publisher": "白水社",
+    "creators": [
+     "Schopenhauer, Arthur, 1788-1860",
+     "茅野, 良男, 1925-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11050045"
+   }
+  ]
+ },
+ "b123": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "死に至る病",
+   "cnt": "500",
+   "creator": "キェルケゴール"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b124": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "道徳の系譜",
+   "cnt": "500",
+   "creator": "ニーチェ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b125": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "精神科学序説",
+   "cnt": "500",
+   "creator": "ディルタイ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b126": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "時間と自由",
+   "cnt": "500",
+   "creator": "ベルクソン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b127": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "宗教的経験の諸相",
+   "cnt": "500",
+   "creator": "ジェイムズ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b128": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "論理哲学論考",
+   "cnt": "500",
+   "creator": "ウィトゲンシュタイン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b129": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "存在と時間",
+   "cnt": "500",
+   "creator": "ハイデガー"
+  },
+  "digitalCount": 3,
+  "editions": [
+   {
+    "pid": "11480199",
+    "title": "存在と時間",
+    "volume": "上",
+    "issued": "1987.4",
+    "publisher": "岩波書店",
+    "creators": [
+     "Heidegger, Martin, 1889-1976",
+     "桑木, 務, 1913-2000"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11480199"
+   },
+   {
+    "pid": "11480205",
+    "title": "存在と時間",
+    "volume": "中",
+    "issued": "1987.7",
+    "publisher": "岩波書店",
+    "creators": [
+     "Heidegger, Martin, 1889-1976",
+     "桑木, 務, 1913-2000"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11480205"
+   },
+   {
+    "pid": "11480206",
+    "title": "存在と時間",
+    "volume": "下",
+    "issued": "1986.12",
+    "publisher": "岩波書店",
+    "creators": [
+     "Heidegger, Martin, 1889-1976",
+     "桑木, 務, 1913-2000"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11480206"
+   }
+  ]
+ },
+ "b130": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "存在と無",
+   "cnt": "500",
+   "creator": "サルトル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b131": {
+  "checkedAt": "2026-12-08",
+  "query": {
+   "title": "知覚の現象学",
+   "cnt": "500",
+   "creator": "ポンティ"
+  },
+  "digitalCount": 4,
+  "editions": [
+   {
+    "pid": "10212399",
+    "title": "知覚の現象学",
+    "volume": "第1",
+    "issued": "1967",
+    "publisher": "みすず書房",
+    "creators": [
+     "Merleau-Ponty, Maurice, 1908-1961",
+     "竹内, 芳郎, 1924-2016",
+     "小木, 貞孝, 1929-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/10212399"
+   },
+   {
+    "pid": "9966858",
+    "title": "知覚の現象学",
+    "volume": "第1",
+    "issued": "1967",
+    "publisher": "みすず書房",
+    "creators": [
+     "Merleau-Ponty, Maurice, 1908-1961",
+     "竹内, 芳郎, 1924-2016",
+     "小木, 貞孝, 1929-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/9966858"
+   },
+   {
+    "pid": "10212400",
+    "title": "知覚の現象学",
+    "volume": "第2",
+    "issued": "1974",
+    "publisher": "みすず書房",
+    "creators": [
+     "Merleau-Ponty, Maurice, 1908-1961",
+     "竹内, 芳郎, 1924-2016",
+     "木田, 元, 1928-2014",
+     "宮本, 忠雄, 1930-1999"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/10212400"
+   },
+   {
+    "pid": "9966859",
+    "title": "知覚の現象学",
+    "volume": "第2",
+    "issued": "1974",
+    "publisher": "みすず書房",
+    "creators": [
+     "Merleau-Ponty, Maurice, 1908-1961",
+     "竹内, 芳郎, 1924-2016",
+     "木田, 元, 1928-2014",
+     "宮本, 忠雄, 1930-1999"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/9966859"
+   }
+  ]
+ },
+ "b132": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "全体性と無限",
+   "cnt": "500",
+   "creator": "レヴィナス"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "14797868",
+    "title": "全体性と無限 : 外部性についての試論",
+    "volume": null,
+    "issued": "1989.3",
+    "publisher": "国文社",
+    "creators": [
+     "Lévinas, Emmanuel, 1906-1995",
+     "合田, 正人, 1957-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14797868"
+   }
+  ]
+ },
+ "b133": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "エロティシズム",
+   "cnt": "500",
+   "creator": "バタイユ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b134": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "空間の詩学",
+   "cnt": "500",
+   "creator": "バシュラール"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b135": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "我と汝・対話",
+   "cnt": "500",
+   "creator": "ブーバー"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "9965725",
+    "title": "我と汝・対話",
+    "volume": null,
+    "issued": "1978.10",
+    "publisher": "みすず書房",
+    "creators": [
+     "Buber, Martin, 1878-1965",
+     "田口, 義弘, 1933-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/9965725"
+   }
+  ]
+ },
+ "b136": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "過程と実在",
+   "cnt": "500",
+   "creator": "ホワイトヘッド"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b137": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "生きられる時間",
+   "cnt": "500",
+   "creator": "ミンコフスキー"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "14631886",
+    "title": "生きられる時間 : 現象学的・精神病理学的研究 [画像PDF未校正テキスト付]",
+    "volume": "2",
+    "issued": "1973",
+    "publisher": "みすず書房",
+    "creators": [
+     "Minkowski, Eugène, 1885-1972",
+     "中江, 育生, 1933-",
+     "清水, 誠, 1933-2009",
+     "大橋, 博司, 1923-1986"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14631886"
+   }
+  ]
+ },
+ "b138": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "西洋哲学史",
+   "cnt": "500",
+   "creator": "ラッセル"
+  },
+  "digitalCount": 3,
+  "editions": [
+   {
+    "pid": "11050040",
+    "title": "西洋哲学史 : 古代より現代に至る政治的・社会的諸条件との関連における哲学史",
+    "volume": "第1",
+    "issued": "1970",
+    "publisher": "みすず書房",
+    "creators": [
+     "Russell, Bertrand, 1872-1970",
+     "市井, 三郎, 1922-1989"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11050040"
+   },
+   {
+    "pid": "11050041",
+    "title": "西洋哲学史 : 古代より現代に至る政治的・社会的諸条件との関連における哲学史",
+    "volume": "第2",
+    "issued": "1970",
+    "publisher": "みすず書房",
+    "creators": [
+     "Russell, Bertrand, 1872-1970",
+     "市井, 三郎, 1922-1989"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11050041"
+   },
+   {
+    "pid": "11050042",
+    "title": "西洋哲学史 : 古代より現代に至る政治的・社会的諸条件との関連における哲学史",
+    "volume": "第3",
+    "issued": "1970",
+    "publisher": "みすず書房",
+    "creators": [
+     "Russell, Bertrand, 1872-1970",
+     "市井, 三郎, 1922-1989"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11050042"
+   }
+  ]
+ },
+ "b139": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "正義論",
+   "cnt": "500",
+   "creator": "ロールズ"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "9966695",
+    "title": "正義論",
+    "volume": null,
+    "issued": "1979.8",
+    "publisher": "紀伊国屋書店",
+    "creators": [
+     "Rawls, John, 1921-2002",
+     "矢島, 鈞次, 1919-1994"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/9966695"
+   }
+  ]
+ },
+ "b140": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "重力と恩寵",
+   "cnt": "500",
+   "creator": "ヴェイユ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b141": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "生と覚醒のコメンタリー",
+   "cnt": "500",
+   "creator": "クリシュナムルティ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b142": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "思考と言語",
+   "cnt": "500",
+   "creator": "ヴィゴツキー"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "9966224",
+    "title": "思考と言語",
+    "volume": "上",
+    "issued": "1962",
+    "publisher": "明治図書出版",
+    "creators": [
+     "Vygotskiĭ, Lev Semenovich, 1896-1934",
+     "柴田, 義松, 1930-2018"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/9966224"
+   }
+  ]
+ },
+ "b143": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "言語と行為",
+   "cnt": "500",
+   "creator": "オースティン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b144": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ことばと対象",
+   "cnt": "500",
+   "creator": "クワイン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b145": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "言語行為",
+   "cnt": "500",
+   "creator": "サール"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b146": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "文法理論の諸相",
+   "cnt": "500",
+   "creator": "チョムスキー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b147": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "一般言語学講義",
+   "cnt": "500",
+   "creator": "ソシュール"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "11480223",
+    "title": "一般言語学講義",
+    "volume": "[1/2]",
+    "issued": "1972",
+    "publisher": "岩波書店",
+    "creators": [
+     "Saussure, Ferdinand de, 1857-1913",
+     "小林, 英夫, 1903-1978"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11480223"
+   },
+   {
+    "pid": "11480224",
+    "title": "一般言語学講義",
+    "volume": "[2/2]",
+    "issued": "1972",
+    "publisher": "岩波書店",
+    "creators": [
+     "Saussure, Ferdinand de, 1857-1913",
+     "小林, 英夫, 1903-1978"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/11480224"
+   }
+  ]
+ },
+ "b148": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "言葉と物",
+   "cnt": "500",
+   "creator": "フーコー"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "8977857",
+    "title": "言葉と物 : 人文科学の考古学",
+    "volume": null,
+    "issued": "1974",
+    "publisher": "新潮社",
+    "creators": [
+     "Foucault, Michel, 1926-1984",
+     "渡辺, 一民, 1932-2013",
+     "佐々木, 明, 1934-2010"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/8977857"
+   }
+  ]
+ },
+ "b149": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "真理と方法",
+   "cnt": "500",
+   "creator": "ガダマー"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "10266970",
+    "title": "真理と方法 : 哲学的解釈学の要綱",
+    "volume": "1",
+    "issued": "1986",
+    "publisher": "法政大学出版局",
+    "creators": [
+     "Gadamer, Hans-Georg, 1900-2002  轡田, 収, 1934-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/10266970"
+   },
+   {
+    "pid": "8702812",
+    "title": "哲学・芸術・言語 : 真理と方法のための小論集",
+    "volume": null,
+    "issued": "1977.12",
+    "publisher": "未来社",
+    "creators": [
+     "Gadamer, Hans-Georg, 1900-2002",
+     "斎藤, 博, 1931- 哲学"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/8702812"
+   }
+  ]
+ },
+ "b150": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "言語の本質",
+   "cnt": "500",
+   "creator": "秋田喜美"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b151": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "快感原則の彼岸",
+   "cnt": "500",
+   "creator": "フロイト"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b152": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "タイプ論",
+   "cnt": "500",
+   "creator": "ユング"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b153": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "精神分析の四基本概念",
+   "cnt": "500",
+   "creator": "ラカン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b154": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "無意識の発見",
+   "cnt": "500",
+   "creator": "エレンベルガー"
+  },
+  "digitalCount": 4,
+  "editions": [
+   {
+    "pid": "14180530",
+    "title": "無意識の発見 : 力動精神医学発達史[1/2]",
+    "volume": "上",
+    "issued": "1980.6",
+    "publisher": "弘文堂",
+    "creators": [
+     "Ellenberger, Henri Frédéric, 1905-1993",
+     "木村, 敏, 1931-2021",
+     "中井, 久夫, 1934-2022"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14180530"
+   },
+   {
+    "pid": "14180531",
+    "title": "無意識の発見 : 力動精神医学発達史[2/2]",
+    "volume": "上",
+    "issued": "1980.6",
+    "publisher": "弘文堂",
+    "creators": [
+     "Ellenberger, Henri Frédéric, 1905-1993",
+     "木村, 敏, 1931-2021",
+     "中井, 久夫, 1934-2022"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14180531"
+   },
+   {
+    "pid": "14622579",
+    "title": "無意識の発見 : 力動精神医学発達史[1/2]",
+    "volume": "下",
+    "issued": "1980.9",
+    "publisher": "弘文堂",
+    "creators": [
+     "Ellenberger, Henri Frédéric, 1905-1993",
+     "木村, 敏, 1931-2021",
+     "中井, 久夫, 1934-2022"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14622579"
+   },
+   {
+    "pid": "14622580",
+    "title": "無意識の発見 : 力動精神医学発達史[2/2]",
+    "volume": "下",
+    "issued": "1980.9",
+    "publisher": "弘文堂",
+    "creators": [
+     "Ellenberger, Henri Frédéric, 1905-1993",
+     "木村, 敏, 1931-2021",
+     "中井, 久夫, 1934-2022"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14622580"
+   }
+  ]
+ },
+ "b155": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "幼児期と社会",
+   "cnt": "500",
+   "creator": "エリクソン"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "10267109",
+    "title": "幼児期と社会",
+    "volume": "1",
+    "issued": "1977.5",
+    "publisher": "みすず書房",
+    "creators": [
+     "Erikson, Erik Homburger, 1902-1994",
+     "仁科, 弥生, 1930-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/10267109"
+   },
+   {
+    "pid": "10267110",
+    "title": "幼児期と社会",
+    "volume": "2",
+    "issued": "1980.3",
+    "publisher": "みすず書房",
+    "creators": [
+     "Erikson, Erik Homburger, 1902-1994",
+     "仁科, 弥生, 1930-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/10267110"
+   }
+  ]
+ },
+ "b156": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "心の概念",
+   "cnt": "500",
+   "creator": "ライル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b157": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "経験論と心の哲学",
+   "cnt": "500",
+   "creator": "セラーズ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b158": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "機械の中の幽霊",
+   "cnt": "500",
+   "creator": "ケストラー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b159": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "脳と心の正体",
+   "cnt": "500",
+   "creator": "ペンフィールド"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b160": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "人間行動の形成と自己制御",
+   "cnt": "500",
+   "creator": "バンデューラ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b161": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "精神の生態学",
+   "cnt": "500",
+   "creator": "ベイトソン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b162": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ゲシュタルトクライス",
+   "cnt": "500",
+   "creator": "ヴァイツゼッカー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b163": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "アンチ・オイディプス",
+   "cnt": "500",
+   "creator": "ガタリ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b164": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "行為と演技",
+   "cnt": "500",
+   "creator": "ゴッフマン"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "12301299",
+    "title": "行為と演技 : 日常生活における自己呈 [画像PDF未校正テキスト付]",
+    "volume": null,
+    "issued": "1974",
+    "publisher": "誠信書房",
+    "creators": [
+     "Goffman, Erving, 1922-1982",
+     "石黒, 毅, 1931-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/12301299"
+   }
+  ]
+ },
+ "b165": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "監獄の誕生",
+   "cnt": "500",
+   "creator": "フーコー"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "8977827",
+    "title": "監獄の誕生 : 監視と処罰",
+    "volume": null,
+    "issued": "1977.9",
+    "publisher": "新潮社",
+    "creators": [
+     "Foucault, Michel, 1926-1984",
+     "田村, 俶, 1931-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/8977827"
+   }
+  ]
+ },
+ "b166": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "性の歴史",
+   "cnt": "500",
+   "creator": "フーコー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b167": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "科学革命の構造",
+   "cnt": "500",
+   "creator": "クーン"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "8977821",
+    "title": "科学革命の構造",
+    "volume": null,
+    "issued": "1971",
+    "publisher": "みすず書房",
+    "creators": [
+     "Kuhn, Thomas S, 1922-1996",
+     "中山, 茂, 1928-2014"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/8977821"
+   }
+  ]
+ },
+ "b168": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "科学的発見の論理",
+   "cnt": "500",
+   "creator": "ポパー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b169": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "暗黙知の次元",
+   "cnt": "500",
+   "creator": "ポランニー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b170": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "システムの科学",
+   "cnt": "500",
+   "creator": "サイモン"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b171": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "人事評価の総合科学",
+   "cnt": "500",
+   "creator": "高橋潔"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b172": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "社会調査」のウソ",
+   "cnt": "500",
+   "creator": "谷岡一郎"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b173": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "自殺論",
+   "cnt": "500",
+   "creator": "デュルケーム"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b174": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "反穀物の人類史",
+   "cnt": "500",
+   "creator": "スコット"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b175": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "銃・病原菌・鉄",
+   "cnt": "500",
+   "creator": "ダイアモンド"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b176": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "地中海",
+   "cnt": "500",
+   "creator": "ブローデル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b177": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "統合失調症の一族",
+   "cnt": "500",
+   "creator": "コルカー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b178": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "資本論",
+   "cnt": "500",
+   "creator": "マルクス"
+  },
+  "digitalCount": 24,
+  "editions": [
+   {
+    "pid": "2386280",
+    "title": "資本論",
+    "volume": null,
+    "issued": "1931",
+    "publisher": "改造社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "河上, 肇, 1879-1946",
+     "宮川, 実, 1896-1985"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/2386280"
+   },
+   {
+    "pid": "2389616",
+    "title": "資本論",
+    "volume": null,
+    "issued": "1931",
+    "publisher": "改造社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "河上, 肇, 1879-1946",
+     "宮川, 実, 1896-1985"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/2389616"
+   },
+   {
+    "pid": "962548",
+    "title": "資本論 : 経済学の批評",
+    "volume": "第１冊",
+    "issued": "大正8",
+    "publisher": "経済社出版部",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "松浦, 要, 1889-1964"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/962548"
+   },
+   {
+    "pid": "962549",
+    "title": "資本論 : 経済学の批評",
+    "volume": "第２冊",
+    "issued": "大正8",
+    "publisher": "経済社出版部",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "松浦, 要, 1889-1964"
+    ],
+    "rule": "internet",
+    "url": "https://dl.ndl.go.jp/pid/962549"
+   },
+   {
+    "pid": "1061028",
+    "title": "資本論 : 経済学批判",
+    "volume": "第1巻 第1分冊 經濟學批判",
+    "issued": "昭和21-24",
+    "publisher": "日本評論社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "Engels, Friedrich, 1820-1895",
+     "長谷部, 文雄, 1897-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1061028"
+   },
+   {
+    "pid": "1061029",
+    "title": "資本論 : 経済学批判",
+    "volume": "第1巻 第2分冊 經濟學批判",
+    "issued": "昭和21-24",
+    "publisher": "日本評論社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "Engels, Friedrich, 1820-1895",
+     "長谷部, 文雄, 1897-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1061029"
+   },
+   {
+    "pid": "1061031",
+    "title": "資本論 : 経済学批判",
+    "volume": "第1巻 第3分冊 經濟學批判",
+    "issued": "昭和21-24",
+    "publisher": "日本評論社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "Engels, Friedrich, 1820-1895",
+     "長谷部, 文雄, 1897-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1061031"
+   },
+   {
+    "pid": "1061032",
+    "title": "資本論 : 経済学批判",
+    "volume": "第1巻 第4分冊 經濟學批判",
+    "issued": "昭和21-24",
+    "publisher": "日本評論社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "Engels, Friedrich, 1820-1895",
+     "長谷部, 文雄, 1897-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1061032"
+   },
+   {
+    "pid": "1061035",
+    "title": "資本論 : 経済学批判",
+    "volume": "第2巻 第1分冊 經濟學批判",
+    "issued": "昭和21-24",
+    "publisher": "日本評論社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "Engels, Friedrich, 1820-1895",
+     "長谷部, 文雄, 1897-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1061035"
+   },
+   {
+    "pid": "1061036",
+    "title": "資本論 : 経済学批判",
+    "volume": "第2巻 第2分冊 經濟學批判",
+    "issued": "昭和21-24",
+    "publisher": "日本評論社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "Engels, Friedrich, 1820-1895",
+     "長谷部, 文雄, 1897-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1061036"
+   },
+   {
+    "pid": "1061038",
+    "title": "資本論 : 経済学批判",
+    "volume": "第2巻 第3分冊 經濟學批判",
+    "issued": "昭和21-24",
+    "publisher": "日本評論社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "Engels, Friedrich, 1820-1895",
+     "長谷部, 文雄, 1897-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1061038"
+   },
+   {
+    "pid": "1061040",
+    "title": "資本論 : 経済学批判",
+    "volume": "第3巻 第1分冊 經濟學批判",
+    "issued": "昭和21-24",
+    "publisher": "日本評論社",
+    "creators": [
+     "Marx, Karl, 1818-1883",
+     "Engels, Friedrich, 1820-1895",
+     "長谷部, 文雄, 1897-1979"
+    ],
+    "rule": "ndl_only",
+    "url": "https://dl.ndl.go.jp/pid/1061040"
+   }
+  ]
+ },
+ "b179": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "バカと無知",
+   "cnt": "500",
+   "creator": "橘玲"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b180": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "うわさのズッコケ株式会社",
+   "cnt": "500",
+   "creator": "那須正幹"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b181": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "動物農場",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b182": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "アドルフ・ヒトラーの青春",
+   "cnt": "500",
+   "creator": "クビツェク"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b183": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ジョゼフ・フーシェ",
+   "cnt": "500",
+   "creator": "ツヴァイク"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b184": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "鬼の筆",
+   "cnt": "500",
+   "creator": "春日太一"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b185": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "私たちはどこから来て、どこへ行くのか",
+   "cnt": "500",
+   "creator": "宮台真司"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b186": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "遅いインターネット",
+   "cnt": "500",
+   "creator": "宇野常寛"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b187": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "パリ・ロンドン放浪記",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b188": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "論語",
+   "cnt": "500",
+   "creator": "孔子"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b189": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "老子",
+   "cnt": "500",
+   "creator": "老子"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b190": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "荘子",
+   "cnt": "500",
+   "creator": "荘子"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b191": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "シーシュポスの神話",
+   "cnt": "500",
+   "creator": "カミュ"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b192": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ラ・ロシュフコー箴言集",
+   "cnt": "500",
+   "creator": "ロシュフコー"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b193": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "闘争領域の拡大",
+   "cnt": "500",
+   "creator": "ウエルベック"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "o006": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "詭弁の特徴のガイドライン",
+   "cnt": "500",
+   "creator": "作者不詳（2ちゃんねる）"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b194": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ちいさな木",
+   "cnt": "500",
+   "creator": "角野栄子"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b195": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "チョコレートをたべたさかな",
+   "cnt": "500",
+   "creator": "みやざきひろかず"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b196": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "君のクイズ",
+   "cnt": "500",
+   "creator": "小川哲"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b197": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "幼年期の終わり",
+   "cnt": "500",
+   "creator": "クラーク"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b198": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "虚人たち",
+   "cnt": "500",
+   "creator": "筒井康隆"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b199": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "夢の木坂分岐点",
+   "cnt": "500",
+   "creator": "筒井康隆"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b200": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ヨッパ谷への降下",
+   "cnt": "500",
+   "creator": "筒井康隆"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b201": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "朝のガスパール",
+   "cnt": "500",
+   "creator": "筒井康隆"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b202": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "わたしのグランパ",
+   "cnt": "500",
+   "creator": "筒井康隆"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b203": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ゴリオ爺さん",
+   "cnt": "500",
+   "creator": "バルザック"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b204": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "谷間の百合",
+   "cnt": "500",
+   "creator": "バルザック"
+  },
+  "digitalCount": 4,
+  "editions": [
+   {
+    "pid": "1702897",
+    "title": "谷間の百合",
+    "volume": "上",
+    "issued": "昭和23",
+    "publisher": "創元社",
+    "creators": [
+     "Balzac, Honoré de, 1799-1850",
+     "宮崎, 嶺雄, 1908-1980"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1702897"
+   },
+   {
+    "pid": "1702898",
+    "title": "谷間の百合",
+    "volume": "下",
+    "issued": "昭和22",
+    "publisher": "創元社",
+    "creators": [
+     "Balzac, Honoré de, 1799-1850",
+     "宮崎, 嶺雄, 1908-1980"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1702898"
+   },
+   {
+    "pid": "1691745",
+    "title": "谷間の百合",
+    "volume": "上巻",
+    "issued": "昭和28",
+    "publisher": "新潮社",
+    "creators": [
+     "Balzac, Honoré de, 1799-1850",
+     "小西, 茂也, 1909-1955"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1691745"
+   },
+   {
+    "pid": "1691744",
+    "title": "谷間の百合",
+    "volume": "下巻",
+    "issued": "昭和28",
+    "publisher": "新潮社",
+    "creators": [
+     "Balzac, Honoré de, 1799-1850",
+     "小西, 茂也, 1909-1955"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1691744"
+   }
+  ]
+ },
+ "b205": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ウジェニー・グランデ",
+   "cnt": "500",
+   "creator": "バルザック"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b206": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "従妹ベット",
+   "cnt": "500",
+   "creator": "バルザック"
+  },
+  "digitalCount": 2,
+  "editions": [
+   {
+    "pid": "1237607",
+    "title": "従妹ベツト",
+    "volume": "上巻",
+    "issued": "昭和8",
+    "publisher": "新潮社",
+    "creators": [
+     "Balzac, Honoré de, 1799-1850",
+     "水野, 亮, 1902-1979"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1237607"
+   },
+   {
+    "pid": "1237618",
+    "title": "従妹ベツト",
+    "volume": "下巻",
+    "issued": "昭和8",
+    "publisher": "新潮社",
+    "creators": [
+     "Balzac, Honoré de, 1799-1850",
+     "水野, 亮, 1902-1979"
+    ],
+    "rule": "ooc",
+    "url": "https://dl.ndl.go.jp/pid/1237618"
+   }
+  ]
+ },
+ "b207": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "素粒子",
+   "cnt": "500",
+   "creator": "ウエルベック"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b208": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "地図と領土",
+   "cnt": "500",
+   "creator": "ウエルベック"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b209": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "服従",
+   "cnt": "500",
+   "creator": "ウエルベック"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b210": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "セロトニン",
+   "cnt": "500",
+   "creator": "ウエルベック"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b211": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "無限病院",
+   "cnt": "500",
+   "creator": "韓松"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b212": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "悪夢航路",
+   "cnt": "500",
+   "creator": "韓松"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b213": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "紅色海洋",
+   "cnt": "500",
+   "creator": "韓松"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b214": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "地鉄（地铁）",
+   "cnt": "500",
+   "creator": "韓松"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b215": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "宇宙墓碑",
+   "cnt": "500",
+   "creator": "韓松"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b216": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "オーウェル著作集（全4巻）",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b217": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ビルマの日々",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b218": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "牧師の娘",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b219": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "葉蘭を窓辺に飾れ",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b220": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "空気を求めて",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 1,
+  "editions": [
+   {
+    "pid": "14867662",
+    "title": "オーウェル・小説コレクション",
+    "volume": "5",
+    "issued": "1984.4",
+    "publisher": "晶文社",
+    "creators": [
+     "Orwell, George, 1903-1950",
+     "小林, 歳雄, 1906-"
+    ],
+    "rule": "handicapped",
+    "url": "https://dl.ndl.go.jp/pid/14867662"
+   }
+  ]
+ },
+ "b221": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "ウィガン波止場への道",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b222": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "カタロニア讃歌",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b223": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "オーウェル評論集",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b224": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "あなたと原爆",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
+ },
+ "b225": {
+  "checkedAt": "2026-12-09",
+  "query": {
+   "title": "一杯のおいしい紅茶",
+   "cnt": "500",
+   "creator": "オーウェル"
+  },
+  "digitalCount": 0,
+  "editions": []
  }
 }

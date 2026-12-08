@@ -1,0 +1,78 @@
+import { KIND_LABEL, hasFreeAccess, statusLabel } from '../lib/entries';
+import { DESC_FIRST, type Filters, type Sort } from '../lib/filter';
+import type { Entry } from '../types';
+import { formatRating } from './Stars';
+
+type Props = {
+  entries: Entry[];
+  filters: Filters;
+  selectedId: string | null;
+  onOpen: (id: string) => void;
+  onSort: (f: Filters) => void;
+};
+
+const COLS: { key: Sort; label: string; cls?: string }[] = [
+  { key: 'title', label: '題名', cls: 'col-title' },
+  { key: 'creator', label: '作者' },
+  { key: 'kind', label: '種類' },
+  { key: 'genre', label: 'ジャンル' },
+  { key: 'difficulty', label: '難易度', cls: 'num' },
+  { key: 'pages', label: 'ページ', cls: 'num' },
+  { key: 'rating', label: '評価', cls: 'num' },
+  { key: 'status', label: '状態' },
+];
+
+export function ItemTable({ entries, filters: f, selectedId, onOpen, onSort }: Props) {
+  if (entries.length === 0) return <p className="empty">条件に合う作品はありません。</p>;
+  const sortBy = (key: Sort) =>
+    onSort(f.sort === key ? { ...f, desc: !f.desc } : { ...f, sort: key, desc: DESC_FIRST.includes(key) });
+
+  return (
+    <div className="table-wrap">
+      <table className="items-table">
+        <thead>
+          <tr>
+            {COLS.map((c) => (
+              <th
+                key={c.key}
+                className={`${c.cls ?? ''} ${f.sort === c.key ? 'sorted' : ''}`}
+                aria-sort={f.sort === c.key ? (f.desc ? 'descending' : 'ascending') : undefined}
+              >
+                <button onClick={() => sortBy(c.key)}>
+                  {c.label}
+                  {f.sort === c.key && <span className="arrow">{f.desc ? '▼' : '▲'}</span>}
+                </button>
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {entries.map((e) => (
+            <tr key={e.id} className={e.id === selectedId ? 'selected' : ''} onClick={() => onOpen(e.id)}>
+              <td className="col-title">
+                <button className="cell-link" onClick={(ev) => (ev.stopPropagation(), onOpen(e.id))}>
+                  {e.title}
+                </button>
+                {e.keep && <span className="tag keep">♥</span>}
+                {hasFreeAccess(e) && <span className="tag free">無料</span>}
+              </td>
+              <td>{e.creator}</td>
+              <td>{KIND_LABEL[e.kind]}</td>
+              <td className="col-genres">{e.genres.join('・')}</td>
+              <td className="num">{e.difficulty?.level ?? '—'}</td>
+              <td className="num">{e.pages?.count ?? '—'}</td>
+              <td className="num">{e.rating ? `★${formatRating(e.rating)}` : '—'}</td>
+              <td>
+                {e.status === 'unread' ? (
+                  <span className="muted">{statusLabel(e.kind, e.status)}</span>
+                ) : (
+                  <span className={`tag status ${e.status}`}>{statusLabel(e.kind, e.status)}</span>
+                )}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}

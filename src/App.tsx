@@ -1,12 +1,15 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { FilterBar } from './components/FilterBar';
+import { FilterPanel } from './components/FilterPanel';
 import { ItemDetail } from './components/ItemDetail';
 import { ItemForm } from './components/ItemForm';
 import { ItemList } from './components/ItemList';
+import { ItemTable } from './components/ItemTable';
+import { ListToolbar, type View } from './components/ListToolbar';
 import { mergeEntries } from './lib/entries';
 import { decodeImport } from './lib/importLink';
 import { applyFilters, filtersToParams, genresOf, paramsToFilters, type Filters } from './lib/filter';
 import { useHashParams } from './lib/useHashParams';
+import { usePref } from './lib/usePref';
 import { createStore, type Records, type Store, type User } from './store';
 import type { Item, UserRecord } from './types';
 
@@ -17,6 +20,11 @@ export function App() {
   const [user, setUser] = useState<User | null | undefined>(undefined);
   const [records, setRecords] = useState<Records>({});
   const [params, setParams] = useHashParams();
+  const [view, setView] = usePref<View>('view', 'list');
+  const [panelOpen, setPanelOpen] = usePref<boolean>('panel', true); // PC の絞り込みパネル
+  const [sheetOpen, setSheetOpen] = useState(false); // スマホの絞り込みシート
+  const isWide = () => window.matchMedia('(min-width: 900px)').matches;
+  const togglePanel = () => (isWide() ? setPanelOpen(!panelOpen) : setSheetOpen(true));
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}catalog.json`)
@@ -102,7 +110,7 @@ export function App() {
   ) : null;
 
   return (
-    <div className={`app ${pane ? 'has-pane' : ''}`}>
+    <div className={`app ${pane ? 'has-pane' : ''} ${panelOpen ? 'panel-open' : ''} ${sheetOpen ? 'sheet-open' : ''}`}>
       <header className="topbar">
         <h1>よみたい</h1>
         {store?.mode === 'local' && <span className="badge">この端末に保存</span>}
@@ -119,12 +127,32 @@ export function App() {
         )}
       </header>
       <main className="layout">
+        <aside className="panel-pane" aria-label="絞り込み">
+          <FilterPanel
+            entries={entries}
+            filters={filters}
+            shownCount={shown.length}
+            onChange={setFilters}
+            onClose={() => (isWide() ? setPanelOpen(false) : setSheetOpen(false))}
+          />
+        </aside>
+        <div className="sheet-back" onClick={() => setSheetOpen(false)} />
         <section className="list-pane">
-          <FilterBar filters={filters} genres={genres} count={shown.length} onChange={setFilters} />
+          <ListToolbar
+            filters={filters}
+            count={shown.length}
+            view={view}
+            panelOpen={panelOpen}
+            onChange={setFilters}
+            onView={setView}
+            onTogglePanel={togglePanel}
+          />
           {loadError ? (
             <p className="empty">一覧を読み込めませんでした。ページを再読み込みしてください。</p>
           ) : !catalog ? (
             <p className="empty">読み込み中…</p>
+          ) : view === 'table' ? (
+            <ItemTable entries={shown} filters={filters} selectedId={openId} onOpen={(id) => open(id)} onSort={setFilters} />
           ) : (
             <ItemList entries={shown} selectedId={openId} onOpen={(id) => open(id)} />
           )}

@@ -1,85 +1,154 @@
 import type { Entry, Kind, Status } from '../types';
 import { hasFreeAccess } from './entries';
 
-export type Sort = 'added' | 'title' | 'difficulty' | 'rating';
+export type Sort = 'added' | 'title' | 'creator' | 'kind' | 'genre' | 'difficulty' | 'pages' | 'rating' | 'status';
 
 export type Filters = {
   q: string;
-  kind: Kind | '';
-  status: Status | '';
+  kinds: Kind[];
+  statuses: Status[];
+  genres: string[]; // どれかに当てはまれば残す
   free: boolean;
   keep: boolean;
-  genre: string;
-  level: number; // 0 = 指定なし
+  lvMin: number; // 1〜5
+  lvMax: number;
+  pgMin: number; // 0 = 下限なし
+  pgMax: number; // 0 = 上限なし
+  rMin: number; // 0 = 指定なし
   sort: Sort;
+  desc: boolean;
 };
 
 export const DEFAULT_FILTERS: Filters = {
   q: '',
-  kind: '',
-  status: '',
+  kinds: [],
+  statuses: [],
+  genres: [],
   free: false,
   keep: false,
-  genre: '',
-  level: 0,
+  lvMin: 1,
+  lvMax: 5,
+  pgMin: 0,
+  pgMax: 0,
+  rMin: 0,
   sort: 'added',
+  desc: false,
 };
 
+/** 並び替えたとき最初に来てほしい向き（評価・ページは大きい順が自然）。 */
+export const DESC_FIRST: Sort[] = ['rating', 'pages'];
+
 const fold = (s: string) => s.normalize('NFKC').toLowerCase().replace(/[\s・＝=]/g, '');
+const STATUS_ORDER: Status[] = ['reading', 'unread', 'done'];
+
+const sortKey: Record<Exclude<Sort, 'added'>, (e: Entry) => string | number | undefined> = {
+  title: (e) => e.title,
+  creator: (e) => e.creator || undefined,
+  kind: (e) => e.kind,
+  genre: (e) => e.genres[0],
+  difficulty: (e) => e.difficulty?.level,
+  pages: (e) => e.pages?.count,
+  rating: (e) => e.rating,
+  status: (e) => STATUS_ORDER.indexOf(e.status),
+};
 
 export function applyFilters(entries: Entry[], f: Filters): Entry[] {
   const q = fold(f.q);
-  const list = entries.filter(
-    (e) =>
+  const lvOn = f.lvMin > 1 || f.lvMax < 5;
+  const list = entries.filter((e) => {
+    const lv = e.difficulty?.level;
+    const pg = e.pages?.count;
+    return (
       (!q || fold(e.title).includes(q) || fold(e.creator).includes(q)) &&
-      (!f.kind || e.kind === f.kind) &&
-      (!f.status || e.status === f.status) &&
+      (!f.kinds.length || f.kinds.includes(e.kind)) &&
+      (!f.statuses.length || f.statuses.includes(e.status)) &&
+      (!f.genres.length || e.genres.some((g) => f.genres.includes(g))) &&
       (!f.free || hasFreeAccess(e)) &&
       (!f.keep || e.keep) &&
-      (!f.genre || e.genres.includes(f.genre)) &&
-      (!f.level || e.difficulty?.level === f.level),
-  );
+      (!lvOn || (lv != null && lv >= f.lvMin && lv <= f.lvMax)) &&
+      (!f.pgMin || (pg != null && pg >= f.pgMin)) &&
+      (!f.pgMax || (pg != null && pg <= f.pgMax)) &&
+      (!f.rMin || (e.rating ?? 0) >= f.rMin)
+    );
+  });
+  if (f.sort === 'added') return f.desc ? list.reverse() : list;
+  const key = sortKey[f.sort];
+  const dir = f.desc ? -1 : 1;
   const byTitle = (a: Entry, b: Entry) => a.title.localeCompare(b.title, 'ja');
-  switch (f.sort) {
-    case 'title':
-      return list.sort(byTitle);
-    case 'difficulty':
-      // 難易度の低い順。未設定は最後。
-      return list.sort((a, b) => (a.difficulty?.level ?? 9) - (b.difficulty?.level ?? 9) || byTitle(a, b));
-    case 'rating':
-      return list.sort((a, b) => (b.rating ?? 0) - (a.rating ?? 0) || byTitle(a, b));
-    default:
-      return list;
-  }
+  // 値のないものは向きにかかわらず最後に置く。
+  return list.sort((a, b) => {
+    const x = key(a);
+    const y = key(b);
+    if (x == null || y == null) return x == null && y == null ? byTitle(a, b) : x == null ? 1 : -1;
+    const c = typeof x === 'string' ? x.localeCompare(String(y), 'ja') : x - (y as number);
+    return c * dir || byTitle(a, b);
+  });
 }
+
+/** 絞り込み条件（検索語と並び順を除く）がいくつ掛かっているか。 */
+export function activeCount(f: Filters): number {
+  return (
+    f.kinds.length +
+    f.statuses.length +
+    f.genres.length +
+    Number(f.free) +
+    Number(f.keep) +
+    Number(f.lvMin > 1 || f.lvMax < 5) +
+    Number(f.pgMin > 0 || f.pgMax > 0) +
+    Number(f.rMin > 0)
+  );
+}
+
+export const clearFilters = (f: Filters): Filters => ({ ...DEFAULT_FILTERS, q: f.q, sort: f.sort, desc: f.desc });
 
 /** 一覧に出てくるジャンルを、件数の多い順に返す。 */
-export function genresOf(entries: Entry[]): string[] {
+export function genreCounts(entries: Entry[]): [string, number][] {
   const count = new Map<string, number>();
   for (const e of entries) for (const g of e.genres) count.set(g, (count.get(g) ?? 0) + 1);
-  return [...count.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ja')).map(([g]) => g);
+  return [...count.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ja'));
 }
 
-const KEYS: (keyof Filters)[] = ['q', 'kind', 'status', 'free', 'keep', 'genre', 'level', 'sort'];
+export const genresOf = (entries: Entry[]): string[] => genreCounts(entries).map(([g]) => g);
+
+const LIST_KEYS = ['kinds', 'statuses', 'genres'] as const;
+const NUM_KEYS = ['lvMin', 'lvMax', 'pgMin', 'pgMax', 'rMin'] as const;
+const FLAG_KEYS = ['free', 'keep', 'desc'] as const;
 
 export function filtersToParams(f: Filters, params = new URLSearchParams()): URLSearchParams {
-  for (const k of KEYS) {
-    const v = f[k];
-    if (v === DEFAULT_FILTERS[k]) params.delete(k);
-    else params.set(k, typeof v === 'boolean' ? '1' : String(v));
-  }
+  const put = (k: string, v: string | null) => (v == null ? params.delete(k) : params.set(k, v));
+  put('q', f.q || null);
+  for (const k of LIST_KEYS) put(k, f[k].length ? f[k].join(',') : null);
+  for (const k of NUM_KEYS) put(k, f[k] === DEFAULT_FILTERS[k] ? null : String(f[k]));
+  for (const k of FLAG_KEYS) put(k, f[k] ? '1' : null);
+  put('sort', f.sort === 'added' ? null : f.sort);
+  // 旧形式のパラメータは消しておく
+  for (const k of ['kind', 'status', 'genre', 'level']) params.delete(k);
   return params;
 }
 
 export function paramsToFilters(p: URLSearchParams): Filters {
+  const list = (k: string, legacy: string) => {
+    const v = p.get(k) ?? p.get(legacy);
+    return v ? v.split(',').filter(Boolean) : [];
+  };
+  const num = (k: (typeof NUM_KEYS)[number]) => {
+    const n = Number(p.get(k));
+    return p.has(k) && Number.isFinite(n) ? n : DEFAULT_FILTERS[k];
+  };
+  const level = Number(p.get('level')) || 0; // 旧形式（難易度ひとつ）
   return {
     q: p.get('q') ?? '',
-    kind: (p.get('kind') as Kind) ?? '',
-    status: (p.get('status') as Status) ?? '',
+    kinds: list('kinds', 'kind') as Kind[],
+    statuses: list('statuses', 'status') as Status[],
+    genres: list('genres', 'genre'),
     free: p.get('free') === '1',
     keep: p.get('keep') === '1',
-    genre: p.get('genre') ?? '',
-    level: Number(p.get('level') ?? 0) || 0,
+    lvMin: level || num('lvMin'),
+    lvMax: level || num('lvMax'),
+    pgMin: num('pgMin'),
+    pgMax: num('pgMax'),
+    rMin: num('rMin'),
     sort: (p.get('sort') as Sort) ?? 'added',
+    desc: p.get('desc') === '1',
   };
 }

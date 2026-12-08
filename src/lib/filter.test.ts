@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Item } from '../types';
+import type { Item, Kind } from '../types';
 import { mergeEntries } from './entries';
 import { DEFAULT_FILTERS, applyFilters, filtersToParams, paramsToFilters } from './filter';
 
@@ -40,24 +40,28 @@ describe('applyFilters', () => {
     const ids = (f: Partial<typeof DEFAULT_FILTERS>) =>
       applyFilters(entries, { ...DEFAULT_FILTERS, ...f }).map((e) => e.id);
     expect(ids({ free: true })).toEqual(['b001']); // サブスク配信は無料に含めない
-    expect(ids({ status: 'reading' })).toEqual(['b002']);
-    expect(ids({ kind: 'anime' })).toEqual(['a001']);
-    expect(ids({ level: 5 })).toEqual(['b002']);
-    expect(ids({ genre: '哲学' })).toEqual(['b002']);
+    expect(ids({ statuses: ['reading'] })).toEqual(['b002']);
+    expect(ids({ kinds: ['anime', 'book'] })).toEqual(['b001', 'b002', 'a001']);
+    expect(ids({ lvMin: 5 })).toEqual(['b002']);
+    expect(ids({ lvMin: 3, lvMax: 4 })).toEqual(['b001']);
+    expect(ids({ genres: ['哲学', 'SF'] })).toEqual(['b002', 'a001']);
   });
 
-  it('難易度順では未設定が最後になる', () => {
-    expect(applyFilters(entries, { ...DEFAULT_FILTERS, sort: 'difficulty' }).map((e) => e.id))
-      .toEqual(['b001', 'b002', 'a001']);
+  it('値のない作品は昇順でも降順でも最後になる', () => {
+    const sorted = (desc: boolean) =>
+      applyFilters(entries, { ...DEFAULT_FILTERS, sort: 'difficulty', desc }).map((e) => e.id);
+    expect(sorted(false)).toEqual(['b001', 'b002', 'a001']);
+    expect(sorted(true)).toEqual(['b002', 'b001', 'a001']);
   });
 });
 
 describe('URL パラメータ', () => {
   it('既定値は書かず、往復で元に戻る', () => {
-    const f = { ...DEFAULT_FILTERS, q: '哲学', free: true, level: 3 };
+    const f = { ...DEFAULT_FILTERS, q: '哲学', free: true, kinds: ['book', 'manga'] as Kind[], lvMin: 3, sort: 'rating' as const, desc: true };
     const p = filtersToParams(f);
-    expect(p.toString()).toBe('q=%E5%93%B2%E5%AD%A6&free=1&level=3');
+    expect(p.toString()).toBe('q=%E5%93%B2%E5%AD%A6&kinds=book%2Cmanga&lvMin=3&free=1&desc=1&sort=rating');
     expect(paramsToFilters(p)).toEqual(f);
+    expect(filtersToParams(DEFAULT_FILTERS).toString()).toBe('');
   });
 });
 
@@ -70,7 +74,7 @@ describe('手元に置きたい・小数の評価', () => {
     const ids = (f: Partial<typeof DEFAULT_FILTERS>) =>
       applyFilters(entries, { ...DEFAULT_FILTERS, ...f }).map((e) => e.id);
     expect(ids({ keep: true })).toEqual(['b001']);
-    expect(ids({ sort: 'rating' })).toEqual(['b002', 'b001', 'a001']);
+    expect(ids({ sort: 'rating', desc: true })).toEqual(['b002', 'b001', 'a001']);
     expect(paramsToFilters(filtersToParams({ ...DEFAULT_FILTERS, keep: true })).keep).toBe(true);
   });
 });

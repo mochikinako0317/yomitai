@@ -1,5 +1,5 @@
 import type { Entry, Kind, Status } from '../types';
-import { hasFreeAccess } from './entries';
+import { freeServices, platformsOf } from './entries';
 
 export type Sort = 'added' | 'title' | 'creator' | 'kind' | 'genre' | 'difficulty' | 'pages' | 'rating' | 'status';
 
@@ -8,7 +8,8 @@ export type Filters = {
   kinds: Kind[];
   statuses: Status[];
   genres: string[]; // どれかに当てはまれば残す
-  free: boolean;
+  services: string[]; // 無料（見放題を含む）で使えるサービス
+  platforms: string[]; // ゲームのプラットフォーム
   keep: boolean;
   lvMin: number; // 1〜5
   lvMax: number;
@@ -24,7 +25,8 @@ export const DEFAULT_FILTERS: Filters = {
   kinds: [],
   statuses: [],
   genres: [],
-  free: false,
+  services: [],
+  platforms: [],
   keep: false,
   lvMin: 1,
   lvMax: 5,
@@ -53,7 +55,7 @@ const sortKey: Record<Exclude<Sort, 'added'>, (e: Entry) => string | number | un
 };
 
 /** 絞り込みのグループ。グループ同士は AND、グループ内の選択肢は OR。 */
-export type Facet = 'q' | 'kinds' | 'statuses' | 'genres' | 'free' | 'keep' | 'lv' | 'pg' | 'rating';
+export type Facet = 'q' | 'kinds' | 'statuses' | 'genres' | 'services' | 'platforms' | 'keep' | 'lv' | 'pg' | 'rating';
 
 /** e が f の条件に合うか。skip に挙げたグループは見ない（選択肢ごとの件数を数えるため）。 */
 export function matches(e: Entry, f: Filters, skip?: Facet): boolean {
@@ -66,7 +68,8 @@ export function matches(e: Entry, f: Filters, skip?: Facet): boolean {
     (skip === 'kinds' || !f.kinds.length || f.kinds.includes(e.kind)) &&
     (skip === 'statuses' || !f.statuses.length || f.statuses.includes(e.status)) &&
     (skip === 'genres' || !f.genres.length || e.genres.some((g) => f.genres.includes(g))) &&
-    (skip === 'free' || !f.free || hasFreeAccess(e)) &&
+    (skip === 'services' || !f.services.length || freeServices(e).some((s) => f.services.includes(s))) &&
+    (skip === 'platforms' || !f.platforms.length || platformsOf(e).some((p) => f.platforms.includes(p))) &&
     (skip === 'keep' || !f.keep || e.keep) &&
     (!lvOn || (lv != null && lv >= f.lvMin && lv <= f.lvMax)) &&
     (skip === 'pg' || !f.pgMin || (pg != null && pg >= f.pgMin)) &&
@@ -79,7 +82,8 @@ export type FacetCounts = {
   kinds: Map<string, number>;
   statuses: Map<string, number>;
   genres: [string, number][];
-  free: number;
+  services: [string, number][];
+  platforms: Map<string, number>;
   keep: number;
   ratings: Map<number, number>;
   hasLv: boolean;
@@ -99,7 +103,8 @@ export function facetCounts(entries: Entry[], f: Filters, ratingSteps: number[])
     kinds: tally(base('kinds'), (e) => [e.kind]),
     statuses: tally(base('statuses'), (e) => [e.status]),
     genres: genreCounts(base('genres')),
-    free: base('free').filter(hasFreeAccess).length,
+    services: [...tally(base('services'), freeServices)].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ja')),
+    platforms: tally(base('platforms'), platformsOf),
     keep: base('keep').filter((e) => e.keep).length,
     ratings: new Map(ratingSteps.map((v) => [v, byRating.filter((e) => !v || (e.rating ?? 0) >= v).length])),
     hasLv: base('lv').some((e) => e.difficulty),
@@ -129,7 +134,8 @@ export function activeCount(f: Filters): number {
     f.kinds.length +
     f.statuses.length +
     f.genres.length +
-    Number(f.free) +
+    f.services.length +
+    f.platforms.length +
     Number(f.keep) +
     Number(f.lvMin > 1 || f.lvMax < 5) +
     Number(f.pgMin > 0 || f.pgMax > 0) +
@@ -148,9 +154,9 @@ export function genreCounts(entries: Entry[]): [string, number][] {
 
 export const genresOf = (entries: Entry[]): string[] => genreCounts(entries).map(([g]) => g);
 
-const LIST_KEYS = ['kinds', 'statuses', 'genres'] as const;
+const LIST_KEYS = ['kinds', 'statuses', 'genres', 'services', 'platforms'] as const;
 const NUM_KEYS = ['lvMin', 'lvMax', 'pgMin', 'pgMax', 'rMin'] as const;
-const FLAG_KEYS = ['free', 'keep', 'desc'] as const;
+const FLAG_KEYS = ['keep', 'desc'] as const;
 
 export function filtersToParams(f: Filters, params = new URLSearchParams()): URLSearchParams {
   const put = (k: string, v: string | null) => (v == null ? params.delete(k) : params.set(k, v));
@@ -160,7 +166,7 @@ export function filtersToParams(f: Filters, params = new URLSearchParams()): URL
   for (const k of FLAG_KEYS) put(k, f[k] ? '1' : null);
   put('sort', f.sort === 'added' ? null : f.sort);
   // 旧形式のパラメータは消しておく
-  for (const k of ['kind', 'status', 'genre', 'level']) params.delete(k);
+  for (const k of ['kind', 'status', 'genre', 'level', 'free']) params.delete(k);
   return params;
 }
 
@@ -179,7 +185,8 @@ export function paramsToFilters(p: URLSearchParams): Filters {
     kinds: list('kinds', 'kind') as Kind[],
     statuses: list('statuses', 'status') as Status[],
     genres: list('genres', 'genre'),
-    free: p.get('free') === '1',
+    services: list('services', 'services'),
+    platforms: list('platforms', 'platforms'),
     keep: p.get('keep') === '1',
     lvMin: level || num('lvMin'),
     lvMax: level || num('lvMax'),

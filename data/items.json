@@ -2007,7 +2007,7 @@
   "id": "g001",
   "kind": "game",
   "title": "Ever17 -the out of infinity-",
-  "creator": "",
+  "creator": "KID",
   "genres": [
    "SF",
    "アドベンチャー"
@@ -11316,10 +11316,11 @@
  {
   "id": "g014",
   "kind": "game",
-  "title": "ドラゴンクエストモンスターズ４",
-  "creator": "",
-  "genres": [],
-  "note": "作品の特定は未確認"
+  "title": "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ",
+  "creator": "スクウェア・エニックス",
+  "genres": [
+   "RPG"
+  ]
  },
  {
   "id": "f515",

@@ -461,5 +461,45 @@
     "url": "https://ja.wikipedia.org/wiki/男女の友情は成立する?（いや、しないっ!!）"
    }
   }
+ },
+ "g001": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "Nintendo Switch",
+    "url": "https://www.famitsu.com/article/202411/25303",
+    "free": false,
+    "checkedAt": "2026-12-09",
+    "note": "2025年リマスター版"
+   },
+   {
+    "type": "platform",
+    "label": "PlayStation 4",
+    "url": "https://www.famitsu.com/article/202411/25303",
+    "free": false,
+    "checkedAt": "2026-12-09",
+    "note": "2025年リマスター版"
+   },
+   {
+    "type": "platform",
+    "label": "Steam（PC）",
+    "url": "https://gematsu.com/2024/11/ever-17-the-out-of-infinity-and-never-7-the-end-of-infinity-remasters-announced-for-ps4-switch-and-pc",
+    "free": false,
+    "checkedAt": "2026-12-09",
+    "note": "2025年リマスター版"
+   }
+  ]
+ },
+ "g014": {
+  "access": [
+   {
+    "type": "platform",
+    "label": "公式発表（Switch 2・Switch・PS5・Xbox Series X|S・Steam・Windows）",
+    "url": "https://gamebiz.jp/news/427488",
+    "free": false,
+    "checkedAt": "2026-12-09",
+    "note": "2026年12月3日発売（Steam版は12月4日）"
+   }
+  ]
  }
 }

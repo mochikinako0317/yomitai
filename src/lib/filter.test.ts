@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Item, Kind } from '../types';
-import { mergeEntries } from './entries';
+import { freeServices, mergeEntries, platformsOf } from './entries';
 import { DEFAULT_FILTERS, applyFilters, facetCounts, filtersToParams, paramsToFilters } from './filter';
 
 const catalog: Item[] = [
@@ -39,7 +39,8 @@ describe('applyFilters', () => {
   it('無料・状態・種類・難易度で絞り込む', () => {
     const ids = (f: Partial<typeof DEFAULT_FILTERS>) =>
       applyFilters(entries, { ...DEFAULT_FILTERS, ...f }).map((e) => e.id);
-    expect(ids({ free: true })).toEqual(['b001']); // サブスク配信は無料に含めない
+    expect(ids({ services: ['青空文庫'] })).toEqual(['b001']);
+    expect(ids({ services: ['Netflix'] })).toEqual([]); // 見放題でない配信（レンタル等）は含めない
     expect(ids({ statuses: ['reading'] })).toEqual(['b002']);
     expect(ids({ kinds: ['anime', 'book'] })).toEqual(['b001', 'b002', 'a001']);
     expect(ids({ lvMin: 5 })).toEqual(['b002']);
@@ -57,9 +58,9 @@ describe('applyFilters', () => {
 
 describe('URL パラメータ', () => {
   it('既定値は書かず、往復で元に戻る', () => {
-    const f = { ...DEFAULT_FILTERS, q: '哲学', free: true, kinds: ['book', 'manga'] as Kind[], lvMin: 3, sort: 'rating' as const, desc: true };
+    const f = { ...DEFAULT_FILTERS, q: '哲学', services: ['青空文庫', 'Netflix'], kinds: ['book', 'manga'] as Kind[], lvMin: 3, sort: 'rating' as const, desc: true };
     const p = filtersToParams(f);
-    expect(p.toString()).toBe('q=%E5%93%B2%E5%AD%A6&kinds=book%2Cmanga&lvMin=3&free=1&desc=1&sort=rating');
+    expect(p.toString()).toBe('q=%E5%93%B2%E5%AD%A6&kinds=book%2Cmanga&services=%E9%9D%92%E7%A9%BA%E6%96%87%E5%BA%AB%2CNetflix&lvMin=3&desc=1&sort=rating');
     expect(paramsToFilters(p)).toEqual(f);
     expect(filtersToParams(DEFAULT_FILTERS).toString()).toBe('');
   });
@@ -103,5 +104,30 @@ describe('選択肢ごとの件数', () => {
     expect(c.statuses.get('reading')).toBe(1);
     expect(c.statuses.get('unread') ?? 0).toBe(0);
     expect(c.hasLv).toBe(true);
+  });
+});
+
+describe('無料で使えるサービス・プラットフォーム', () => {
+  const item = (kind: Kind, access: Item['access']): Item => ({ id: 'x', kind, title: 'x', creator: '', genres: [], access });
+  it('見放題・無料は含め、レンタル・購入は除き、サービス名をまとめる', () => {
+    const e = item('film', [
+      { type: 'streaming', label: 'Netflix Standard with Ads', free: false, note: '見放題' },
+      { type: 'streaming', label: 'Netflix', free: false, note: '見放題' },
+      { type: 'streaming', label: 'HBO Max on U-Next', free: false, note: '見放題' },
+      { type: 'streaming', label: 'MGM Amazon Channel', free: false, note: '見放題' },
+      { type: 'streaming', label: 'Plex', free: true, note: '広告つき無料' },
+      { type: 'streaming', label: 'Apple TV', free: false, note: 'レンタル' },
+    ]);
+    expect(freeServices(e)).toEqual(['Netflix', 'U-NEXT', 'Amazonチャンネル', 'Plex']);
+  });
+  it('プラットフォームの表記ゆれをまとめる', () => {
+    const g = item('game', [
+      { type: 'platform', label: 'Steam（PC）', free: false },
+      { type: 'platform', label: '公式サイト（PS5・PS4・Switch）', free: false },
+      { type: 'platform', label: 'Nintendo Switch 2', free: false },
+      { type: 'platform', label: 'Xbox Series X|S / Xbox One', free: false },
+    ]);
+    expect(platformsOf(g)).toEqual(['PC', 'PlayStation', 'Nintendo Switch', 'Nintendo Switch 2', 'Xbox']);
+    expect(platformsOf(item('game', [{ type: 'platform', label: 'Nintendo Switch 2', free: false }]))).toEqual(['Nintendo Switch 2']);
   });
 });
